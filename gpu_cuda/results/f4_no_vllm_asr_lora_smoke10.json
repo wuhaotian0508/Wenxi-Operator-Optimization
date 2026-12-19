@@ -1,0 +1,174 @@
+{
+  "summary": {
+    "asr": "lora",
+    "model": "/root/sj-tmp/junhao.he/hjh/DAE-TSE-ASR-RR/models/Fun-ASR-Nano-2512",
+    "lora_checkpoint": "Former-Version-2/checkpoints/asr/funasr_lora_dae_step1600.pt",
+    "route": "v6b_multisegment_s800",
+    "route_file": "command_B_listen.wav",
+    "language": null,
+    "hotwords_file": null,
+    "decode_seed": null,
+    "max_length": 64,
+    "greedy": true,
+    "no_repeat_ngram_size": 0,
+    "reused_raw_result": null,
+    "n": 10,
+    "raw": {
+      "corpus_cer": 0.0,
+      "mean_utterance_cer": 0.0,
+      "hard_ge_0.3": 0,
+      "hard_ge_0.5": 0
+    },
+    "separated": {
+      "corpus_cer": 0.011111111111111112,
+      "mean_utterance_cer": 0.014285714285714285,
+      "hard_ge_0.3": 0,
+      "hard_ge_0.5": 0
+    },
+    "single": {
+      "n": 10,
+      "raw_corpus_cer": 0.0,
+      "separated_corpus_cer": 0.011111111111111112
+    },
+    "multi": {
+      "n": 0,
+      "raw_corpus_cer": null,
+      "separated_corpus_cer": null
+    },
+    "improved": 0,
+    "worsened": 1,
+    "unchanged": 9
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "reference": "空调开到制热调到二十五度风量调到百分之三十",
+      "reference_norm": "空调开到制热调到二十五度风量调到百分之三十",
+      "raw_hypothesis": "空调开到制热调到二十五度风量调到百分之三十",
+      "raw_hypothesis_norm": "空调开到制热调到二十五度风量调到百分之三十",
+      "separated_hypothesis": "空调开到制热调到二十五度风量调到百分之三十",
+      "separated_hypothesis_norm": "空调开到制热调到二十五度风量调到百分之三十",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "reference": "灯光亮度调到百分之三十",
+      "reference_norm": "灯光亮度调到百分之三十",
+      "raw_hypothesis": "灯光亮度调到百分之三十。",
+      "raw_hypothesis_norm": "灯光亮度调到百分之三十",
+      "separated_hypothesis": "灯光亮度调到百分之三十。",
+      "separated_hypothesis_norm": "灯光亮度调到百分之三十",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "reference": "洗碗机暂停工作",
+      "reference_norm": "洗碗机暂停工作",
+      "raw_hypothesis": "洗碗机暂停工作。",
+      "raw_hypothesis_norm": "洗碗机暂停工作",
+      "separated_hypothesis": "洗碗机暂停工作。",
+      "separated_hypothesis_norm": "洗碗机暂停工作",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "reference": "所有灯光调到百分之五十",
+      "reference_norm": "所有灯光调到百分之五十",
+      "raw_hypothesis": "所有灯光调到百分之五十。",
+      "raw_hypothesis_norm": "所有灯光调到百分之五十",
+      "separated_hypothesis": "所有灯光调到百分之五十。",
+      "separated_hypothesis_norm": "所有灯光调到百分之五十",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "reference": "音乐的声音小一点",
+      "reference_norm": "音乐的声音小一点",
+      "raw_hypothesis": "音乐的声音小一点。",
+      "raw_hypothesis_norm": "音乐的声音小一点",
+      "separated_hypothesis": "音乐的声音小一点。",
+      "separated_hypothesis_norm": "音乐的声音小一点",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "reference": "打开回家模式吧",
+      "reference_norm": "打开回家模式吧",
+      "raw_hypothesis": "打开回家模式吧。",
+      "raw_hypothesis_norm": "打开回家模式吧",
+      "separated_hypothesis": "打开回家模式。",
+      "separated_hypothesis_norm": "打开回家模式",
+      "raw_cer": 0.0,
+      "separated_cer": 0.14285714285714285,
+      "cer_delta": 0.14285714285714285
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "reference": "播放权志龙的歌",
+      "reference_norm": "播放权志龙的歌",
+      "raw_hypothesis": "播放权志龙的歌",
+      "raw_hypothesis_norm": "播放权志龙的歌",
+      "separated_hypothesis": "播放权志龙的歌",
+      "separated_hypothesis_norm": "播放权志龙的歌",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "reference": "我要出门了",
+      "reference_norm": "我要出门了",
+      "raw_hypothesis": "我要出门了。",
+      "raw_hypothesis_norm": "我要出门了",
+      "separated_hypothesis": "我要出门了。",
+      "separated_hypothesis_norm": "我要出门了",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "reference": "拉起窗帘",
+      "reference_norm": "拉起窗帘",
+      "raw_hypothesis": "拉起窗帘。",
+      "raw_hypothesis_norm": "拉起窗帘",
+      "separated_hypothesis": "拉起窗帘。",
+      "separated_hypothesis_norm": "拉起窗帘",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "reference": "元宵节灯会什么时候",
+      "reference_norm": "元宵节灯会什么时候",
+      "raw_hypothesis": "元宵节灯会什么时候？",
+      "raw_hypothesis_norm": "元宵节灯会什么时候",
+      "separated_hypothesis": "元宵节灯会什么时候？",
+      "separated_hypothesis_norm": "元宵节灯会什么时候",
+      "raw_cer": 0.0,
+      "separated_cer": 0.0,
+      "cer_delta": 0.0
+    }
+  ]
+}

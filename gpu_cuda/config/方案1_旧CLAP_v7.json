@@ -1,0 +1,9 @@
+{
+  "name": "方案1：旧 CLAP-v7 基线",
+  "gate": "Former-Version-2 Moss-v7 with speech_step_003000",
+  "result_source": "Former-Version-4/outputs/方案A_old_clap_v7_baseline.json",
+  "metrics": {"CER": 0.21194280908326324, "RR": 0.9029535864978903, "positive_recall": 0.9252199413489736, "accuracy_points_out_of_80": 67.64036758185973},
+  "operator_profile": "config/operator_optimization_profile.json",
+  "pros": ["已冻结、可复现", "拒识链路结构简单于 Persona AND"],
+  "cons": ["CER/RR 均低于新版 CLAP-v2", "旧 Speech Encoder，不是当前推荐 checkpoint"]
+}

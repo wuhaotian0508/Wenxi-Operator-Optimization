@@ -1,0 +1,42 @@
+{
+  "format": "former_version_4_kce_pipeline_benchmark_v1",
+  "torch": "2.9.1+cu126",
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "checkpoint": "/root/sj-tmp/junhao.he/hjh/DAE-TSE-ASR-RR/checkpoints/kce/kce_en30_resume_best.pt",
+  "input": {
+    "wav_samples": 16000,
+    "keyword_tokens": 3
+  },
+  "operator_counts": {
+    "qkv_fused_modules": 13,
+    "cross_kv_shared_norm_modules": 0,
+    "sdpa_enabled_modules": 22,
+    "keyword_cache_size": 128
+  },
+  "baseline_eager": {
+    "mean_ms": 18.204932689666748,
+    "p50_ms": 18.128896713256836,
+    "p95_ms": 18.410560607910156,
+    "peak_memory_mib": 172.953125
+  },
+  "optimized_no_cache": {
+    "mean_ms": 16.883091259002686,
+    "p50_ms": 16.8591365814209,
+    "p95_ms": 17.035263061523438,
+    "peak_memory_mib": 172.953125,
+    "speedup_p50": 1.0753158458443974
+  },
+  "optimized_cache_hit": {
+    "mean_ms": 13.723137664794923,
+    "p50_ms": 13.728768348693848,
+    "p95_ms": 13.755392074584961,
+    "peak_memory_mib": 172.953125,
+    "speedup_vs_baseline_p50": 1.3205042326307164,
+    "speedup_vs_no_cache_p50": 1.2280152270924487
+  },
+  "notes": [
+    "K/V fusion is conditional; real checkpoint LayerNorm parameters differ, so it is not active.",
+    "SDPA backend selection is recorded by benchmark_attention_optimizations.py.",
+    "The baseline toggles are an operator ablation, not a quality checkpoint."
+  ]
+}

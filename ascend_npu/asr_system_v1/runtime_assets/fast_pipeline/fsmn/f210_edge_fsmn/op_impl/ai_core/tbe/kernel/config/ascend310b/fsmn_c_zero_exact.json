@@ -1,0 +1,71 @@
+{
+  "binList": [
+    {
+      "implMode": "high_performance",
+      "int64Mode": false,
+      "simplifiedKeyMode": 0,
+      "simplifiedKey": [
+        "FsmnCZeroExact/d=0,p=1/1,2/0,2/3,2/1,3",
+        "FsmnCZeroExact/d=0,p=0/1,2/0,2/3,2/1,3",
+        "FsmnCZeroExact/d=1,p=1/1,2/0,2/3,2/1,3",
+        "FsmnCZeroExact/d=1,p=0/1,2/0,2/3,2/1,3"
+      ],
+      "staticKey": "31dc8578675a4cb1d8d799acaaa0d7746710c4ed0a6e3f87740f944ee05f2a85,88ccf34ec41904e3257f31e44225759aa0ceb262d211ce06a968126774bc0240",
+      "inputs": [
+        {
+          "name": "x",
+          "index": 0,
+          "dtype": "float16",
+          "format": "ND",
+          "paramType": "required",
+          "shape": [
+            -2
+          ],
+          "format_match_mode": "FormatAgnostic"
+        },
+        {
+          "name": "weights",
+          "index": 1,
+          "dtype": "float32",
+          "format": "ND",
+          "paramType": "required",
+          "shape": [
+            -2
+          ],
+          "format_match_mode": "FormatAgnostic"
+        },
+        {
+          "name": "indices",
+          "index": 2,
+          "dtype": "int32",
+          "format": "ND",
+          "paramType": "required",
+          "shape": [
+            -2
+          ],
+          "format_match_mode": "FormatAgnostic"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "out",
+          "index": 0,
+          "dtype": "float16",
+          "format": "NC1HWC0",
+          "paramType": "required",
+          "shape": [
+            -2
+          ],
+          "format_match_mode": "FormatAgnostic"
+        }
+      ],
+      "opMode": "dynamic",
+      "optionalInputMode": "gen_placeholder",
+      "deterministic": "ignore",
+      "optionalOutputMode": "gen_placeholder",
+      "binInfo": {
+        "jsonFilePath": "ascend310b/fsmn_c_zero_exact/FsmnCZeroExact_d163b014cc6bf5a8872ed2b50f524604.json"
+      }
+    }
+  ]
+}

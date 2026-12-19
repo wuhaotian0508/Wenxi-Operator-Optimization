@@ -1,0 +1,10 @@
+{
+  "scope": "Original frozen ReDimNet, unchanged checkpoint; original host spectral frontend",
+  "checkpoint_sha256": "287365f6f485b19e65e5176554f8f7123bfa8d85185f3d2c040eab51acec9868",
+  "validation_status": "passed",
+  "graphs": {
+    "149": "enrollment.om",
+    "199": "command_precise.om"
+  },
+  "validation_report": "validation_selected.json"
+}

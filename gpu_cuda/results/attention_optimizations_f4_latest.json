@@ -1,0 +1,173 @@
+{
+  "torch": "2.9.1+cu126",
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "shape": {
+    "batch": 4,
+    "query": 128,
+    "keyword": 32,
+    "features": 256
+  },
+  "versions": {
+    "Version-0": {
+      "eager": {
+        "mean_ms": 0.4435664005577564,
+        "p50_ms": 0.4403199851512909,
+        "p95_ms": 0.4546560049057007
+      },
+      "fused": {
+        "mean_ms": 0.39442080035805704,
+        "p50_ms": 0.392192006111145,
+        "p95_ms": 0.4065279960632324
+      },
+      "cached": {
+        "mean_ms": 0.3165991999208927,
+        "p50_ms": 0.31436800956726074,
+        "p95_ms": 0.32972800731658936
+      },
+      "speedup_fused": 1.122715349344746,
+      "speedup_cached": 1.4006513759380534,
+      "peak_mib_eager": 14.515625,
+      "peak_mib_fused": 17.7724609375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          32,
+          256
+        ],
+        [
+          4,
+          32,
+          256
+        ]
+      ],
+      "kv_fusion_active": true
+    },
+    "Version-1": {
+      "eager": {
+        "mean_ms": 0.4556760013103485,
+        "p50_ms": 0.45158401131629944,
+        "p95_ms": 0.4679679870605469
+      },
+      "fused": {
+        "mean_ms": 0.39559360444545744,
+        "p50_ms": 0.39321601390838623,
+        "p95_ms": 0.40454399585723877
+      },
+      "cached": {
+        "mean_ms": 0.3022064007818699,
+        "p50_ms": 0.30105599761009216,
+        "p95_ms": 0.3102720081806183
+      },
+      "speedup_fused": 1.1484374881576216,
+      "speedup_cached": 1.5000000494963106,
+      "peak_mib_eager": 24.916015625,
+      "peak_mib_fused": 24.6630859375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          4,
+          32,
+          64
+        ],
+        [
+          4,
+          4,
+          32,
+          64
+        ]
+      ],
+      "kv_fusion_active": true
+    },
+    "Version-2": {
+      "eager": {
+        "mean_ms": 0.44466959610581397,
+        "p50_ms": 0.4413439929485321,
+        "p95_ms": 0.46592000126838684
+      },
+      "fused": {
+        "mean_ms": 0.39628320187330246,
+        "p50_ms": 0.39423999190330505,
+        "p95_ms": 0.4065279960632324
+      },
+      "cached": {
+        "mean_ms": 0.3047984056174755,
+        "p50_ms": 0.30316799879074097,
+        "p95_ms": 0.31036800146102905
+      },
+      "speedup_fused": 1.1194805245855937,
+      "speedup_cached": 1.4557736789797722,
+      "peak_mib_eager": 24.916015625,
+      "peak_mib_fused": 24.6630859375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          4,
+          32,
+          64
+        ],
+        [
+          4,
+          4,
+          32,
+          64
+        ]
+      ],
+      "kv_fusion_active": true
+    },
+    "Version-4": {
+      "eager": {
+        "mean_ms": 0.44341759756207466,
+        "p50_ms": 0.4413439929485321,
+        "p95_ms": 0.45875200629234314
+      },
+      "fused": {
+        "mean_ms": 0.3937256023287773,
+        "p50_ms": 0.3911679983139038,
+        "p95_ms": 0.4034560024738312
+      },
+      "cached": {
+        "mean_ms": 0.30331120267510414,
+        "p50_ms": 0.3020800054073334,
+        "p95_ms": 0.3123199939727783
+      },
+      "speedup_fused": 1.1282722381455221,
+      "speedup_cached": 1.4610168996568018,
+      "peak_mib_eager": 24.916015625,
+      "peak_mib_fused": 24.6630859375,
+      "max_abs_diff_fused": 1.1920928955078125e-07,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          4,
+          32,
+          64
+        ],
+        [
+          4,
+          4,
+          32,
+          64
+        ]
+      ],
+      "kv_fusion_active": true
+    }
+  },
+  "sdpa_profiler_keys": [
+    "aten::scaled_dot_product_attention",
+    "aten::_scaled_dot_product_flash_attention",
+    "aten::_flash_attention_forward",
+    "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::half_t> >, false, false, false, false, false, true, false, false>(pytorch_flash::Flash_fwd_params)"
+  ],
+  "sdpa_masked_profiler_keys": [
+    "aten::scaled_dot_product_attention",
+    "aten::_scaled_dot_product_efficient_attention",
+    "fmha_cutlassF_f16_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+}

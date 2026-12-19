@@ -1,0 +1,164 @@
+{
+  "status": "complete",
+  "valid_pairs": 8,
+  "fine_wins": 7,
+  "invalid_attempts": 2,
+  "selection": "fine7 DAE + native FSMN C0 as shared working baseline; long-case p50 favors original in this two-pair sample",
+  "endpoint_to_result": [
+    {
+      "case": "short",
+      "target_seconds": 1.54,
+      "repeats_per_arm": 2,
+      "baseline": {
+        "trials_seconds": [
+          4.550911252000333,
+          4.54271436199997
+        ],
+        "p50_seconds": 4.546812807000151
+      },
+      "fine": {
+        "trials_seconds": [
+          4.519579566000175,
+          4.440262471001006
+        ],
+        "p50_seconds": 4.47992101850059
+      },
+      "p50_reduction_percent": 1.4711797326816711
+    },
+    {
+      "case": "middle",
+      "target_seconds": 3.28,
+      "repeats_per_arm": 2,
+      "baseline": {
+        "trials_seconds": [
+          7.152298435000375,
+          7.220221913000387
+        ],
+        "p50_seconds": 7.186260174000381
+      },
+      "fine": {
+        "trials_seconds": [
+          6.571026042000085,
+          6.6045241949996125
+        ],
+        "p50_seconds": 6.587775118499849
+      },
+      "p50_reduction_percent": 8.328185189646053
+    },
+    {
+      "case": "long",
+      "target_seconds": 6.76,
+      "repeats_per_arm": 2,
+      "baseline": {
+        "trials_seconds": [
+          12.015670748000048,
+          11.327170476999527
+        ],
+        "p50_seconds": 11.671420612499787
+      },
+      "fine": {
+        "trials_seconds": [
+          13.076079343999481,
+          10.870316571999865
+        ],
+        "p50_seconds": 11.973197957999673
+      },
+      "p50_reduction_percent": -2.5856093745494135
+    },
+    {
+      "case": "negative",
+      "target_seconds": 2.412,
+      "repeats_per_arm": 2,
+      "baseline": {
+        "trials_seconds": [
+          6.700848590000533,
+          5.641006185000151
+        ],
+        "p50_seconds": 6.170927387500342
+      },
+      "fine": {
+        "trials_seconds": [
+          3.838970910000171,
+          3.6704645240006357
+        ],
+        "p50_seconds": 3.7547177170004034
+      },
+      "p50_reduction_percent": 39.15472535609713
+    }
+  ],
+  "long_pair_zero_trace": {
+    "baseline": {
+      "tail_seconds": 2.861692707000657,
+      "endpoint_to_b_final_seconds": 4.393721663000166,
+      "tail_end_to_b_final_seconds": 1.5300522910001875,
+      "nano_wall_seconds": 7.1452765930007445,
+      "speaker_cache_starts_after_tail": 7
+    },
+    "fine": {
+      "tail_seconds": 2.5079819620004855,
+      "endpoint_to_b_final_seconds": 7.308352070000172,
+      "tail_end_to_b_final_seconds": 4.785293010000646,
+      "nano_wall_seconds": 5.676989044000038,
+      "speaker_cache_starts_after_tail": 16
+    }
+  },
+  "pairs": [
+    {
+      "case": "short",
+      "repeat": 0,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": 0.03133168600015779
+    },
+    {
+      "case": "short",
+      "repeat": 1,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": 0.10245189099896379
+    },
+    {
+      "case": "middle",
+      "repeat": 0,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": 0.5812723930002903
+    },
+    {
+      "case": "middle",
+      "repeat": 1,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": 0.6156977180007743
+    },
+    {
+      "case": "long",
+      "repeat": 0,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": -1.0604085959994336
+    },
+    {
+      "case": "long",
+      "repeat": 1,
+      "pcm_exact": true,
+      "tokens_exact": true,
+      "saved_seconds": 0.4568539049996616
+    },
+    {
+      "case": "negative",
+      "repeat": 0,
+      "pcm_exact": true,
+      "tokens_exact": null,
+      "saved_seconds": 2.8618776800003616
+    },
+    {
+      "case": "negative",
+      "repeat": 1,
+      "pcm_exact": true,
+      "tokens_exact": null,
+      "saved_seconds": 1.9705416609995154
+    }
+  ],
+  "raw_report_sha256": "1dfbecfa994b8db2ad54a85e84a19e522828c307bcba7a55b34aabae80c2c9f8"
+}

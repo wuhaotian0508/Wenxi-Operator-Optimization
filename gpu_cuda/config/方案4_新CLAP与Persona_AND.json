@@ -1,0 +1,9 @@
+{
+  "name": "方案4：新版 CLAP-v2 v7 AND ReDimNet 三尺度 + Persona",
+  "gate": "v2_clap_joint_v2 AND persona_redimnet_persona",
+  "result_source": "Former-Version-4/outputs/precision_best_testa_evaluation.json",
+  "metrics": {"CER": 0.22718671152228764, "RR": 0.9578059071729957, "positive_recall": 0.8848973607038123, "accuracy_points_out_of_80": 69.22476782602831},
+  "operator_profile": "config/operator_optimization_profile.json",
+  "pros": ["四组中 RR 最高", "可计算的 80 分精度项最高", "新版 CLAP 与 Persona 形成互补拒识证据"],
+  "cons": ["AND 导致正样本误拒增加，CER 比方案2 高 2.0816 个百分点", "计算量和显存最高风险", "Persona 端到端速度/显存尚未完成实测"]
+}

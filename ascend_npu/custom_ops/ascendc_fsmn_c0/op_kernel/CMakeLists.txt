@@ -1,0 +1,2 @@
+npu_op_kernel_sources(ascendc_kernels OP_TYPE FsmnCZeroExact KERNEL_FILE fsmn_c_zero_exact.cpp)
+npu_op_kernel_library(ascendc_kernels SRC_BASE ${CMAKE_CURRENT_SOURCE_DIR}/ TILING_LIBRARY cust_optiling)

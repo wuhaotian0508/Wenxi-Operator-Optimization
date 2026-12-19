@@ -1,0 +1,135 @@
+{
+  "torch": "2.9.1+cu126",
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "shape": {
+    "batch": 4,
+    "query": 128,
+    "keyword": 32,
+    "features": 256
+  },
+  "versions": {
+    "Version-0": {
+      "eager": {
+        "mean_ms": 0.4413804793357849,
+        "p50_ms": 0.43827199935913086,
+        "p95_ms": 0.45158401131629944
+      },
+      "fused": {
+        "mean_ms": 0.3941536033153534,
+        "p50_ms": 0.392192006111145,
+        "p95_ms": 0.4044800102710724
+      },
+      "cached": {
+        "mean_ms": 0.3152492773532867,
+        "p50_ms": 0.31334400177001953,
+        "p95_ms": 0.3246079981327057
+      },
+      "speedup_fused": 1.117493453537977,
+      "speedup_cached": 1.3986928005113144,
+      "peak_mib_eager": 14.515625,
+      "peak_mib_fused": 17.7724609375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          32,
+          256
+        ],
+        [
+          4,
+          32,
+          256
+        ]
+      ],
+      "kv_fusion_active": true
+    },
+    "Version-1": {
+      "eager": {
+        "mean_ms": 0.4529548799991608,
+        "p50_ms": 0.45158401131629944,
+        "p95_ms": 0.4607999920845032
+      },
+      "fused": {
+        "mean_ms": 0.3954662412405014,
+        "p50_ms": 0.39417600631713867,
+        "p95_ms": 0.4034560024738312
+      },
+      "cached": {
+        "mean_ms": 0.3004204815626144,
+        "p50_ms": 0.29900801181793213,
+        "p95_ms": 0.3092480003833771
+      },
+      "speedup_fused": 1.1456405364079225,
+      "speedup_cached": 1.5102739507571181,
+      "peak_mib_eager": 24.916015625,
+      "peak_mib_fused": 24.6630859375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          4,
+          32,
+          64
+        ],
+        [
+          4,
+          4,
+          32,
+          64
+        ]
+      ],
+      "kv_fusion_active": true
+    },
+    "Version-2": {
+      "eager": {
+        "mean_ms": 0.4414086389541626,
+        "p50_ms": 0.43935999274253845,
+        "p95_ms": 0.45260798931121826
+      },
+      "fused": {
+        "mean_ms": 0.3941760015487671,
+        "p50_ms": 0.392192006111145,
+        "p95_ms": 0.4105280041694641
+      },
+      "cached": {
+        "mean_ms": 0.3040697628259659,
+        "p50_ms": 0.30214399099349976,
+        "p95_ms": 0.31334400177001953
+      },
+      "speedup_fused": 1.1202675880599828,
+      "speedup_cached": 1.4541410911329054,
+      "peak_mib_eager": 24.916015625,
+      "peak_mib_fused": 24.6630859375,
+      "max_abs_diff_fused": 8.940696716308594e-08,
+      "max_abs_diff_cached": 0.0,
+      "kv_shapes": [
+        [
+          4,
+          4,
+          32,
+          64
+        ],
+        [
+          4,
+          4,
+          32,
+          64
+        ]
+      ],
+      "kv_fusion_active": true
+    }
+  },
+  "sdpa_profiler_keys": [
+    "aten::scaled_dot_product_attention",
+    "aten::_scaled_dot_product_flash_attention",
+    "aten::_flash_attention_forward",
+    "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::half_t> >, false, false, false, false, false, true, false, false>(pytorch_flash::Flash_fwd_params)"
+  ],
+  "sdpa_masked_profiler_keys": [
+    "aten::scaled_dot_product_attention",
+    "aten::_scaled_dot_product_efficient_attention",
+    "fmha_cutlassF_f16_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+}

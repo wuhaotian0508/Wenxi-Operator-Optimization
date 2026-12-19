@@ -1,0 +1,78 @@
+{
+  "temporal": {
+    "path": "temporal_32x384.om",
+    "batch": 32,
+    "steps": 384,
+    "sha256": "c620f00735cb79955457b0134d30644dfbf78a1be2ca5fa7b0af24e092387a63"
+  },
+  "band": {
+    "path": "band_384x32.om",
+    "batch": 384,
+    "steps": 32,
+    "sha256": "38157289c887e99ab3688e9029e2064b0369190fd3d8e9a8b2008454ef0ce5fb"
+  },
+  "io": "tensor",
+  "dtype": "fp32",
+  "buckets": {
+    "temporal": [
+      {
+        "path": "temporal_32x128.om",
+        "batch": 32,
+        "steps": 128,
+        "sha256": "81d4226dc375f4210f0801b1663a09f1168ffa5a6ddc74631afec15ade65304f"
+      },
+      {
+        "path": "temporal_32x192.om",
+        "batch": 32,
+        "steps": 192,
+        "sha256": "792b658dff7f2edb32e37cc66b2ef1b654eadd6a04a6b9f89560c62e644cb0fb"
+      },
+      {
+        "path": "temporal_32x256.om",
+        "batch": 32,
+        "steps": 256,
+        "sha256": "39e2d347be9fb21bf9176ee90a09b1e3695ab7e6663e21a05ed3724786ef56e8"
+      }
+    ],
+    "band": [
+      {
+        "path": "band_256x32.om",
+        "batch": 256,
+        "steps": 32,
+        "sha256": "1bddc35eb3a630ca653d9b53d5926684d8525e068401d6998695e18d3f291db2"
+      },
+      {
+        "path": "band_128x32.om",
+        "batch": 128,
+        "steps": 32,
+        "sha256": "b19e2aee1f8122efd5d31307545714dddebaa2a78de84389271fe5e521723181"
+      },
+      {
+        "path": "band_288x32.om",
+        "batch": 288,
+        "steps": 32,
+        "sha256": "1dfcc4fa38f79d57a0a86bd583e4fd034fe32a437b1e06b221386fb979931541"
+      },
+      {
+        "path": "band_224x32.om",
+        "batch": 224,
+        "steps": 32,
+        "sha256": "fd4c1473868e0bbaf044d0beef6451da80fe8d7a0fa5757f58e76851174a0f13"
+      },
+      {
+        "path": "band_112x32.om",
+        "batch": 112,
+        "steps": 32,
+        "sha256": "1eda3181bc124246c5c92beb01a0e28451918ab0efcb7f30ab2bac91b40d8c2e"
+      },
+      {
+        "path": "band_208x32.om",
+        "batch": 208,
+        "steps": 32,
+        "sha256": "6f11994e58d3f4a11013141111682a72b46d47dbe6be60f1fff113a55558ff3f"
+      }
+    ]
+  },
+  "validation_status": "passed",
+  "internal_arithmetic_precision_provenance": "not_verified_by_this_numeric_diagnostic"
+}

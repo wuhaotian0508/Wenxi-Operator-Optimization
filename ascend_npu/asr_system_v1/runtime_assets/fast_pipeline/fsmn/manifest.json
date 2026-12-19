@@ -1,0 +1,33 @@
+{
+  "vendor_dir": "f210_edge_fsmn",
+  "library": "f210_edge_fsmn_native.so",
+  "library_sha256": "d676aed3038bed5cee2894bb79bef8d95ed70fedfd02ae133359ebd1762d861a",
+  "source_sha256": {
+    "CMakeLists.txt": "dc239a5d616a9fa60a16c3cb157d5591c8252b360101b1b014e421fe1217f9d4",
+    "extension.cpp": "531ebaab5b70c46e768594de2be590f3a9da7d5c86df7b46a6d60b09eac3bdb6",
+    "op_host/fsmn_c_zero_exact_tiling.h": "400f4dfd4d23461e550b3fe0d4bdba759daf0b5abca0339dbad435d324666847",
+    "op_host/CMakeLists.txt": "ca39554607432a0faf900d3b39e464aa845f9b27990b3d7ea17e2c6d6906ea98",
+    "op_host/fsmn_c_zero_exact.cpp": "d0a44cc6dc88bf2fe8f48036dedb77a72005517d89700e3b57d98e6d816c49e2",
+    "op_kernel/CMakeLists.txt": "a77bc3bb0c9e6cf72e2381850b3717578f0a928f793f8d7a65b3ecd47d2b18d6",
+    "op_kernel/fsmn_c_zero_exact.cpp": "e3c7c633fa6e9f82f22997ac1f54d2ed99966519bfe396b6556683ef535932f8"
+  },
+  "torch": "2.6.0+cpu",
+  "validation_status": "fixed4_and_extra20_exact_full_encoder_and_complete_pipeline5pairs_per_case_passed",
+  "vendor_sha256": {
+    "version.info": "d11c846c29a24f25da283ce03372dfcaa15701aa476171f6645bb140dc9d0d90",
+    "op_api/lib/libcust_opapi.so": "4a22e30c870176b5ec00e3368c650dd98dacd46d28712e0f623afd0245bdb21d",
+    "op_api/include/aclnn_fsmn_c_zero_exact.h": "79dbed40fddfbe1557b413d2fce14bedf650a1b451d7a8454d2aacbaaaab2e30",
+    "framework/plugin/npu_supported_ops.json": "3b24d8b5b71eff8f8a16634af6a60dee3f3801196301d6faa424e47329c4f2bf",
+    "op_impl/ai_core/tbe/kernel/config/ascend310b/fsmn_c_zero_exact.json": "7b8317e39fa0314d3f62b8ea20dccab9e3ef04494f361151ebec011e49173f2b",
+    "op_impl/ai_core/tbe/kernel/config/ascend310b/binary_info_config.json": "779e78676976f7d377b8955f2840f31e8218a7b025b9a6e8a4386922b6600e82",
+    "op_impl/ai_core/tbe/kernel/ascend310b/fsmn_c_zero_exact/FsmnCZeroExact_d163b014cc6bf5a8872ed2b50f524604.json": "0b6c19bd7b314cf5ef9959e7960e2e69ed053131436cff4cfcda8c0fc2f3d16b",
+    "op_impl/ai_core/tbe/kernel/ascend310b/fsmn_c_zero_exact/FsmnCZeroExact_d163b014cc6bf5a8872ed2b50f524604.o": "f8f5a5645d9a104576a6d04a490bdaa21f317e4b065ec4c0e1db1f4c08bd3725",
+    "op_impl/ai_core/tbe/config/ascend310b/aic-ascend310b-ops-info.json": "6552d2be7921bbc5222280c7a730b370770eda2bf84a0283f6ed70ccc1581971",
+    "op_impl/ai_core/tbe/f210_edge_fsmn_impl/dynamic/fsmn_c_zero_exact.cpp": "e3c7c633fa6e9f82f22997ac1f54d2ed99966519bfe396b6556683ef535932f8",
+    "op_impl/ai_core/tbe/f210_edge_fsmn_impl/dynamic/fsmn_c_zero_exact.py": "3bdd9749591e5ecfaa48812509d3d14c82d343e8df0c8926b20b2e65dfbda6fc",
+    "op_impl/ai_core/tbe/op_tiling/liboptiling.so": "4d44c01c092b5c1b7e6276d762831243ce97c7ce4d80c766976665188725c9f9",
+    "op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so": "4d44c01c092b5c1b7e6276d762831243ce97c7ce4d80c766976665188725c9f9",
+    "op_proto/inc/op_proto.h": "34f0567e4d4d785d1131fa396073b40609095f9b30a95c1cc8edca8ab79f2a83",
+    "op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so": "fe86d7040e4575df9df46206f59caccfee77461ce2b942bbd89ec8f18dab1c9e"
+  }
+}

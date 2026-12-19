@@ -1,0 +1,51 @@
+{
+  "FsmnCZeroExact": {
+    "dynamicRankSupport": true,
+    "simplifiedKeyMode": 0,
+    "optionalInputMode": "gen_placeholder",
+    "optionalOutputMode": "gen_placeholder",
+    "params": {
+      "inputs": [
+        {
+          "name": "x",
+          "index": 0,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        },
+        {
+          "name": "weights",
+          "index": 1,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        },
+        {
+          "name": "indices",
+          "index": 2,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "out",
+          "index": 0,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        }
+      ]
+    },
+    "binaryList": [
+      {
+        "coreType": 2,
+        "simplifiedKey": [
+          "FsmnCZeroExact/d=0,p=1/1,2/0,2/3,2/1,3",
+          "FsmnCZeroExact/d=0,p=0/1,2/0,2/3,2/1,3",
+          "FsmnCZeroExact/d=1,p=1/1,2/0,2/3,2/1,3",
+          "FsmnCZeroExact/d=1,p=0/1,2/0,2/3,2/1,3"
+        ],
+        "binPath": "ascend310b/fsmn_c_zero_exact/FsmnCZeroExact_d163b014cc6bf5a8872ed2b50f524604.o",
+        "jsonPath": "ascend310b/fsmn_c_zero_exact/FsmnCZeroExact_d163b014cc6bf5a8872ed2b50f524604.json"
+      }
+    ]
+  }
+}

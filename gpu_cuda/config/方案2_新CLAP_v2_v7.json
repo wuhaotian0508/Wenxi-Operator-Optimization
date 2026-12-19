@@ -1,0 +1,9 @@
+{
+  "name": "方案2：新版 CLAP-v2 v7",
+  "gate": "new speech encoder + phone encoder with Former-Version-2 v7 head",
+  "result_source": "Former-Version-4/outputs/方案A_new_clap_v2_moss_v7.json",
+  "metrics": {"CER": 0.20637089991589572, "RR": 0.9113924050632911, "positive_recall": 0.9340175953079178, "accuracy_points_out_of_80": 68.20089997889687},
+  "operator_profile": "config/operator_optimization_profile.json",
+  "pros": ["四组中单 gate CER 最低", "较旧 CLAP CER 降低 0.5572 个百分点", "不运行 Persona，额外计算较少"],
+  "cons": ["RR 低于包含 Persona 的方案", "新版 CLAP 全量常驻稳态速度/显存尚未单独实测"]
+}

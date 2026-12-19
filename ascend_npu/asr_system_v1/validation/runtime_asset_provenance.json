@@ -1,0 +1,11 @@
+{
+  "dae": {
+    "source_packaged_manifest_sha256": "c7e40ba9aa2acd71b235916993b0d3bdbd85934d6c8e7b198c514c14d078427e",
+    "v1_manifest_sha256": "cfe48cbb704a40f98f2f588e89a1bb4a68a344a6ead1a1d7a35f0156f94bd226"
+  },
+  "fsmn": {
+    "source_packaged_manifest_sha256": "3a4eaa523450f7c704bf76e524700236ce41aee3edb661802d70ad08ce47a876",
+    "v1_manifest_sha256": "1cffd4b1dc7be04d73ef78692be44d4de55e712d627681f41e4bd90e4ddeec87"
+  },
+  "tested_configuration": "Runtime manifest values and binaries copied from the selected board-tested preset"
+}

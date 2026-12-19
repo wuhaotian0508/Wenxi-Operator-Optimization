@@ -1,0 +1,28 @@
+[
+  {
+    "case": "short",
+    "session": "dae48c8d1a914810a77c7f09b1cbd185",
+    "source": "full_target_screenshot_20261119",
+    "presence_scope": "full_command",
+    "beams": 1,
+    "endpoint_to_result": 3.6624990000000004,
+    "parts": [
+      1.1790210000000005,
+      1.034198,
+      1.44928
+    ]
+  },
+  {
+    "case": "long",
+    "session": "19ad9f52387143bfabd8c3c9fd2d921e",
+    "source": "full_target_screenshot_20261119",
+    "presence_scope": "full_command",
+    "beams": 1,
+    "endpoint_to_result": 10.858001,
+    "parts": [
+      2.525372000000001,
+      4.273252999999999,
+      4.059376
+    ]
+  }
+]

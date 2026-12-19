@@ -1,0 +1,10 @@
+{
+  "RmsNormNdCustom": {
+    "isGray": false,
+    "isHeavy": false
+  },
+  "SiluMulCustom": {
+    "isGray": false,
+    "isHeavy": false
+  }
+}

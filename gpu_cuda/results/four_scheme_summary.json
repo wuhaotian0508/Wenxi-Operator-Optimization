@@ -1,0 +1,12 @@
+{
+  "format": "former_version_3_four_scheme_summary_v1",
+  "test_set": {"name": "DatasetA TestA", "positive_samples": 1364, "negative_samples": 474, "reference_characters": 9512},
+  "scoring": "40 * (1 - CER) + 40 * RR; latency/memory normalization unavailable in PDF",
+  "operator_profile": "../config/operator_optimization_profile.json",
+  "schemes": [
+    {"id": 1, "name": "旧 CLAP-v7", "CER": 0.21194280908326324, "RR": 0.9029535864978903, "positive_recall": 0.9252199413489736, "accuracy_points_out_of_80": 67.64036758185973, "result": "方案A_old_clap_v7_baseline.json"},
+    {"id": 2, "name": "新版 CLAP-v2 v7", "CER": 0.20637089991589572, "RR": 0.9113924050632911, "positive_recall": 0.9340175953079178, "accuracy_points_out_of_80": 68.20089997889687, "result": "方案A_new_clap_v2_moss_v7.json"},
+    {"id": 3, "name": "ReDimNet 三尺度 + Persona", "CER": 0.207738, "RR": 0.9113924050632911, "positive_recall": 0.916422, "accuracy_points_out_of_80": 68.1462, "result": "gate_combination_ranking.json"},
+    {"id": 4, "name": "新版 CLAP-v2 v7 AND ReDimNet 三尺度 + Persona", "CER": 0.22718671152228764, "RR": 0.9578059071729957, "positive_recall": 0.8848973607038123, "accuracy_points_out_of_80": 69.22476782602831, "result": "precision_best_testa_evaluation.json"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "方案3：ReDimNet 三尺度 + Persona",
+  "gate": "persona_redimnet_persona",
+  "result_source": "Former-Version-4/outputs/precision_best_testa_evaluation.json (combination ranking source)",
+  "metrics": {"CER": 0.2077380000000000, "RR": 0.9113924050632911, "positive_recall": 0.9164222873900293, "accuracy_points_out_of_80": 68.1462},
+  "operator_profile": "config/operator_optimization_profile.json",
+  "pros": ["不依赖 MossFormer v7 支路", "Persona 与三尺度 ReDimNet 对 OOD 拒识有帮助"],
+  "cons": ["需要 WavLM/Persona 额外前向", "CER 略高于新版 CLAP-v2", "组件级速度/显存因 checkpoint 权限未完成实测"]
+}

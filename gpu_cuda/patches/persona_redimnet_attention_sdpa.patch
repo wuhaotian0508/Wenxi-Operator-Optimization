@@ -1,0 +1,36 @@
+--- a/src/redimnet2/layers/attention.py
++++ b/src/redimnet2/layers/attention.py
+@@
+-import math
++import math
++import os
+@@
+         rope_base: float = 10000.0,
+         rope_max_seq_len: int = 4096,
++        use_sdpa: Optional[bool] = None,
+@@
+         self.qk_norm = qk_norm
+         self.qk_rope = qk_rope
++        if use_sdpa is None:
++            use_sdpa = os.getenv("FORMER_USE_SDPA", "1").lower() in {"1", "true", "yes", "on"}
++        self.use_sdpa = bool(use_sdpa) and hasattr(F, "scaled_dot_product_attention")
+@@
+-        src_len = key_states.size(1)
+-        attn_weights = torch.bmm(query_states, key_states.transpose(1, 2)) * self.scaling
+-        attn_weights = F.softmax(attn_weights, dim=-1)
+-
+-        attn_probs = F.dropout(attn_weights, p=self.dropout, training=self.training)
+-
+-        attn_output = torch.bmm(attn_probs, value_states)
++        if self.use_sdpa:
++            q = query_states.view(bsz, self.num_heads, tgt_len, self.head_dim)
++            k = key_states.view(bsz, self.num_heads, tgt_len, self.head_dim)
++            v = value_states.view(bsz, self.num_heads, tgt_len, self.head_dim)
++            attn_output = F.scaled_dot_product_attention(
++                q, k, v, dropout_p=self.dropout if self.training else 0.0
++            ).reshape(bsz * self.num_heads, tgt_len, self.head_dim)
++        else:
++            attn_weights = torch.bmm(query_states, key_states.transpose(1, 2)) * self.scaling
++            attn_weights = F.softmax(attn_weights, dim=-1)
++            attn_probs = F.dropout(attn_weights, p=self.dropout, training=self.training)
++            attn_output = torch.bmm(attn_probs, value_states)

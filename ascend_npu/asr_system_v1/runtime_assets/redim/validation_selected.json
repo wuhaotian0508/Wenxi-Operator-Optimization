@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "scope": "Original frozen ReDimNet neural graph",
+  "cases": [
+    {
+      "name": "enrollment",
+      "shape": [
+        1,
+        72,
+        149
+      ],
+      "seconds": [
+        0.359587315000681,
+        0.3558282630001486,
+        0.3611389199995756,
+        0.3577958940004464,
+        0.35805712599903927,
+        0.35909553700003016
+      ],
+      "max_abs_error": 0.0005669295787811279,
+      "cosine": 0.9999967217445374,
+      "status": "passed"
+    },
+    {
+      "name": "command",
+      "om": "output/f210/redim/command_precise.om",
+      "shape": [
+        1,
+        72,
+        199
+      ],
+      "seconds": [
+        0.48483888499868044,
+        0.4810287910004263,
+        0.4883037660001719,
+        0.4889178770008584,
+        0.4868873920004262,
+        0.49591553599930194
+      ],
+      "max_abs_error": 0.0004078187048435211,
+      "cosine": 0.9999980330467224,
+      "status": "passed"
+    }
+  ],
+  "source_reports": [
+    "validation_enrollment.json",
+    "validation_precise.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": "former_version_3_scheme_a_v1",
+  "name": "新版 CLAP-v2 Moss-v7（效率优先）",
+  "test_set": "DatasetA TestA",
+  "models": {
+    "speech_encoder": "/root/sj-tmp/binghao.cai/DAE-TSE-main/ckpt/mossformer_clap_ipa_joint_v2_b8/best.pt",
+    "phone_encoder": "/root/sj-tmp/binghao.cai/DAE-TSE-main/clap-ipa-main/clap-ipa-base-phone/pytorch_model.bin",
+    "v7_gate": "/root/sj-tmp/haotian.wu/Former-Version-2/rejection/optional_moss_v7/end2end_external_ctc_blend_v7.pkl"
+  },
+  "gate": {"rule": "v2_clap_joint_v2", "threshold": 0.4995456551604446},
+  "metrics": {
+    "positive_samples": 1364,
+    "negative_samples": 474,
+    "reference_characters": 9512,
+    "CER": 0.20637089991589572,
+    "RR": 0.9113924050632911,
+    "positive_recall": 0.9340175953079178,
+    "accuracy_points_out_of_80": 68.20089997889687,
+    "AUC": 0.973218815348256
+  },
+  "latency_ms": null,
+  "peak_memory_mib": null,
+  "latency_memory_note": "新版 CLAP-v2 全量常驻稳态尚未单独压测；已有 Version-2 单样本冷启动 smoke 约 40 s、GPU 峰值约 3908 MiB。"
+}

@@ -1,0 +1,71 @@
+batch_size: 48
+epoch: 150
+fetch_key: mixspeech,mixspeech_len,phn_label,phn_label_len,keyword,keyword_len,bpe_label,bpe_label_len,target,spk_label
+keyword_selection_conf:
+  config:
+    positive_prob: 1
+    sample_config:
+      continuous: true
+      keyword_length_range:
+      - 2
+      - 6
+    special_token:
+      eok: 5003
+      peok: 72
+      psok: 71
+      punk: 73
+      sok: 5002
+      unk: 1
+      with_trans: true
+    use_filler_label_for_neg: false
+  selection_strategy: random_sample
+length_key: mixspeech,speech,keyword
+meta_save_config:
+  save_dir: xxx
+  use: false
+num_workers: 9
+shuffle: true
+speech_config:
+  data_type: raw
+  feats_config:
+    frame_length: 25
+    frame_shift: 10
+    num_mel_bins: 80
+  feats_type: fbank
+  mix_config:
+    max_or_min: max
+    wav_shift_config:
+      sampler: uniform
+      sampler_config:
+        high: 1.0
+        low: 0.0
+      shift_seconds: 3
+      wav_shift_prob: 0.3
+    wav_shift_type: fixed_shift_duration
+  noise_interference:
+    corrupt_list: aishell_ke_data/noise.cutted.scp
+    num_corrupt: 1
+    prob: 0.5
+    sampler: uniform
+    sampler_config:
+      low: 0.2
+    use: false
+  post_feats_config:
+    splice_config:
+      left_context: 5
+      right_context: 5
+    subsample_rate: 3
+    use: false
+  return_raw: true
+  speech_interference:
+    num_corrupt: 1
+    sampler: uniform
+    sampler_config:
+      high: 0.9
+      low: 0.1
+    use: true
+start_epoch: 0
+sv_config:
+  spk2cls: data/dump/speaker_label/spk2cls.json
+train_list: data/dump/datalist/train-860.jsonl
+valid_list: data/dump/datalist/valid.jsonl

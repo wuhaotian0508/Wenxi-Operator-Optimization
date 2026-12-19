@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "launcher": "run_system_optimized.sh",
+  "raw_report": "output/smoke_20261118_134024/results.json",
+  "raw_report_sha256": "0b9d77f7ad9a3705b099e22da8144e53188fa36d8b8b3afedeeac7d1b72070d2",
+  "warmup_endpoint_seconds": 127.34724609900059,
+  "valid_repeats_per_case": 1,
+  "pcm_tokens_and_decision_match": true,
+  "rows": [
+    {
+      "case": "short",
+      "session_id": "1fbb1a6dfa6f4b32bd7a46b4020ff284",
+      "output": "打开客厅的空调",
+      "pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 28160,
+          "rate": 16000,
+          "sha256": "f76eeaa778d87aa5d7a5c42ba132a6b9d72a91675e122639906cd1d86d643c70"
+        }
+      },
+      "raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ],
+      "c0": {
+        "calls_total": 140,
+        "fallback_calls_total": 0
+      },
+      "endpoint_to_result_seconds": 4.33618960900003,
+      "target_end_to_result_seconds": 4.946189608999703,
+      "timing_valid": true,
+      "c0_calls": 70
+    },
+    {
+      "case": "middle",
+      "session_id": "46936e65f8024e579937e32ce76cde53",
+      "output": "打开客厅的空调打开客厅的空调",
+      "pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 56000,
+          "rate": 16000,
+          "sha256": "37f74b7851d6bbf36f18c98c98f851a2e1fbfda6b0112367f787dcf95289e825"
+        }
+      },
+      "raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ],
+      "c0": {
+        "calls_total": 210,
+        "fallback_calls_total": 0
+      },
+      "endpoint_to_result_seconds": 7.139904123000633,
+      "target_end_to_result_seconds": 7.749904123000306,
+      "timing_valid": true,
+      "c0_calls": 70
+    },
+    {
+      "case": "long",
+      "session_id": "1b33f33747af4e5ea143a1273565d493",
+      "output": "打开客厅的空调打开客厅的空调打开客厅的空调打开客厅的空调",
+      "pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 111680,
+          "rate": 16000,
+          "sha256": "b7f5d401b227b736da69d7432f52a99d0b8628e443f64c167f9bbab7c3ab60fa"
+        }
+      },
+      "raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ],
+      "c0": {
+        "calls_total": 280,
+        "fallback_calls_total": 0
+      },
+      "endpoint_to_result_seconds": 11.259533622999697,
+      "target_end_to_result_seconds": 11.86953362299937,
+      "timing_valid": true,
+      "c0_calls": 70
+    },
+    {
+      "case": "negative",
+      "session_id": "33ff82ebdc0c4a3981101e2663be72f5",
+      "output": "NULL",
+      "pcm": {
+        "a": {
+          "samples": 16000,
+          "rate": 16000,
+          "sha256": "6a377012bf496d22d293b232badeb8723fbf25f92095449e0c56b6a5b98ded45"
+        },
+        "b": {
+          "samples": 43520,
+          "rate": 16000,
+          "sha256": "260d5b45c0c48d75662ef8b1819e69b128e24da46fa2536e436d5169aee72ee6"
+        }
+      },
+      "raw_token_ids": null,
+      "c0": {
+        "calls_total": 350,
+        "fallback_calls_total": 0
+      },
+      "endpoint_to_result_seconds": 4.309542699999838,
+      "target_end_to_result_seconds": 4.919542699999511,
+      "timing_valid": true,
+      "c0_calls": 70
+    }
+  ]
+}

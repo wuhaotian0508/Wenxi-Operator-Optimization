@@ -1,0 +1,33 @@
+{
+  "status": "short_long_validated",
+  "launch": "run_system_optimized.sh",
+  "live_launch": "run_live_assistant.sh",
+  "board": "Orange Pi AI Pro / Ascend 310B1",
+  "beams": 1,
+  "presence_scope": "full_command",
+  "presence_internal_schedule": "serial",
+  "threshold": 0.59,
+  "first_dae_seconds": 2.0,
+  "next_dae_seconds": 3.0,
+  "overlap_seconds": 0.15,
+  "early_short_dae_silence_ms": 300,
+  "command_vad_silence_ms": 700,
+  "evidence": "output/full_target_screenshot_20261119/results.json",
+  "cases": [
+    {
+      "case": "short",
+      "seconds": [
+        3.662498632000279
+      ],
+      "measured_rounds": 1
+    },
+    {
+      "case": "long",
+      "seconds": [
+        10.858001386999604
+      ],
+      "measured_rounds": 1
+    }
+  ],
+  "previous_first_window_evidence": "validation/first_window_preset_20261119.json"
+}

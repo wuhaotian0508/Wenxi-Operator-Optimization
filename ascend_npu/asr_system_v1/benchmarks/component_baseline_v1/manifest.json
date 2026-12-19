@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "name": "short",
+      "requested_session": "203205308af04b1c9132923463bc81d0",
+      "archived_session": "203205308af04b1c9132923463bc81d0",
+      "b": "benchmarks/component_baseline_v1/short/b.wav",
+      "a": "benchmarks/component_baseline_v1/short/a.wav",
+      "raw": "benchmarks/component_baseline_v1/short/raw.wav",
+      "reference": "打开客厅的空调",
+      "source_target_seconds": 1.54,
+      "b_samples": 28160,
+      "b_seconds": 1.76,
+      "b_sha256": "79361ce38fc2e7bba9afcb71cb35e9e5ad16e5e964ddd394b5c9ffbbfd5e2bd0",
+      "b_pcm_sha256": "136a4833bbd921ee8073aebcc5ed6b9d920ae9a2cc20f0089b8d711e4050b3c3",
+      "target_present": true,
+      "wake_mix": "benchmarks/component_baseline_v1/short/wake_mix.wav",
+      "assets": {
+        "wake_mix": {
+          "path": "benchmarks/component_baseline_v1/short/wake_mix.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "e0e2e89b6b8996254618ffc9d54fbe5be2842ed9106d9628db76616f746a30ef",
+          "pcm_sha256": "9497c063f090c0fc39884e689e1ec5a1717f78df3a7aa2bec43dc194bdb92976"
+        },
+        "a": {
+          "path": "benchmarks/component_baseline_v1/short/a.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "a47b13e21a61dac27bf673d82f69bf34e570c71fde3b2fadeeb50ed13d6e3f35",
+          "pcm_sha256": "6716214d7aeecdd29941f36114c7c39e150fb08dd26f0cdf6b3a04051ab97521"
+        },
+        "raw": {
+          "path": "benchmarks/component_baseline_v1/short/raw.wav",
+          "samples": 28160,
+          "seconds": 1.76,
+          "file_sha256": "3bee849c23b8b5f8b1512f4add6f48acddcd8ab21f6460805ee0fa3c5cfdcf42",
+          "pcm_sha256": "4932a154aef61efbc484ac1aa2e2343ea28c67ba4153d1040df498c9b5e656f4"
+        },
+        "b": {
+          "path": "benchmarks/component_baseline_v1/short/b.wav",
+          "samples": 28160,
+          "seconds": 1.76,
+          "file_sha256": "79361ce38fc2e7bba9afcb71cb35e9e5ad16e5e964ddd394b5c9ffbbfd5e2bd0",
+          "pcm_sha256": "136a4833bbd921ee8073aebcc5ed6b9d920ae9a2cc20f0089b8d711e4050b3c3"
+        }
+      },
+      "expected_output": "打开客厅的空调",
+      "expected_accept": true,
+      "dae_windows": [
+        {
+          "name": "first_or_full",
+          "start_sample": 0,
+          "samples": 28160
+        }
+      ],
+      "expected_pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 28160,
+          "rate": 16000,
+          "sha256": "f76eeaa778d87aa5d7a5c42ba132a6b9d72a91675e122639906cd1d86d643c70"
+        }
+      },
+      "expected_raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ]
+    },
+    {
+      "name": "middle",
+      "requested_session": "61d28508d67f4cada90e14cdea3a88d3",
+      "archived_session": "ecd57117c2f548a78ff8bc5855ae6a77",
+      "b": "benchmarks/component_baseline_v1/middle/b.wav",
+      "a": "benchmarks/component_baseline_v1/middle/a.wav",
+      "raw": "benchmarks/component_baseline_v1/middle/raw.wav",
+      "reference": "打开客厅的空调打开客厅的空调",
+      "source_target_seconds": 3.28,
+      "b_samples": 56000,
+      "b_seconds": 3.5,
+      "b_sha256": "ea7169f1f854040f2d237bbadd6a305b5e0cd973613dac68c5cf93c027d09b1a",
+      "b_pcm_sha256": "5e2fbc861cace4ea12939cb74b1934bc6e26e05c89c54fb428993f5d70ed31ab",
+      "target_present": true,
+      "wake_mix": "benchmarks/component_baseline_v1/middle/wake_mix.wav",
+      "assets": {
+        "wake_mix": {
+          "path": "benchmarks/component_baseline_v1/middle/wake_mix.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "e0e2e89b6b8996254618ffc9d54fbe5be2842ed9106d9628db76616f746a30ef",
+          "pcm_sha256": "9497c063f090c0fc39884e689e1ec5a1717f78df3a7aa2bec43dc194bdb92976"
+        },
+        "a": {
+          "path": "benchmarks/component_baseline_v1/middle/a.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "a47b13e21a61dac27bf673d82f69bf34e570c71fde3b2fadeeb50ed13d6e3f35",
+          "pcm_sha256": "6716214d7aeecdd29941f36114c7c39e150fb08dd26f0cdf6b3a04051ab97521"
+        },
+        "raw": {
+          "path": "benchmarks/component_baseline_v1/middle/raw.wav",
+          "samples": 56000,
+          "seconds": 3.5,
+          "file_sha256": "82e9c96c11abd3edfc94bdbdce504f6fa39b5f0d7983df7e65cf7d3429d6198c",
+          "pcm_sha256": "447550d025bd3c97178ebc34eff3c13a602c5718cbadc3d542846803a9718933"
+        },
+        "b": {
+          "path": "benchmarks/component_baseline_v1/middle/b.wav",
+          "samples": 56000,
+          "seconds": 3.5,
+          "file_sha256": "ea7169f1f854040f2d237bbadd6a305b5e0cd973613dac68c5cf93c027d09b1a",
+          "pcm_sha256": "5e2fbc861cace4ea12939cb74b1934bc6e26e05c89c54fb428993f5d70ed31ab"
+        }
+      },
+      "expected_output": "打开客厅的空调打开客厅的空调",
+      "expected_accept": true,
+      "dae_windows": [
+        {
+          "name": "first_or_full",
+          "start_sample": 0,
+          "samples": 32000
+        },
+        {
+          "name": "tail",
+          "start_sample": 29600,
+          "samples": 26400
+        }
+      ],
+      "expected_pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 56000,
+          "rate": 16000,
+          "sha256": "37f74b7851d6bbf36f18c98c98f851a2e1fbfda6b0112367f787dcf95289e825"
+        }
+      },
+      "expected_raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ]
+    },
+    {
+      "name": "long",
+      "requested_session": "15ea8622d98944d38eddb87ac88ac4f8",
+      "archived_session": "15ea8622d98944d38eddb87ac88ac4f8",
+      "b": "benchmarks/component_baseline_v1/long/b.wav",
+      "a": "benchmarks/component_baseline_v1/long/a.wav",
+      "raw": "benchmarks/component_baseline_v1/long/raw.wav",
+      "reference": "打开客厅的空调打开客厅的空调打开客厅的空调打开客厅的空调",
+      "source_target_seconds": 6.76,
+      "b_samples": 111680,
+      "b_seconds": 6.98,
+      "b_sha256": "c350e6c0be326253a4787dde3a580fe234f16ca3e97f40e93a68bec2e9069390",
+      "b_pcm_sha256": "ee0021c8863161b2c51d20d6f04c7caaf789be4101afb3809a01ebcba55d7e88",
+      "target_present": true,
+      "wake_mix": "benchmarks/component_baseline_v1/long/wake_mix.wav",
+      "assets": {
+        "wake_mix": {
+          "path": "benchmarks/component_baseline_v1/long/wake_mix.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "e0e2e89b6b8996254618ffc9d54fbe5be2842ed9106d9628db76616f746a30ef",
+          "pcm_sha256": "9497c063f090c0fc39884e689e1ec5a1717f78df3a7aa2bec43dc194bdb92976"
+        },
+        "a": {
+          "path": "benchmarks/component_baseline_v1/long/a.wav",
+          "samples": 17280,
+          "seconds": 1.08,
+          "file_sha256": "a47b13e21a61dac27bf673d82f69bf34e570c71fde3b2fadeeb50ed13d6e3f35",
+          "pcm_sha256": "6716214d7aeecdd29941f36114c7c39e150fb08dd26f0cdf6b3a04051ab97521"
+        },
+        "raw": {
+          "path": "benchmarks/component_baseline_v1/long/raw.wav",
+          "samples": 111680,
+          "seconds": 6.98,
+          "file_sha256": "5e96d3f31b0638595dfce6b975a8ad36d6ff60b9a20ccf7aa47de7cad471a6d6",
+          "pcm_sha256": "2617a79f6b709623290e7742e0fd016e7c632a15ac03cca42622284ab2326c3a"
+        },
+        "b": {
+          "path": "benchmarks/component_baseline_v1/long/b.wav",
+          "samples": 111680,
+          "seconds": 6.98,
+          "file_sha256": "c350e6c0be326253a4787dde3a580fe234f16ca3e97f40e93a68bec2e9069390",
+          "pcm_sha256": "ee0021c8863161b2c51d20d6f04c7caaf789be4101afb3809a01ebcba55d7e88"
+        }
+      },
+      "expected_output": "打开客厅的空调打开客厅的空调打开客厅的空调打开客厅的空调",
+      "expected_accept": true,
+      "dae_windows": [
+        {
+          "name": "first_or_full",
+          "start_sample": 0,
+          "samples": 32000
+        },
+        {
+          "name": "tail",
+          "start_sample": 75200,
+          "samples": 36480
+        }
+      ],
+      "expected_pcm": {
+        "a": {
+          "samples": 17600,
+          "rate": 16000,
+          "sha256": "7e7c4630931f900abdaad798b2fc94c0e156accb92ddd5a8f72dc8ecbd1bc937"
+        },
+        "b": {
+          "samples": 111680,
+          "rate": 16000,
+          "sha256": "b7f5d401b227b736da69d7432f52a99d0b8628e443f64c167f9bbab7c3ab60fa"
+        }
+      },
+      "expected_raw_token_ids": [
+        [
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          3837,
+          104089,
+          106234,
+          9370,
+          102317,
+          1773,
+          151645
+        ]
+      ]
+    },
+    {
+      "name": "negative",
+      "target_present": false,
+      "reference": null,
+      "source_target_seconds": 2.412,
+      "wake_mix": "benchmarks/component_baseline_v1/negative/wake_mix.wav",
+      "a": "benchmarks/component_baseline_v1/negative/a.wav",
+      "raw": "benchmarks/component_baseline_v1/negative/raw.wav",
+      "b": "benchmarks/component_baseline_v1/negative/b.wav",
+      "assets": {
+        "wake_mix": {
+          "path": "benchmarks/component_baseline_v1/negative/wake_mix.wav",
+          "samples": 16320,
+          "seconds": 1.02,
+          "file_sha256": "fed55238940c4916a344ca6da40e198fc413f145171984ee73d9d6857745f60d",
+          "pcm_sha256": "69302f24460ef277ed13c21ceaf01acd6acb73ab348752ada8083c98bca51323"
+        },
+        "a": {
+          "path": "benchmarks/component_baseline_v1/negative/a.wav",
+          "samples": 16320,
+          "seconds": 1.02,
+          "file_sha256": "ca0426f2a0891ce7e32032c37d1de82dc671e49f86532ae00a081d1a9d733cc8",
+          "pcm_sha256": "3ade0b57a032968fe81dc251c4ad749abfdfaead887d469a5e62357755462b2e"
+        },
+        "raw": {
+          "path": "benchmarks/component_baseline_v1/negative/raw.wav",
+          "samples": 43200,
+          "seconds": 2.7,
+          "file_sha256": "12eb8ea03e3cf635a46103f78562beebe7876e1f2ff26da6a400bd19df95050e",
+          "pcm_sha256": "c86f5f032acc07c43aa9ec172ccf64c778f98d7143bfb6ad306bc6951c193bdf"
+        },
+        "b": {
+          "path": "benchmarks/component_baseline_v1/negative/b.wav",
+          "samples": 43200,
+          "seconds": 2.7,
+          "file_sha256": "72218d1bcc59307d584c68d59ca5f31298428e285635b02992b51b2dfce21090",
+          "pcm_sha256": "2c78aec8e66db7033ccad7be7403fcb515bb81b71bd4a0c30bad96038fda8bb8"
+        }
+      },
+      "b_seconds": 2.7,
+      "expected_output": "NULL",
+      "expected_accept": false,
+      "dae_windows": [
+        {
+          "name": "first_or_full",
+          "start_sample": 0,
+          "samples": 32000
+        },
+        {
+          "name": "tail",
+          "start_sample": 29600,
+          "samples": 13600
+        }
+      ],
+      "expected_pcm": {
+        "a": {
+          "samples": 16000,
+          "rate": 16000,
+          "sha256": "6a377012bf496d22d293b232badeb8723fbf25f92095449e0c56b6a5b98ded45"
+        },
+        "b": {
+          "samples": 43520,
+          "rate": 16000,
+          "sha256": "260d5b45c0c48d75662ef8b1819e69b128e24da46fa2536e436d5169aee72ee6"
+        }
+      },
+      "expected_raw_token_ids": null
+    }
+  ],
+  "wake_word": "你好科慕",
+  "fixed_configuration": {
+    "beams": 4,
+    "max_new_tokens": 64,
+    "threshold": 0.59,
+    "lora": "F210 merged",
+    "cpu_threads": 2,
+    "nano_preset": "experiments/nano_presence/run.sh",
+    "target_embedding_cache": "none",
+    "references": "once before timing",
+    "nano_beam_indices": false
+  },
+  "scores": {
+    "nano": "CER on positive cases; raw tokens compared separately",
+    "presence": "probability, threshold decision, per-case correct; FAR/FRR are small-set counts only",
+    "dae": "same-window baseline PCM max error + sample count; clean reference unavailable, SI-SDR unscored",
+    "latency": "Nano Solo, Presence Solo, Joint completion; DAE window completion separately"
+  },
+  "limitation": "Positive fixtures are controlled repetitions of one utterance, for length/speed regression, not natural multi-utterance quality validation."
+}

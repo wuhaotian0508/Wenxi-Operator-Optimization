@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Build & Native Artifacts
+build/
+dist/
+*.so
+*.o
+*.a
+*.dll
+*.exe
+kernel_meta/
+atc_data/
+
+# Model Weights, Static Graphs & Datasets
+*.pt
+*.pth
+*.bin
+*.onnx
+*.om
+*.gguf
+*.safetensors
+*.wav
+*.flac
+*.pcm
+*.mp3
+*.mp4
+*.zip
+*.tar
+*.tar.gz
+checkpoints/
+models/
+model/
+output/
+outputs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
