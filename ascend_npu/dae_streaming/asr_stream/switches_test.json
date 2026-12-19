@@ -1,0 +1,293 @@
+{
+  "scope": "demo switches",
+  "items": [
+    {
+      "variant": "base",
+      "id": 0,
+      "dur": 4.36,
+      "ms": 17295.8,
+      "p": 0.9817,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 2.8,
+        "decode_seconds": 8.1,
+        "total_seconds": 17.3
+      },
+      "decode_ms": 8127.4,
+      "presence_ms": 2753.1
+    },
+    {
+      "variant": "base",
+      "id": 2,
+      "dur": 2.6,
+      "ms": 7732.2,
+      "p": 0.9983,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.5,
+        "decode_seconds": 3.9,
+        "total_seconds": 7.7
+      },
+      "decode_ms": 3861.2,
+      "presence_ms": 1532.5
+    },
+    {
+      "variant": "base",
+      "id": 5,
+      "dur": 1.94,
+      "ms": 6576.2,
+      "p": 0.9958,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 3.3,
+        "total_seconds": 6.6
+      },
+      "decode_ms": 3280.9,
+      "presence_ms": 1040.5
+    },
+    {
+      "variant": "base",
+      "id": 270,
+      "dur": 3.24,
+      "ms": 14539.8,
+      "p": 0.9458,
+      "accepted": true,
+      "text": "帮我放郭顶的水星记",
+      "ref": "帮我放郭顶的水星记",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 2.2,
+        "decode_seconds": 6.2,
+        "total_seconds": 14.5
+      },
+      "decode_ms": 6191.0,
+      "presence_ms": 2166.6
+    },
+    {
+      "variant": "early",
+      "id": 0,
+      "dur": 4.36,
+      "ms": 15434.9,
+      "p": 0.9937,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 8.1,
+        "total_seconds": 15.4
+      },
+      "decode_ms": 8083.7,
+      "presence_ms": 973.0
+    },
+    {
+      "variant": "early",
+      "id": 2,
+      "dur": 2.6,
+      "ms": 7152.9,
+      "p": 0.9984,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 0.9,
+        "decode_seconds": 3.9,
+        "total_seconds": 7.2
+      },
+      "decode_ms": 3850.7,
+      "presence_ms": 943.3
+    },
+    {
+      "variant": "early",
+      "id": 5,
+      "dur": 1.94,
+      "ms": 6436.2,
+      "p": 0.9958,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 3.2,
+        "total_seconds": 6.4
+      },
+      "decode_ms": 3248.9,
+      "presence_ms": 958.8
+    },
+    {
+      "variant": "early",
+      "id": 270,
+      "dur": 3.24,
+      "ms": 15433.0,
+      "p": 0.9522,
+      "accepted": true,
+      "text": "帮我放郭顶的水星记",
+      "ref": "帮我放郭顶的水星记",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 3.1,
+        "decode_seconds": 6.2,
+        "total_seconds": 15.4
+      },
+      "decode_ms": 6175.8,
+      "presence_ms": 3068.3
+    },
+    {
+      "variant": "ctc",
+      "id": 0,
+      "dur": 4.36,
+      "ms": 9772.4,
+      "p": 0.9877,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 2.7,
+        "decode_seconds": 0.6,
+        "total_seconds": 9.8
+      },
+      "decode_ms": 642.8,
+      "presence_ms": 2737.6
+    },
+    {
+      "variant": "ctc",
+      "id": 2,
+      "dur": 2.6,
+      "ms": 4458.4,
+      "p": 0.9983,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.5,
+        "decode_seconds": 0.6,
+        "total_seconds": 4.5
+      },
+      "decode_ms": 584.3,
+      "presence_ms": 1542.4
+    },
+    {
+      "variant": "ctc",
+      "id": 5,
+      "dur": 1.94,
+      "ms": 3720.8,
+      "p": 0.9958,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 0.5,
+        "total_seconds": 3.7
+      },
+      "decode_ms": 461.0,
+      "presence_ms": 1007.9
+    },
+    {
+      "variant": "ctc",
+      "id": 270,
+      "dur": 3.24,
+      "ms": 8881.7,
+      "p": 0.9586,
+      "accepted": true,
+      "text": "帮我放郭鼎的水星记",
+      "ref": "帮我放郭顶的水星记",
+      "cer": 0.1111,
+      "stages": {
+        "presence_wall_seconds": 2.1,
+        "decode_seconds": 0.6,
+        "total_seconds": 8.9
+      },
+      "decode_ms": 610.6,
+      "presence_ms": 2084.6
+    },
+    {
+      "variant": "early+ctc",
+      "id": 0,
+      "dur": 4.36,
+      "ms": 7985.8,
+      "p": 0.9947,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 0.6,
+        "total_seconds": 8.0
+      },
+      "decode_ms": 636.8,
+      "presence_ms": 964.7
+    },
+    {
+      "variant": "early+ctc",
+      "id": 2,
+      "dur": 2.6,
+      "ms": 3856.9,
+      "p": 0.9984,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 0.6,
+        "total_seconds": 3.9
+      },
+      "decode_ms": 581.9,
+      "presence_ms": 950.3
+    },
+    {
+      "variant": "early+ctc",
+      "id": 5,
+      "dur": 1.94,
+      "ms": 3680.3,
+      "p": 0.9958,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "cer": 0.0,
+      "stages": {
+        "presence_wall_seconds": 1.0,
+        "decode_seconds": 0.5,
+        "total_seconds": 3.7
+      },
+      "decode_ms": 457.5,
+      "presence_ms": 994.2
+    },
+    {
+      "variant": "early+ctc",
+      "id": 270,
+      "dur": 3.24,
+      "ms": 9809.6,
+      "p": 0.9586,
+      "accepted": true,
+      "text": "帮我放郭鼎的水星记",
+      "ref": "帮我放郭顶的水星记",
+      "cer": 0.1111,
+      "stages": {
+        "presence_wall_seconds": 3.0,
+        "decode_seconds": 0.6,
+        "total_seconds": 9.8
+      },
+      "decode_ms": 607.4,
+      "presence_ms": 3029.6
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "device": "npu:0",
+  "scope": "separator x2 downsampling validation",
+  "summary": {
+    "factor": 2,
+    "beams": 1,
+    "pos_n": 12,
+    "neg_n": 12,
+    "pos_accept": 11,
+    "neg_accept": 0,
+    "cer": 0.4259,
+    "mean_b_ms": 1992.5
+  },
+  "items": [
+    {
+      "kind": "pos",
+      "id": 0,
+      "dur": 4.36,
+      "b_ms": 1938.9,
+      "p": 0.9953,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "kind": "pos",
+      "id": 113,
+      "dur": 3.64,
+      "b_ms": 1865.1,
+      "p": 0.9237,
+      "accepted": true,
+      "text": "我要吃做饭了",
+      "ref": "我要吃做饭了"
+    },
+    {
+      "kind": "pos",
+      "id": 226,
+      "dur": 5.8,
+      "b_ms": 2046.8,
+      "p": 0.964,
+      "accepted": true,
+      "text": "你帮我那个上面帮帮帮我慢慢给关了",
+      "ref": "然后那个窗帘邦邦邦邦邦的给关了对然后那个灯光暗了就是"
+    },
+    {
+      "kind": "pos",
+      "id": 339,
+      "dur": 2.39,
+      "b_ms": 1793.3,
+      "p": 0.9776,
+      "accepted": true,
+      "text": "把所有灯打开",
+      "ref": "把所有灯打开"
+    },
+    {
+      "kind": "pos",
+      "id": 2088,
+      "dur": 4.24,
+      "b_ms": 1931.5,
+      "p": 0.959,
+      "accepted": true,
+      "text": "播放音乐谢谢你的爱",
+      "ref": "播放小球听民乐数字歌"
+    },
+    {
+      "kind": "pos",
+      "id": 2201,
+      "dur": 1.7,
+      "b_ms": 1743.1,
+      "p": 0.8013,
+      "accepted": true,
+      "text": "王丽芳介绍",
+      "ref": "减小风量"
+    },
+    {
+      "kind": "pos",
+      "id": 2314,
+      "dur": 2.42,
+      "b_ms": 1781.1,
+      "p": 0.9873,
+      "accepted": true,
+      "text": "儿童要少吃什么",
+      "ref": "儿童要少吃什么"
+    },
+    {
+      "kind": "pos",
+      "id": 2427,
+      "dur": 2.31,
+      "b_ms": 1789.3,
+      "p": 0.8556,
+      "accepted": true,
+      "text": "什么比比",
+      "ref": "吃什么可以补铁"
+    },
+    {
+      "kind": "pos",
+      "id": 2540,
+      "dur": 2.66,
+      "b_ms": 1821.1,
+      "p": 0.994,
+      "accepted": true,
+      "text": "变什么",
+      "ref": "感冒不可以吃什么"
+    },
+    {
+      "kind": "pos",
+      "id": 2653,
+      "dur": 2.01,
+      "b_ms": 1782.4,
+      "p": 0.5694,
+      "accepted": false,
+      "text": "NULL",
+      "ref": "防直吹模式"
+    },
+    {
+      "kind": "pos",
+      "id": 2766,
+      "dur": 2.4,
+      "b_ms": 1784.5,
+      "p": 0.9459,
+      "accepted": true,
+      "text": "播放苦命人",
+      "ref": "播放苦命人"
+    },
+    {
+      "kind": "pos",
+      "id": 2879,
+      "dur": 2.71,
+      "b_ms": 1817.1,
+      "p": 0.9312,
+      "accepted": true,
+      "text": "把温度调到十六度",
+      "ref": "把温度调到十六度"
+    },
+    {
+      "kind": "neg",
+      "id": 1000,
+      "dur": 2.45,
+      "b_ms": 1828.5,
+      "p": 0.1352,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 1039,
+      "dur": 1.11,
+      "b_ms": 1724.1,
+      "p": 0.4375,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 1078,
+      "dur": 1.22,
+      "b_ms": 1737.9,
+      "p": 0.4866,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5034,
+      "dur": 4.48,
+      "b_ms": 1932.4,
+      "p": 0.1714,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5076,
+      "dur": 3.23,
+      "b_ms": 1849.4,
+      "p": 0.2594,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5115,
+      "dur": 3.21,
+      "b_ms": 1829.9,
+      "p": 0.0024,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5155,
+      "dur": 2.88,
+      "b_ms": 1812.7,
+      "p": 0.0252,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5195,
+      "dur": 2.82,
+      "b_ms": 1883.1,
+      "p": 0.0138,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5235,
+      "dur": 4.86,
+      "b_ms": 2049.3,
+      "p": 0.0021,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5274,
+      "dur": 2.3,
+      "b_ms": 1767.8,
+      "p": 0.0102,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5315,
+      "dur": 6.29,
+      "b_ms": 5269.1,
+      "p": 0.1604,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    },
+    {
+      "kind": "neg",
+      "id": 5355,
+      "dur": 3.22,
+      "b_ms": 2041.9,
+      "p": 0.0139,
+      "accepted": false,
+      "text": "NULL",
+      "ref": null
+    }
+  ]
+}

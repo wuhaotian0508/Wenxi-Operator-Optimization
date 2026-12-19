@@ -1,0 +1,32 @@
+[
+  {
+    "shape": [
+      1,
+      1024,
+      1024
+    ],
+    "success": true,
+    "max_integer_error": 0.0,
+    "seconds": 7.796530044288375e-05
+  },
+  {
+    "shape": [
+      28,
+      1024,
+      1024
+    ],
+    "success": true,
+    "max_integer_error": 0.0,
+    "seconds": 9.554469943395816e-05
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      8192
+    ],
+    "success": true,
+    "max_integer_error": 0.0,
+    "seconds": 0.0012503461999585851
+  }
+]

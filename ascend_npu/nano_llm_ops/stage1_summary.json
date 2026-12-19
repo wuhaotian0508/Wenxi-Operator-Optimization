@@ -1,0 +1,74 @@
+{
+  "selected": "encoder",
+  "summary": {
+    "qwen_only": {
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+        "seconds": 1.7146587940005702,
+        "prepare_seconds": 0.5779963679960929,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+        "seconds": 1.4507379329952528,
+        "prepare_seconds": 0.5496930159933981,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+        "seconds": 2.8387861980008893,
+        "prepare_seconds": 0.6686999869998544,
+        "correct": true
+      }
+    },
+    "encoder": {
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+        "seconds": 1.6264316230008262,
+        "prepare_seconds": 0.5093453189983848,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+        "seconds": 1.4165443319943734,
+        "prepare_seconds": 0.48215558499941835,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+        "seconds": 2.786829013006354,
+        "prepare_seconds": 0.5873366290034028,
+        "correct": true
+      }
+    },
+    "adaptor": {
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+        "seconds": 1.623232742997061,
+        "prepare_seconds": 0.5713594269982423,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+        "seconds": 1.4342575820046477,
+        "prepare_seconds": 0.5512851530002081,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+        "seconds": 2.859336307999911,
+        "prepare_seconds": 0.6553800480032805,
+        "correct": true
+      }
+    },
+    "encoder_adaptor": {
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+        "seconds": 1.5911272939993069,
+        "prepare_seconds": 0.5048486919986317,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+        "seconds": 1.424299964994134,
+        "prepare_seconds": 0.48112568599754013,
+        "correct": true
+      },
+      "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+        "seconds": 2.671194793001632,
+        "prepare_seconds": 0.5804746400026488,
+        "correct": true
+      }
+    }
+  },
+  "selection_reason": "Select by the affected preparation stage: >=3% faster on all three inputs, identical tokens, and no >3% end-to-end regression. Adaptor-only marginal gain not selected."
+}

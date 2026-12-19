@@ -1,0 +1,373 @@
+{
+  "device": "npu:0",
+  "scope": "DAE fixed-cost profile",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "items": [
+    {
+      "cut": 0.5,
+      "b_ms": 2078.0,
+      "blocks": {
+        "0:BSNet": 316.2,
+        "1:BSNet": 312.6,
+        "2:BSNet": 316.1,
+        "3:BSNet": 316.1,
+        "4:BSNet": 313.5,
+        "5:BSNet": 308.5
+      },
+      "lstm": [
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 158.6
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.9
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 157.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 159.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.1
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.4
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.7
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 152.7
+        }
+      ]
+    },
+    {
+      "cut": 1.0,
+      "b_ms": 2108.8,
+      "blocks": {
+        "0:BSNet": 319.6,
+        "1:BSNet": 321.6,
+        "2:BSNet": 317.2,
+        "3:BSNet": 316.6,
+        "4:BSNet": 317.9,
+        "5:BSNet": 322.0
+      },
+      "lstm": [
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 158.6
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.9
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 157.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 159.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.1
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.4
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.7
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 152.7
+        }
+      ]
+    },
+    {
+      "cut": 2.0,
+      "b_ms": 2233.3,
+      "blocks": {
+        "0:BSNet": 340.9,
+        "1:BSNet": 336.6,
+        "2:BSNet": 336.9,
+        "3:BSNet": 338.5,
+        "4:BSNet": 338.4,
+        "5:BSNet": 335.2
+      },
+      "lstm": [
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 158.6
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.9
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 157.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 155.0
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 159.8
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 153.1
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.4
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 156.2
+        },
+        {
+          "role": "temporal",
+          "shape": [
+            32,
+            251,
+            128
+          ],
+          "ms": 156.7
+        },
+        {
+          "role": "band",
+          "shape": [
+            251,
+            32,
+            128
+          ],
+          "ms": 152.7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tag": "192",
+  "lstm_manifest": "/dev/shm/liu_manifest_192.json",
+  "items": [
+    {
+      "cut": 1.0,
+      "frames": 125,
+      "b_ms": 1672.0
+    },
+    {
+      "cut": 1.5,
+      "frames": 187,
+      "b_ms": 1724.6
+    },
+    {
+      "cut": 2.0,
+      "frames": 250,
+      "b_ms": 3377.2
+    }
+  ]
+}

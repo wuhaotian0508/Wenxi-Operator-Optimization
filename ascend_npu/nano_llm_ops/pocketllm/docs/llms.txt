@@ -1,0 +1,44 @@
+# PocketLLM
+
+> Run a large model on one accelerator — edge, mobile and phone. One process owns one device; a checkpoint that does not fit is quantized further, never split.
+
+This is the index of every page the documentation site publishes. It is generated from `mkdocs.yml`
+by `scripts/gen_llms_txt.py`; edit the nav, not this file, and re-run the script.
+
+## Pages
+
+- [Home](https://lvyufeng.github.io/PocketLLM/)
+- [Getting started](https://lvyufeng.github.io/PocketLLM/getting-started/)
+- [Changelog](https://github.com/lvyufeng/PocketLLM/releases)
+
+## Architecture
+
+- [Overview](https://lvyufeng.github.io/PocketLLM/architecture/)
+- [The kernel ABI](https://lvyufeng.github.io/PocketLLM/architecture/kernel_abi_v1/)
+- [Backends and dispatch](https://lvyufeng.github.io/PocketLLM/architecture/backend_model/)
+- [Execution](https://lvyufeng.github.io/PocketLLM/architecture/execution/)
+- [Device targets](https://lvyufeng.github.io/PocketLLM/architecture/devices/)
+- [The fleet support matrix](https://lvyufeng.github.io/PocketLLM/architecture/fleet_support_matrix/)
+- [The C engine](https://lvyufeng.github.io/PocketLLM/architecture/c_engine/)
+- [Ascend 310B custom ops](https://lvyufeng.github.io/PocketLLM/architecture/ascend_310b/)
+- [Serving](https://lvyufeng.github.io/PocketLLM/architecture/serving/)
+- [Filling m on the 310B](https://lvyufeng.github.io/PocketLLM/architecture/ascend_m_filling/)
+- [Batch serving on the 310B](https://lvyufeng.github.io/PocketLLM/architecture/batch_serving/)
+- [The 310B batched-decode bound](https://lvyufeng.github.io/PocketLLM/architecture/ascend_310b_batch_decode_bound/)
+- [The S600 native compile chain](https://lvyufeng.github.io/PocketLLM/architecture/s600_native_chain/)
+
+## Models
+
+- [Overview](https://lvyufeng.github.io/PocketLLM/models/)
+- [Reference architectures](https://lvyufeng.github.io/PocketLLM/models/architectures/)
+- [Qwen3 on the RDK S600](https://lvyufeng.github.io/PocketLLM/models/s600_qwen3/)
+
+## Guides
+
+- [Overview](https://lvyufeng.github.io/PocketLLM/guides/)
+- [Cutting a release](https://lvyufeng.github.io/PocketLLM/guides/pypi_release/)
+- [The board fleet](https://lvyufeng.github.io/PocketLLM/guides/fleet_workflow/)
+
+## Reports
+
+- [Overview](https://lvyufeng.github.io/PocketLLM/reports/)

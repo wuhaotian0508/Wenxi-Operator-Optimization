@@ -1,0 +1,56 @@
+{
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+    "1": {
+      "successful_runs": 3,
+      "median_seconds": 1.1988129969977308,
+      "median_decode_seconds": 1.019818581000436,
+      "texts": [
+        "打开客厅的空调。"
+      ]
+    },
+    "4": {
+      "successful_runs": 3,
+      "median_seconds": 1.689362393997726,
+      "median_decode_seconds": 1.5066554170043673,
+      "texts": [
+        "打开客厅的空调。"
+      ]
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+    "1": {
+      "successful_runs": 3,
+      "median_seconds": 1.0124110279939487,
+      "median_decode_seconds": 0.8386514799931319,
+      "texts": [
+        "你好，科目。"
+      ]
+    },
+    "4": {
+      "successful_runs": 3,
+      "median_seconds": 1.4799359150056262,
+      "median_decode_seconds": 1.3085314359996119,
+      "texts": [
+        "你好，科目。"
+      ]
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+    "1": {
+      "successful_runs": 3,
+      "median_seconds": 2.606340733997058,
+      "median_decode_seconds": 2.0217521239974303,
+      "texts": [
+        "开饭时间早上九点至下午五点。"
+      ]
+    },
+    "4": {
+      "successful_runs": 3,
+      "median_seconds": 3.2860055659984937,
+      "median_decode_seconds": 2.6968919889986864,
+      "texts": [
+        "开饭时间早上九点至下午五点。"
+      ]
+    }
+  }
+}

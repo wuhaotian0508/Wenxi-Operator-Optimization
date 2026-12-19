@@ -1,0 +1,338 @@
+{
+  "embedding_errors": {
+    "max_error": 0.10940152406692505,
+    "mean_error": 0.0067983330227434635,
+    "reference_abs_max": 4.643316268920898
+  },
+  "records": [
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.5586054070008686,
+      "prepare_seconds": 0.5002835459963535,
+      "decode_seconds": 1.058321861004515,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 0,
+      "warmup": true,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的控制屏。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        100359,
+        100254,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.4822338400044828,
+      "prepare_seconds": 0.17843633799930103,
+      "decode_seconds": 1.3037975020051817,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 0,
+      "warmup": true,
+      "mode": "om",
+      "matches_reference": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.2298231280001346,
+      "prepare_seconds": 0.17353839200222865,
+      "decode_seconds": 1.056284735997906,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 1,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.6686789090017555,
+      "prepare_seconds": 0.5045152149978094,
+      "decode_seconds": 1.1641636940039461,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 1,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.6023686340049608,
+      "prepare_seconds": 0.4981263779991423,
+      "decode_seconds": 1.1042422560058185,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 2,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.3104989679995924,
+      "prepare_seconds": 0.17832827500387793,
+      "decode_seconds": 1.1321706929957145,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 2,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.2950886629987508,
+      "prepare_seconds": 0.17765401799988467,
+      "decode_seconds": 1.1174346449988661,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 3,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.570210258003499,
+      "prepare_seconds": 0.5079124179974315,
+      "decode_seconds": 1.0622978400060674,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 3,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.3931535380033893,
+      "prepare_seconds": 0.4925872160019935,
+      "decode_seconds": 0.9005663220013957,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 0,
+      "warmup": true,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.1700466309994226,
+      "prepare_seconds": 0.1772049720020732,
+      "decode_seconds": 0.9928416589973494,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 0,
+      "warmup": true,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.0393998099971213,
+      "prepare_seconds": 0.174089500993432,
+      "decode_seconds": 0.8653103090036893,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 1,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.4110883510002168,
+      "prepare_seconds": 0.4810313039997709,
+      "decode_seconds": 0.9300570470004459,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 1,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.3747151380011928,
+      "prepare_seconds": 0.47641779799596407,
+      "decode_seconds": 0.8982973400052288,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 2,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.0807631380012026,
+      "prepare_seconds": 0.17374772699986352,
+      "decode_seconds": 0.9070154110013391,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 2,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.039446520000638,
+      "prepare_seconds": 0.17041463000350632,
+      "decode_seconds": 0.8690318899971317,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 3,
+      "warmup": false,
+      "mode": "om",
+      "matches_reference": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "seconds": 1.34347764600534,
+      "prepare_seconds": 0.48417500399955316,
+      "decode_seconds": 0.8593026420057868,
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "iteration": 3,
+      "warmup": false,
+      "mode": "torch",
+      "matches_reference": true
+    }
+  ]
+}

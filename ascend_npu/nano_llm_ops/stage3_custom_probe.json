@@ -1,0 +1,49 @@
+[
+  {
+    "op": "rms",
+    "shape": [
+      1,
+      1,
+      1024
+    ],
+    "success": true,
+    "max_error": 0.0,
+    "seconds": {
+      "reference": 0.00018625840020831675,
+      "custom": 7.928913328214549e-05
+    }
+  },
+  {
+    "op": "rms",
+    "shape": [
+      1,
+      16,
+      128
+    ],
+    "success": true,
+    "max_error": 0.0,
+    "seconds": {
+      "reference": 0.00020675793348345906,
+      "custom": 9.552749979775399e-05
+    }
+  },
+  {
+    "op": "rms",
+    "shape": [
+      1,
+      28,
+      1024
+    ],
+    "success": true,
+    "max_error": 0.0,
+    "seconds": {
+      "reference": 0.00021853446669410913,
+      "custom": 9.644276675923417e-05
+    }
+  },
+  {
+    "op": "silu_mul",
+    "success": true,
+    "max_error": 0.00390625
+  }
+]

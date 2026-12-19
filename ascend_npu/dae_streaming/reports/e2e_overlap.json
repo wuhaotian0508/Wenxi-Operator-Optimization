@@ -1,0 +1,115 @@
+{
+  "device": "npu:0",
+  "scope": "presence/ASR overlap after DAE prefetch",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 5,
+    "serial_ms": {
+      "mean": 12852.0,
+      "p50": 7813.5
+    },
+    "overlap_ms": {
+      "mean": 12792.8,
+      "p50": 7684.7
+    },
+    "asr_first_ms": {
+      "mean": 12797.2,
+      "p50": 7656.8
+    },
+    "overlap_speedup": 1.0,
+    "all_texts_equal": true,
+    "max_prob_diff": 0.00019000000000002348
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur_cmd": 4.36,
+      "prefetch_ms": 2702.5,
+      "b_ms": 6369.2,
+      "presence_ms": 2730.7,
+      "asr_ms": 8058.4,
+      "serial_ms": 17158.4,
+      "overlap_ms": 17104.0,
+      "asr_first_ms": 17200.0,
+      "prob": [
+        0.99175,
+        0.99175,
+        0.99175
+      ],
+      "same_text": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "id": 2,
+      "dur_cmd": 2.6,
+      "prefetch_ms": 3791.8,
+      "b_ms": 2310.3,
+      "presence_ms": 1627.6,
+      "asr_ms": 3875.6,
+      "serial_ms": 7813.5,
+      "overlap_ms": 7684.7,
+      "asr_first_ms": 7656.8,
+      "prob": [
+        0.99828,
+        0.99828,
+        0.99828
+      ],
+      "same_text": true,
+      "text": "洗碗机暂停工作"
+    },
+    {
+      "id": 4,
+      "dur_cmd": 2.1,
+      "prefetch_ms": 2689.2,
+      "b_ms": 2257.2,
+      "presence_ms": 1523.1,
+      "asr_ms": 3377.7,
+      "serial_ms": 7158.0,
+      "overlap_ms": 7099.7,
+      "asr_first_ms": 7084.6,
+      "prob": [
+        0.98882,
+        0.98882,
+        0.98882
+      ],
+      "same_text": true,
+      "text": "音乐的声音小一点"
+    },
+    {
+      "id": 5,
+      "dur_cmd": 1.94,
+      "prefetch_ms": 2677.1,
+      "b_ms": 2218.9,
+      "presence_ms": 1007.2,
+      "asr_ms": 3278.6,
+      "serial_ms": 6504.7,
+      "overlap_ms": 6611.5,
+      "asr_first_ms": 6486.2,
+      "prob": [
+        0.99581,
+        0.99581,
+        0.99581
+      ],
+      "same_text": true,
+      "text": "打开回家模式吧"
+    },
+    {
+      "id": 20,
+      "dur_cmd": 7.93,
+      "prefetch_ms": 2716.7,
+      "b_ms": 9705.4,
+      "presence_ms": 4847.6,
+      "asr_ms": 11072.4,
+      "serial_ms": 25625.4,
+      "overlap_ms": 25464.0,
+      "asr_first_ms": 25558.5,
+      "prob": [
+        0.98426,
+        0.98407,
+        0.98407
+      ],
+      "same_text": true,
+      "text": "客厅灯的色温调到最暖关闭窗关闭客厅窗帘关闭客厅空调"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "modules": [
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav"
+    },
+    {
+      "stage": "encoder",
+      "seconds": 0.5048523639998166
+    },
+    {
+      "stage": "adaptor",
+      "seconds": 0.012078241998096928
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav"
+    },
+    {
+      "stage": "encoder",
+      "seconds": 0.49094617900118465
+    },
+    {
+      "stage": "adaptor",
+      "seconds": 0.011382378004782367
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav"
+    },
+    {
+      "stage": "encoder",
+      "seconds": 0.5942589010010124
+    },
+    {
+      "stage": "adaptor",
+      "seconds": 0.015400763993966393
+    }
+  ],
+  "decoder_steps": [
+    {
+      "phase": "prefill",
+      "prefix_tokens": 28,
+      "seconds": 0.1823907860016334
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 29,
+      "seconds": 0.15944038000452565
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 30,
+      "seconds": 0.15906108400668018
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 31,
+      "seconds": 0.16373672800546046
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 32,
+      "seconds": 0.1676620290018036
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 33,
+      "seconds": 0.1668334549976862
+    },
+    {
+      "phase": "prefill",
+      "prefix_tokens": 27,
+      "seconds": 0.20157420099712908
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 28,
+      "seconds": 0.1704095020031673
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 29,
+      "seconds": 0.17186437499913154
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 30,
+      "seconds": 0.18010577499808278
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 31,
+      "seconds": 0.1890171819977695
+    },
+    {
+      "phase": "prefill",
+      "prefix_tokens": 35,
+      "seconds": 0.19748483500006841
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 36,
+      "seconds": 0.16851057999883778
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 37,
+      "seconds": 0.169600843997614
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 38,
+      "seconds": 0.1730451589974109
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 39,
+      "seconds": 0.16190936799830524
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 40,
+      "seconds": 0.1639213309972547
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 41,
+      "seconds": 0.17543135800224263
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 42,
+      "seconds": 0.1679057590008597
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 43,
+      "seconds": 0.2084706220048247
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 44,
+      "seconds": 0.16741637700033607
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 45,
+      "seconds": 0.20135790399945108
+    },
+    {
+      "phase": "decode",
+      "prefix_tokens": 46,
+      "seconds": 0.20525991299655288
+    }
+  ]
+}

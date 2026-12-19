@@ -1,0 +1,14 @@
+{
+  "native_rope": {
+    "available": false,
+    "error": "npu_rotary_mul:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:60 NPU function error: call aclnnRotaryPositionEmbedding failed, error code is 161001\n[ERROR] 2026-11-16-23:23:36 (PID:550772, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n[PID: 550772] 2026-11-16-23:23:36.469.039 AclNN_Parameter_Error(EZ1001): Get regInfo failed, The binary_info_config.json of socVersion [ascend310b] does not support opType [RotaryPositionEmbedding].\n        TraceBack (most recent call last):\n        Check nnopExecutor != nullptr failed\n"
+  },
+  "native_add_rms": {
+    "available": false,
+    "error": "npu_add_rms_norm:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:3664 NPU function error: call aclnnAddRmsNorm failed, error code is 161001\n[ERROR] 2026-11-16-23:23:36 (PID:550772, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n[PID: 550772] 2026-11-16-23:23:36.524.222 AclNN_Parameter_Error(EZ1001): Get regInfo failed, The binary_info_config.json of socVersion [ascend310b] does not support opType [AddRmsNorm].\n        TraceBack (most recent call last):\n        Check nnopExecutor != nullptr failed\n"
+  },
+  "native_attention": {
+    "available": false,
+    "error": "npu_fused_infer_attention_score_symint:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:208 NPU function error: call aclnnFusedInferAttentionScoreV3 failed, error code is 161001\n[ERROR] 2026-11-16-23:23:36 (PID:550772, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n[PID: 550772] 2026-11-16-23:23:36.537.020 AclNN_Parameter_Error(EZ1001): Get regInfo failed, The binary_info_config.json of socVersion [ascend310b] does not support opType [FusedInferAttentionScore].\n        TraceBack (most recent call last):\n        Check nnopExecutor != nullptr failed\n"
+  }
+}

@@ -1,0 +1,708 @@
+{
+  "status": "complete",
+  "records": [
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 4.4863533569999845,
+      "beam_backend": "greedy",
+      "prepare_seconds": 1.1328986209999812,
+      "decode_seconds": 3.3534547360000033,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "baseline",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.1037388319999764,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17886447199998656,
+      "decode_seconds": 0.9248743599999898,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "full",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.1375320350000493,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17875922700000046,
+      "decode_seconds": 0.9587728080000488,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "full",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.1864234920000172,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.18038113500006148,
+      "decode_seconds": 1.0060423569999557,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "baseline",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.167147405000037,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.1809266220000154,
+      "decode_seconds": 0.9862207830000216,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "baseline",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.0968318000000181,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17851645400003235,
+      "decode_seconds": 0.9183153459999858,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "full",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.2791243140000006,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.18352318999995987,
+      "decode_seconds": 1.0956011240000407,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "full",
+      "iteration": 3,
+      "warmup": false
+    },
+    {
+      "text": "打开客厅的空调。",
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.1440656659999604,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17613311999991765,
+      "decode_seconds": 0.9679325460000427,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "mode": "baseline",
+      "iteration": 3,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.0153480359999776,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.18405720200007636,
+      "decode_seconds": 0.8312908339999012,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "baseline",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 0.9511631469999884,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17363282700000582,
+      "decode_seconds": 0.7775303199999826,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "full",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 0.9374468790000492,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17730047300005936,
+      "decode_seconds": 0.7601464059999898,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "full",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.0171074779999572,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17789012599996568,
+      "decode_seconds": 0.8392173519999915,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "baseline",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.0025957290000633,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17221470900005897,
+      "decode_seconds": 0.8303810200000044,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "baseline",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 0.9431361880000395,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17515856099998928,
+      "decode_seconds": 0.7679776270000502,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "full",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 0.9580628429999933,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17164184099999602,
+      "decode_seconds": 0.7864210019999973,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "full",
+      "iteration": 3,
+      "warmup": false
+    },
+    {
+      "text": "你好，科目。",
+      "ids": [
+        108386,
+        3837,
+        107416,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 1.1002360149999504,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.17425342000001365,
+      "decode_seconds": 0.9259825949999367,
+      "encoder_backend": "om64",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav",
+      "mode": "baseline",
+      "iteration": 3,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 7.255862556000011,
+      "beam_backend": "greedy",
+      "prepare_seconds": 5.0999634400000105,
+      "decode_seconds": 2.1558991160000005,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "baseline",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.5185200189999932,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5911518070000739,
+      "decode_seconds": 1.9273682119999194,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "full",
+      "iteration": 0,
+      "warmup": true
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.4603089400000044,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.591471447999993,
+      "decode_seconds": 1.8688374920000115,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "full",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.720598291999977,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5968552379999892,
+      "decode_seconds": 2.1237430539999878,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "baseline",
+      "iteration": 1,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.685115673000041,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5888895460000185,
+      "decode_seconds": 2.0962261270000226,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "baseline",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.44634747300006,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5925628109999934,
+      "decode_seconds": 1.8537846620000664,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "full",
+      "iteration": 2,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.4813326789999337,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5961524839999583,
+      "decode_seconds": 1.8851801949999754,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "full",
+      "iteration": 3,
+      "warmup": false
+    },
+    {
+      "text": "开饭时间早上九点至下午五点。",
+      "ids": [
+        29767,
+        99938,
+        20450,
+        105083,
+        99609,
+        27442,
+        56137,
+        102172,
+        75108,
+        27442,
+        1773,
+        151645
+      ],
+      "device": "npu:0",
+      "num_beams": 1,
+      "seconds": 2.8118926210000836,
+      "beam_backend": "greedy",
+      "prepare_seconds": 0.5898284020000801,
+      "decode_seconds": 2.2220642190000035,
+      "encoder_backend": "torch_npu",
+      "truncated": false,
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav",
+      "mode": "baseline",
+      "iteration": 3,
+      "warmup": false
+    }
+  ],
+  "scope": "Short full-model audio-to-text comparison of the recent optional optimizations.",
+  "method": "Same process, resident full base-Nano, FP16, beam=1, batch=1, max_tokens=64; same optional OM encoder and fused RMSNorm in every mode. Full audio-to-text latency, model loading excluded. One warmup then three measured repeats per audio/mode; rotated mode order. Co-resident services left running.",
+  "load_seconds": 52.06480835599996,
+  "free_npu_bytes_after_load": 6514966528,
+  "modes": {
+    "baseline": "Existing optimized inference: separate projections, dynamic KV; NZ layouts, fused RMSNorm and optional OM.",
+    "full": "Merged projections, cached prefill masks, combined Q/K RoPE and grouped attention without repeated K/V; dynamic KV."
+  },
+  "audio_seconds": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": 2.388707482993197,
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": 1.7290702947845804,
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": 5.616
+  },
+  "summary": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "baseline": {
+        "median_seconds": 1.167147405000037,
+        "median_prepare_seconds": 0.18038113500006148,
+        "median_decode_seconds": 0.9862207830000216,
+        "latency_reduction_percent": 0.0,
+        "speedup": 1.0,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "om64"
+        ],
+        "texts": [
+          "打开客厅的空调。"
+        ]
+      },
+      "full": {
+        "median_seconds": 1.1375320350000493,
+        "median_prepare_seconds": 0.17875922700000046,
+        "median_decode_seconds": 0.9587728080000488,
+        "latency_reduction_percent": 2.5374147149808235,
+        "speedup": 1.0260347569024606,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "om64"
+        ],
+        "texts": [
+          "打开客厅的空调。"
+        ]
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+      "baseline": {
+        "median_seconds": 1.0171074779999572,
+        "median_prepare_seconds": 0.17425342000001365,
+        "median_decode_seconds": 0.8392173519999915,
+        "latency_reduction_percent": 0.0,
+        "speedup": 1.0,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "om64"
+        ],
+        "texts": [
+          "你好，科目。"
+        ]
+      },
+      "full": {
+        "median_seconds": 0.9431361880000395,
+        "median_prepare_seconds": 0.17515856099998928,
+        "median_decode_seconds": 0.7679776270000502,
+        "latency_reduction_percent": 7.272711252243957,
+        "speedup": 1.0784311862285518,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "om64"
+        ],
+        "texts": [
+          "你好，科目。"
+        ]
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+      "baseline": {
+        "median_seconds": 2.720598291999977,
+        "median_prepare_seconds": 0.5898284020000801,
+        "median_decode_seconds": 2.1237430539999878,
+        "latency_reduction_percent": 0.0,
+        "speedup": 1.0,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "torch_npu"
+        ],
+        "texts": [
+          "开饭时间早上九点至下午五点。"
+        ]
+      },
+      "full": {
+        "median_seconds": 2.4603089400000044,
+        "median_prepare_seconds": 0.5925628109999934,
+        "median_decode_seconds": 1.8688374920000115,
+        "latency_reduction_percent": 9.567357031920631,
+        "speedup": 1.1057953933216094,
+        "all_ids_match": true,
+        "truncated_samples": 0,
+        "encoder_backends": [
+          "torch_npu"
+        ],
+        "texts": [
+          "开饭时间早上九点至下午五点。"
+        ]
+      }
+    }
+  }
+}

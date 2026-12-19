@@ -1,0 +1,14 @@
+
+beam=4 进一步优化（2026-11-15）：
+采用可选的 shared 后端：对完全相同的声学前缀只计算一次，再展开 logits 和 KV；后续仍执行完整的 Transformers beam search，保留束宽4、长度惩罚1.0和 early_stopping=True。未量化。
+保留原 HF 搜索，未采用实验性的 CPU 束状态重写循环；后者在 max_new_tokens=4/8 的两个边界用例出现 token 差异。
+固定声学 embeddings 对照：三段原有音频 + 11.632/17.448 秒拼接压力音频，覆盖最大输出长度1/2/4/8；shared_hf 40条记录全部 token 一致。拼接音频不是准确率评测数据。
+实际入口轮换测量：每段每路径预热2次、热态3次取中位数。
+command.wav: 原优化beam4 1.6414s -> shared 1.5078s，减少 8.1%（0.1336s）。
+wake.wav: 原优化beam4 1.4520s -> shared 1.3376s，减少 7.9%（0.1143s）。
+validation_zh_6s.wav: 原优化beam4 3.3929s -> shared 3.1475s，减少 7.2%（0.2453s）。
+稳定性记录：初轮原 HF 首个冷启动短指令与后续文本不同；最终端到端测试原 HF 唤醒词热态3次中有一次变为“好科目。”，其余为“你好，科目。”。shared 路径本轮三次均为“你好，科目。”。未定位原路径波动原因，不能宣称全面数值等价或生产稳定性已验证。
+默认仍为 beam1；beam4 默认 hf 未改。显式启用试验优化：
+bash /home/caibinghao/nano-pocketllm/run_infer_npu.sh --encoder-backend auto --num-beams 4 --beam-backend shared --audio /path/to/audio.wav
+恢复原 beam4：--beam-backend hf。Python API: NanoNpuRecognizer(...,num_beams=4,beam_backend="shared")。
+结果：beam_shared_end_to_end_summary.json；固定特征对照：beam_prefix_validation.json；源码：beam_prefix.py。

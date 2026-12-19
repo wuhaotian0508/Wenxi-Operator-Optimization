@@ -1,0 +1,53 @@
+{
+  "release": "TSASR_F210_20260904",
+  "default_profile": "competition_f210_threshold0p59",
+  "input_contract": [
+    "enrollment_audio: readable WAV; converted to mono 16 kHz",
+    "recognition_audio: readable WAV; converted to mono 16 kHz",
+    "enrollment_text: non-empty editable Chinese or English wake text"
+  ],
+  "output_contract": "literal NULL when target absent, otherwise target-speaker transcript",
+  "profile": {
+    "experiment": "F210_DAE_Persona_Nano_beam4",
+    "presence_threshold": 0.59,
+    "nano_num_beams": 4,
+    "DatasetA_full": {
+      "rows": 1838,
+      "present_rows": 1364,
+      "null_rows": 474,
+      "CER": 0.22193019343986542,
+      "RR": 0.9219409282700421,
+      "composite": 0.8500053674150884,
+      "present_recall": 0.9098240469208211,
+      "accepted_present": 1241,
+      "rejected_null": 437,
+      "batch1_duration_seconds": 774.967164,
+      "average_seconds_per_sample": 0.4216361066376496,
+      "evaluation_job_id": 64777,
+      "runtime_torch": "2.7.1+cu128",
+      "device": "NVIDIA GeForce RTX 4090"
+    },
+    "integration_smoke_4090": {
+      "job_id": 64764,
+      "raw_audio_cases": 3,
+      "passed": true,
+      "load_seconds": 64.46697410568595,
+      "peak_gpu_memory_bytes": 3063125504
+    }
+  },
+  "assets": {
+    "dae_config": {"relative_path": "dae/configs/dae_bsrnn.yaml", "size_bytes": 2259, "sha256": "acfdde3a79b743a873d6302f2c94e04926d77b3b78d388be8a424e48a2b5c4f4"},
+    "kce_model_config": {"relative_path": "dae/configs/kce_model.yaml", "size_bytes": 1442, "sha256": "3d234747e258843fe8ebe1d631742ff7fed4c55e37f5acfc47f50d34e3777436"},
+    "kce_frontend_config": {"relative_path": "dae/configs/kce_data.yaml", "size_bytes": 1574, "sha256": "8aedd30a000f377f0a34da02846941e3a0bae7316716b049075d4426c4859a7a"},
+    "phoneme_vocab": {"relative_path": "dae/configs/phoneme2int_extended.txt", "size_bytes": 5829, "sha256": "8e30ce6209b48871082858cdfd0743a89eb1170556ff6399c3fa32adfdf287b8"},
+    "dae_checkpoint": {"relative_path": "dae/checkpoints/v6b_multisegment_s800_epoch1.pt", "size_bytes": 225416428, "sha256": "e13b5496e83e92e7b9bcaae9467bde51444617abaa58b8774b203bd8dd74c3f9"},
+    "kce_checkpoint": {"relative_path": "dae/checkpoints/kce_en30_resume_best.pt", "size_bytes": 138885944, "sha256": "bc542a9590fa8edc412413cae0bf97171a8cc8a366c2eee033fc4ea88a969e48"},
+    "nano_model": {"relative_path": "nano/Fun-ASR-Nano-2512/model.pt", "size_bytes": 2127426538, "sha256": "81fec8616083c69377f3ceef36aba3655660ee0ca69a5d4a1e9810cd340ca499"},
+    "nano_lora": {"relative_path": "nano/funasr_lora_dae_step1600.pt", "size_bytes": 274627813, "sha256": "9ca43ac3a0882641cc0c027849497e423b61c4e8b7ec0d3c10ae03c8c196cc68"},
+    "persona": {"relative_path": "presence/persona_best.pt", "size_bytes": 2397930, "sha256": "f9cd34a4d1fcb712b19cea6b71154456980981f4002bfa23e66ffb015a193658"},
+    "wavlm": {"relative_path": "presence/wavlm_base_plus.pth", "size_bytes": 377604347, "sha256": "136a3e720c04f2c77bf7a4dc6a3868b14d5a2c145a988114b733cb1a8428be98"},
+    "campplus": {"relative_path": "presence/campplus_cn_common.bin", "size_bytes": 28036335, "sha256": "3388cf5fd3493c9ac9c69851d8e7a8badcfb4f3dc631020c4961371646d5ada8"},
+    "redimnet": {"relative_path": "presence/redimnet2_b6_cnc2_lm.pt", "size_bytes": 51152991, "sha256": "287365f6f485b19e65e5176554f8f7123bfa8d85185f3d2c040eab51acec9868"},
+    "calibrator": {"relative_path": "presence/calibrator_redimnet_2s_campplus_persona.json", "size_bytes": 2191, "sha256": "40e9f9435d99c1a083dd2a913c75e6b05d2d785f6614709c34644c503b2fe871"}
+  }
+}

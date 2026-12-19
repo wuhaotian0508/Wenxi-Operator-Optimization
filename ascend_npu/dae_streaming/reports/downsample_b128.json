@@ -1,0 +1,78 @@
+{
+  "device": "npu:0",
+  "scope": "separator temporal downsampling",
+  "items": [
+    {
+      "id": 2,
+      "dur": 2.6,
+      "variants": {
+        "1": {
+          "b_ms": 3302.1,
+          "presence_ms": 3121.3,
+          "asr_ms": 7457.6,
+          "p": 0.9981,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        },
+        "2": {
+          "b_ms": 2493.9,
+          "presence_ms": 1488.3,
+          "asr_ms": 3868.0,
+          "p": 0.9981,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        },
+        "3": {
+          "b_ms": 1474.8,
+          "presence_ms": 1499.7,
+          "asr_ms": 3853.2,
+          "p": 0.997,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "variants": {
+        "1": {
+          "b_ms": 2617.3,
+          "presence_ms": 1064.5,
+          "asr_ms": 3926.6,
+          "p": 0.99,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        },
+        "2": {
+          "b_ms": 1508.1,
+          "presence_ms": 971.5,
+          "asr_ms": 3271.6,
+          "p": 0.997,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        },
+        "3": {
+          "b_ms": 1520.0,
+          "presence_ms": 968.1,
+          "asr_ms": 3262.1,
+          "p": 0.9962,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        }
+      }
+    }
+  ]
+}

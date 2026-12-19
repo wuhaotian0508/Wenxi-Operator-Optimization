@@ -1,0 +1,1 @@
+AttributeError("'profile' object has no attribute 'key_averages'")

@@ -1,0 +1,334 @@
+{
+  "device": "npu:0",
+  "scope": "DatasetA decode variants after DAE prefetch",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 9,
+    "accepted": 9,
+    "beam4": {
+      "cer": 0.0127,
+      "exact": 8,
+      "trunc": 0,
+      "scored": 9,
+      "ms": 5713.4
+    },
+    "beam4_lp0": {
+      "cer": 0.0127,
+      "exact": 8,
+      "trunc": 0,
+      "scored": 9,
+      "ms": 5480.1
+    },
+    "beam4_lp06": {
+      "cer": 0.0127,
+      "exact": 8,
+      "trunc": 0,
+      "scored": 9,
+      "ms": 5536.1
+    },
+    "beam1": {
+      "cer": 0.0127,
+      "exact": 8,
+      "trunc": 0,
+      "scored": 9,
+      "ms": 4831.5
+    },
+    "ctc": {
+      "cer": 0.0506,
+      "exact": 7,
+      "trunc": 0,
+      "scored": 9,
+      "ms": 586.4
+    }
+  },
+  "items": [
+    {
+      "id": 0,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "dur_cmd": 4.36,
+      "prefetch_ms": 2696.3,
+      "b_ms": 6387.6,
+      "presence_ms": 2725.3,
+      "probability": 0.9888,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 10180.6,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam4_lp0": {
+          "ms": 10190.2,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam4_lp06": {
+          "ms": 10182.3,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam1": {
+          "ms": 8048.7,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "ctc": {
+          "ms": 631.0,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "ref": "关闭纱帘",
+      "dur_cmd": 1.53,
+      "prefetch_ms": 3872.6,
+      "b_ms": 2167.8,
+      "presence_ms": 1093.0,
+      "probability": 0.9717,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3645.0,
+          "text": "关闭窗帘。"
+        },
+        "beam4_lp0": {
+          "ms": 3125.7,
+          "text": "关闭窗帘。"
+        },
+        "beam4_lp06": {
+          "ms": 3136.4,
+          "text": "关闭窗帘。"
+        },
+        "beam1": {
+          "ms": 2428.7,
+          "text": "关闭窗帘。"
+        },
+        "ctc": {
+          "ms": 550.0,
+          "text": "关备上人"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "ref": "我有点热",
+      "dur_cmd": 1.74,
+      "prefetch_ms": 2698.9,
+      "b_ms": 2215.5,
+      "presence_ms": 972.8,
+      "probability": 0.9954,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3631.6,
+          "text": "我有点热。"
+        },
+        "beam4_lp0": {
+          "ms": 3122.3,
+          "text": "我有点热。"
+        },
+        "beam4_lp06": {
+          "ms": 3607.3,
+          "text": "我有点热。"
+        },
+        "beam1": {
+          "ms": 2872.6,
+          "text": "我有点热。"
+        },
+        "ctc": {
+          "ms": 557.7,
+          "text": "我有点热"
+        }
+      }
+    },
+    {
+      "id": 135,
+      "ref": "灯的色温调到最暖",
+      "dur_cmd": 2.28,
+      "prefetch_ms": 2733.0,
+      "b_ms": 2279.3,
+      "presence_ms": 1549.5,
+      "probability": 0.9993,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 5321.9,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam4_lp0": {
+          "ms": 5298.6,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam4_lp06": {
+          "ms": 5296.6,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam1": {
+          "ms": 5209.0,
+          "text": "灯的色温调到最暖。"
+        },
+        "ctc": {
+          "ms": 576.7,
+          "text": "灯的色温调到最暖"
+        }
+      }
+    },
+    {
+      "id": 180,
+      "ref": "关闭空调打开窗帘",
+      "dur_cmd": 2.93,
+      "prefetch_ms": 2740.3,
+      "b_ms": 2365.5,
+      "presence_ms": 1581.8,
+      "probability": 0.9984,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4698.4,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam4_lp0": {
+          "ms": 4676.6,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam4_lp06": {
+          "ms": 4674.2,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam1": {
+          "ms": 3850.2,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "ctc": {
+          "ms": 599.5,
+          "text": "关闭空调打开窗帘"
+        }
+      }
+    },
+    {
+      "id": 225,
+      "ref": "开灯客厅灯的色温调到一千八百K",
+      "dur_cmd": 4.16,
+      "prefetch_ms": 2721.1,
+      "b_ms": 6389.3,
+      "presence_ms": 2725.1,
+      "probability": 0.9974,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 9802.4,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam4_lp0": {
+          "ms": 8827.8,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam4_lp06": {
+          "ms": 8838.9,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam1": {
+          "ms": 7764.7,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "ctc": {
+          "ms": 639.3,
+          "text": "开灯客厅灯的色温调到一千八百k"
+        }
+      }
+    },
+    {
+      "id": 270,
+      "ref": "帮我放郭顶的水星记",
+      "dur_cmd": 3.24,
+      "prefetch_ms": 2718.8,
+      "b_ms": 6184.3,
+      "presence_ms": 2141.3,
+      "probability": 0.9586,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 6661.3,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam4_lp0": {
+          "ms": 6643.4,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam4_lp06": {
+          "ms": 6643.3,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam1": {
+          "ms": 6156.5,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "ctc": {
+          "ms": 603.9,
+          "text": "帮我放郭鼎的水星记"
+        }
+      }
+    },
+    {
+      "id": 315,
+      "ref": "灯的色温调亮",
+      "dur_cmd": 2.3,
+      "prefetch_ms": 2701.8,
+      "b_ms": 2272.5,
+      "presence_ms": 1487.9,
+      "probability": 0.9995,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4324.0,
+          "text": "灯的色温调亮。"
+        },
+        "beam4_lp0": {
+          "ms": 4322.5,
+          "text": "灯的色温调亮。"
+        },
+        "beam4_lp06": {
+          "ms": 4324.7,
+          "text": "灯的色温调亮。"
+        },
+        "beam1": {
+          "ms": 4275.3,
+          "text": "灯的色温调亮。"
+        },
+        "ctc": {
+          "ms": 571.0,
+          "text": "灯的色温调亮"
+        }
+      }
+    },
+    {
+      "id": 360,
+      "ref": "我出门了",
+      "dur_cmd": 1.45,
+      "prefetch_ms": 2740.8,
+      "b_ms": 2193.6,
+      "presence_ms": 987.3,
+      "probability": 0.9998,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3155.0,
+          "text": "我出门了。"
+        },
+        "beam4_lp0": {
+          "ms": 3113.8,
+          "text": "我出门了。"
+        },
+        "beam4_lp06": {
+          "ms": 3121.6,
+          "text": "我出门了。"
+        },
+        "beam1": {
+          "ms": 2877.9,
+          "text": "我出门了。"
+        },
+        "ctc": {
+          "ms": 548.8,
+          "text": "我出门了"
+        }
+      }
+    }
+  ]
+}

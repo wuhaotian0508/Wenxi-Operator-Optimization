@@ -1,0 +1,201 @@
+{
+  "final": [
+    {
+      "audio": "command.wav",
+      "seconds": 1.1446085889983806,
+      "rtf": 0.4791748663859485,
+      "encoder_backend": "om64",
+      "all_ids_match": true
+    },
+    {
+      "audio": "wake.wav",
+      "seconds": 0.9843113539973274,
+      "rtf": 0.5692720284226268,
+      "encoder_backend": "om64",
+      "all_ids_match": true
+    },
+    {
+      "audio": "validation_zh_6s.wav",
+      "seconds": 2.567253413995786,
+      "rtf": 0.45713201816164284,
+      "encoder_backend": "torch_npu",
+      "all_ids_match": true
+    }
+  ],
+  "selected": {
+    "qwen_layout": "FRACTAL_NZ FP16",
+    "encoder_layout": true,
+    "fused_rms": true,
+    "silu_fusion": false,
+    "quantization": false,
+    "om": "optional 64-frame hybrid"
+  },
+  "stage1": {
+    "selected": "encoder",
+    "summary": {
+      "qwen_only": {
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+          "seconds": 1.7146587940005702,
+          "prepare_seconds": 0.5779963679960929,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+          "seconds": 1.4507379329952528,
+          "prepare_seconds": 0.5496930159933981,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+          "seconds": 2.8387861980008893,
+          "prepare_seconds": 0.6686999869998544,
+          "correct": true
+        }
+      },
+      "encoder": {
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+          "seconds": 1.6264316230008262,
+          "prepare_seconds": 0.5093453189983848,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+          "seconds": 1.4165443319943734,
+          "prepare_seconds": 0.48215558499941835,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+          "seconds": 2.786829013006354,
+          "prepare_seconds": 0.5873366290034028,
+          "correct": true
+        }
+      },
+      "adaptor": {
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+          "seconds": 1.623232742997061,
+          "prepare_seconds": 0.5713594269982423,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+          "seconds": 1.4342575820046477,
+          "prepare_seconds": 0.5512851530002081,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+          "seconds": 2.859336307999911,
+          "prepare_seconds": 0.6553800480032805,
+          "correct": true
+        }
+      },
+      "encoder_adaptor": {
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+          "seconds": 1.5911272939993069,
+          "prepare_seconds": 0.5048486919986317,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+          "seconds": 1.424299964994134,
+          "prepare_seconds": 0.48112568599754013,
+          "correct": true
+        },
+        "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+          "seconds": 2.671194793001632,
+          "prepare_seconds": 0.5804746400026488,
+          "correct": true
+        }
+      }
+    },
+    "selection_reason": "Select by the affected preparation stage: >=3% faster on all three inputs, identical tokens, and no >3% end-to-end regression. Adaptor-only marginal gain not selected."
+  },
+  "stage3": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "encoder_layout": {
+        "correct": true,
+        "seconds": 1.6593265749979764
+      },
+      "rms": {
+        "correct": true,
+        "seconds": 1.513753502003965
+      },
+      "rms_silu": {
+        "correct": true,
+        "seconds": 1.501399301996571
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+      "encoder_layout": {
+        "correct": true,
+        "seconds": 1.3529523289980716
+      },
+      "rms": {
+        "correct": true,
+        "seconds": 1.3252886260015657
+      },
+      "rms_silu": {
+        "correct": true,
+        "seconds": 1.3291434889979428
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+      "encoder_layout": {
+        "correct": true,
+        "seconds": 2.675249920001079
+      },
+      "rms": {
+        "correct": true,
+        "seconds": 2.5791611679960624
+      },
+      "rms_silu": {
+        "correct": true,
+        "seconds": 2.5693989140054327
+      }
+    }
+  },
+  "om_embedding_errors": {
+    "max_error": 0.10940152406692505,
+    "mean_error": 0.0067983330227434635,
+    "reference_abs_max": 4.643316268920898
+  },
+  "quantization": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "fp16": {
+        "seconds": 1.4737939420010662,
+        "all_ids_match": true
+      },
+      "int8_body": {
+        "seconds": 2.3144066859968007,
+        "all_ids_match": true
+      },
+      "int8_all": {
+        "seconds": 2.2549230889999308,
+        "all_ids_match": true
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+      "fp16": {
+        "seconds": 1.2792683009975008,
+        "all_ids_match": true
+      },
+      "int8_body": {
+        "seconds": 2.006078594997234,
+        "all_ids_match": true
+      },
+      "int8_all": {
+        "seconds": 1.832004579999193,
+        "all_ids_match": true
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+      "fp16": {
+        "seconds": 2.5543750490032835,
+        "all_ids_match": true
+      },
+      "int8_body": {
+        "seconds": 4.1587224079994485,
+        "all_ids_match": true
+      },
+      "int8_all": {
+        "seconds": 3.7978456409982755,
+        "all_ids_match": false
+      }
+    }
+  },
+  "scope": "Base Nano, batch=1, greedy beam=1, no F210 LoRA. Three local samples; no dataset CER claim. Warm medians exclude loading and compilation."
+}

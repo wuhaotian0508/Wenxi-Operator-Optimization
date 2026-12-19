@@ -1,0 +1,256 @@
+{
+  "device": "npu:0",
+  "scope": "presence with raw wake vs A",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 24,
+    "pos_accept_a": 12,
+    "pos_accept_raw": 12,
+    "neg_accept_a": 2,
+    "neg_accept_raw": 3,
+    "flips": 1,
+    "max_abs_diff": 0.6909
+  },
+  "items": [
+    {
+      "kind": "pos",
+      "id": 0,
+      "dur": 4.36,
+      "p_a": 0.9878,
+      "p_raw": 0.9847,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 1,
+      "dur": 3.63,
+      "p_a": 0.9666,
+      "p_raw": 0.9907,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 2,
+      "dur": 2.6,
+      "p_a": 0.9983,
+      "p_raw": 0.9956,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 3,
+      "dur": 3.58,
+      "p_a": 0.9908,
+      "p_raw": 0.995,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 4,
+      "dur": 2.1,
+      "p_a": 0.9887,
+      "p_raw": 0.983,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 5,
+      "dur": 1.94,
+      "p_a": 0.9958,
+      "p_raw": 0.9957,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 6,
+      "dur": 3.02,
+      "p_a": 0.97,
+      "p_raw": 0.959,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 7,
+      "dur": 1.88,
+      "p_a": 0.9998,
+      "p_raw": 0.9988,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 8,
+      "dur": 1.74,
+      "p_a": 0.9864,
+      "p_raw": 0.977,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 9,
+      "dur": 4.5,
+      "p_a": 0.9434,
+      "p_raw": 0.9347,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 10,
+      "dur": 2.34,
+      "p_a": 0.7514,
+      "p_raw": 0.7464,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "pos",
+      "id": 11,
+      "dur": 2.88,
+      "p_a": 0.9938,
+      "p_raw": 0.9963,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1000,
+      "dur": 2.45,
+      "p_a": 0.0969,
+      "p_raw": 0.1444,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1001,
+      "dur": 3.01,
+      "p_a": 0.2911,
+      "p_raw": 0.2529,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1002,
+      "dur": 1.98,
+      "p_a": 0.0242,
+      "p_raw": 0.0204,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1003,
+      "dur": 3.54,
+      "p_a": 0.9653,
+      "p_raw": 0.9791,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1004,
+      "dur": 1.44,
+      "p_a": 0.3142,
+      "p_raw": 0.2208,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1005,
+      "dur": 2.05,
+      "p_a": 0.0621,
+      "p_raw": 0.0597,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1006,
+      "dur": 1.59,
+      "p_a": 0.8142,
+      "p_raw": 0.8182,
+      "accept_a": true,
+      "accept_raw": true,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1007,
+      "dur": 3.54,
+      "p_a": 0.1026,
+      "p_raw": 0.2158,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1008,
+      "dur": 1.86,
+      "p_a": 0.361,
+      "p_raw": 0.3065,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1009,
+      "dur": 2.14,
+      "p_a": 0.2757,
+      "p_raw": 0.2827,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1010,
+      "dur": 1.81,
+      "p_a": 0.2077,
+      "p_raw": 0.303,
+      "accept_a": false,
+      "accept_raw": false,
+      "flip": false
+    },
+    {
+      "kind": "neg",
+      "id": 1011,
+      "dur": 1.28,
+      "p_a": 0.0127,
+      "p_raw": 0.7036,
+      "accept_a": false,
+      "accept_raw": true,
+      "flip": true
+    }
+  ]
+}

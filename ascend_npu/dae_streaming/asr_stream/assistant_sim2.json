@@ -1,0 +1,97 @@
+{
+  "scope": "assistant state machine + streamed DAE",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "text": "NULL",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "result_ms": 8180.0,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "你好科目"
+        },
+        {
+          "event": "wake",
+          "text": "你好科目"
+        },
+        {
+          "event": "result",
+          "text": "NULL",
+          "display_text": "No Target",
+          "accepted": false,
+          "presence_probability": 0.0065717571415007114,
+          "enrollment_prefetch": {
+            "state": "ready",
+            "submitted_at": 99726.427947256,
+            "started_at": 99726.428514167,
+            "finished_at": 99729.171794334,
+            "wait_seconds": 3.927100624423474e-05
+          },
+          "seconds": 8.179542707002838
+        },
+        {
+          "event": "response_displayed",
+          "text": "NULL",
+          "display_text": "No Target",
+          "inference_seconds": 8.179542707002838,
+          "status_display_seconds": 2.818700158968568e-05,
+          "result_display_seconds": 4.295799590181559e-05,
+          "endpoint_seconds": 0.7008149629982654,
+          "end_to_end_seconds": 8.880771060998086
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "text": "NULL",
+      "ref": "打开回家模式吧",
+      "result_ms": 5898.2,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "你好科目"
+        },
+        {
+          "event": "wake",
+          "text": "你好科目"
+        },
+        {
+          "event": "result",
+          "text": "NULL",
+          "display_text": "No Target",
+          "accepted": false,
+          "presence_probability": 0.01536642387509346,
+          "enrollment_prefetch": {
+            "state": "ready",
+            "submitted_at": 99742.897883842,
+            "started_at": 99742.898104944,
+            "finished_at": 99745.550847992,
+            "wait_seconds": 1.9145998521707952e-05
+          },
+          "seconds": 5.8977837239945075
+        },
+        {
+          "event": "response_displayed",
+          "text": "NULL",
+          "display_text": "No Target",
+          "inference_seconds": 5.8977837239945075,
+          "status_display_seconds": 3.4707991289906204e-05,
+          "result_display_seconds": 3.1436997232958674e-05,
+          "endpoint_seconds": 0.6950766289955936,
+          "end_to_end_seconds": 6.593139141987194
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+    "encoder_layout": {
+      "correct": true,
+      "seconds": 1.6593265749979764
+    },
+    "rms": {
+      "correct": true,
+      "seconds": 1.513753502003965
+    },
+    "rms_silu": {
+      "correct": true,
+      "seconds": 1.501399301996571
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+    "encoder_layout": {
+      "correct": true,
+      "seconds": 1.3529523289980716
+    },
+    "rms": {
+      "correct": true,
+      "seconds": 1.3252886260015657
+    },
+    "rms_silu": {
+      "correct": true,
+      "seconds": 1.3291434889979428
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+    "encoder_layout": {
+      "correct": true,
+      "seconds": 2.675249920001079
+    },
+    "rms": {
+      "correct": true,
+      "seconds": 2.5791611679960624
+    },
+    "rms_silu": {
+      "correct": true,
+      "seconds": 2.5693989140054327
+    }
+  }
+}

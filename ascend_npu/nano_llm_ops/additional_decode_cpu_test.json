@@ -1,0 +1,679 @@
+{
+  "status": "passed",
+  "scope": "Tiny-model correctness for additional decode experiments, not a speed test.",
+  "cases": 96,
+  "records": [
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 3,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 8,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 1,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 3,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 8,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 2,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 3,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 8,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "baseline",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_rope",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_attention",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_grouped",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "inplace_residual",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "joint_inplace",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "grouped_inplace",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    },
+    {
+      "mode": "all",
+      "prefix_length": 17,
+      "max_tokens": 8,
+      "token_match": true,
+      "max_logit_abs_error": 0.0
+    }
+  ]
+}

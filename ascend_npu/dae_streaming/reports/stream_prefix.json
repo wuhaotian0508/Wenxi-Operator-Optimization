@@ -1,0 +1,45 @@
+{
+  "device": "npu:0",
+  "scope": "prefix DAE vs full DAE",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "full_ms": 6540.1,
+      "prefixes": {
+        "2.0": {
+          "prefix_ms": 2213.9,
+          "corr": 0.98152,
+          "maxerr": 0.1437,
+          "rel_rms": 0.2705
+        },
+        "3.0": {
+          "prefix_ms": 2362.7,
+          "corr": 0.98227,
+          "maxerr": 0.171,
+          "rel_rms": 0.3126
+        }
+      }
+    },
+    {
+      "id": 20,
+      "dur": 7.93,
+      "full_ms": 9648.4,
+      "prefixes": {
+        "2.0": {
+          "prefix_ms": 2226.9,
+          "corr": 0.9361,
+          "maxerr": 0.4599,
+          "rel_rms": 0.4043
+        },
+        "3.0": {
+          "prefix_ms": 2355.4,
+          "corr": 0.93913,
+          "maxerr": 0.4882,
+          "rel_rms": 0.4626
+        }
+      }
+    }
+  ]
+}

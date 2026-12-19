@@ -1,0 +1,23 @@
+{
+  "device": "npu:0",
+  "scope": "prefix B -> ASR",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "prefix": 3.0,
+      "full_text": "空调开到制热调到二十五度风量调到",
+      "prefix_text": "空调开到制热调到二十五度风量调到",
+      "same": true
+    },
+    {
+      "id": 20,
+      "dur": 7.93,
+      "prefix": 3.0,
+      "full_text": "客厅灯的色温调到最暖",
+      "prefix_text": "客厅灯的色温调到最暖",
+      "same": true
+    }
+  ]
+}

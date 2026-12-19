@@ -1,0 +1,97 @@
+{
+  "scope": "assistant state machine + streamed DAE",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "result_ms": 14077.2,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "空调开的"
+        },
+        {
+          "event": "wake",
+          "text": "空调开的"
+        },
+        {
+          "event": "result",
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "display_text": "空调开到制热调到二十五度风量调到百分之三十",
+          "accepted": true,
+          "presence_probability": 0.9967774748802185,
+          "enrollment_prefetch": {
+            "state": "ready",
+            "submitted_at": 100326.872549384,
+            "started_at": 100326.873067003,
+            "finished_at": 100329.609281265,
+            "wait_seconds": 2.1083993487991393e-05
+          },
+          "seconds": 14.076654618009343
+        },
+        {
+          "event": "response_displayed",
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "display_text": "空调开到制热调到二十五度风量调到百分之三十",
+          "inference_seconds": 14.076654618009343,
+          "status_display_seconds": 4.412600537762046e-05,
+          "result_display_seconds": 3.716799255926162e-05,
+          "endpoint_seconds": 0.6988974260020768,
+          "end_to_end_seconds": 14.775847281998722
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "result_ms": 9603.7,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "hey come on"
+        },
+        {
+          "event": "wake",
+          "text": "hey come on"
+        },
+        {
+          "event": "result",
+          "text": "打开回家模式吧",
+          "display_text": "打开回家模式吧",
+          "accepted": true,
+          "presence_probability": 0.9937635064125061,
+          "enrollment_prefetch": {
+            "state": "ready",
+            "submitted_at": 100348.994832538,
+            "started_at": 100348.995044065,
+            "finished_at": 100351.759894291,
+            "wait_seconds": 1.8749997252598405e-05
+          },
+          "seconds": 9.603231680011959
+        },
+        {
+          "event": "response_displayed",
+          "text": "打开回家模式吧",
+          "display_text": "打开回家模式吧",
+          "inference_seconds": 9.603231680011959,
+          "status_display_seconds": 3.8022000808268785e-05,
+          "result_display_seconds": 7.325199840124696e-05,
+          "endpoint_seconds": 0.6965354190033395,
+          "end_to_end_seconds": 10.300348136006505
+        }
+      ]
+    }
+  ]
+}

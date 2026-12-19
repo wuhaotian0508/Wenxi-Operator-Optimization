@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": 0,
+      "full_seconds": 4.36,
+      "cuts": [
+        {
+          "cut": 3.0,
+          "b_ms": 2735.9,
+          "extract_ms": 30297.8
+        },
+        {
+          "cut": 3.1,
+          "b_ms": 3738.9,
+          "extract_ms": 6290.4
+        },
+        {
+          "cut": 3.5,
+          "b_ms": 3743.3,
+          "extract_ms": 6313.0
+        },
+        {
+          "cut": 4.0,
+          "b_ms": 3820.3,
+          "extract_ms": 6391.3
+        }
+      ],
+      "trim_seconds": 3.75,
+      "trim_check": {
+        "full_infer_ms": 34669.4,
+        "trim_infer_ms": 19770.5,
+        "full_text": "空调开到制热调到二十五度风量调到百分之三十",
+        "trim_text": "空调开到制热调到二十五度风量调到百分之三十",
+        "same_text": true,
+        "full_p": 0.9885,
+        "trim_p": 0.994
+      }
+    }
+  ]
+}

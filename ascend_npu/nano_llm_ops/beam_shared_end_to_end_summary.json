@@ -1,0 +1,38 @@
+{
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+    "hf": {
+      "median_seconds": 1.6414253499970073,
+      "median_decode_seconds": 1.462133815002744,
+      "all_ids_match": true
+    },
+    "shared": {
+      "median_seconds": 1.5077820180013077,
+      "median_decode_seconds": 1.3258312399993883,
+      "all_ids_match": true
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+    "hf": {
+      "median_seconds": 1.451959309000813,
+      "median_decode_seconds": 1.2792075659963302,
+      "all_ids_match": false
+    },
+    "shared": {
+      "median_seconds": 1.3376201260034577,
+      "median_decode_seconds": 1.1679930739992415,
+      "all_ids_match": true
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+    "hf": {
+      "median_seconds": 3.392861261003418,
+      "median_decode_seconds": 2.796839654001815,
+      "all_ids_match": true
+    },
+    "shared": {
+      "median_seconds": 3.1475377710012253,
+      "median_decode_seconds": 2.5588173850046587,
+      "all_ids_match": true
+    }
+  }
+}

@@ -1,0 +1,50 @@
+2026-11-16 Projection and workspace optimization experiment
+Scope: one real base-Nano Qwen layer (layer 0 of 28), fixed synthetic FP16 activations, batch=1. Each timed request runs prefill plus 8 teacher-forced decode steps. This is not an audio benchmark or token-generation speed measurement.
+Timing: 2 warmups per shape/mode; 11 measured repeats per shape/mode; 11 modes rotated once through every order position. Median wall time includes engine preparation and NPU synchronization, excludes module switching and output CPU copies. Prefix lengths 32/64/128 are token counts, not audio durations.
+NPU outputs: 363/363 exactly match the same-shape baseline; no tolerance was needed. CPU tiny-Qwen functional tests: 144 token comparisons passed including limits 1/2/8 and interleaved input lengths. These checks do not establish full-model accuracy equivalence.
+Co-resident services were not stopped. Earlier rounds varied, so percentages below are observations for this round, not guaranteed gains.
+Implementation: QKV and gate/up can be enabled separately; merged FP16 weights use NZ format; optional explicit 2D GEMM. Workspace choices: bounded prefill-mask cache; static sliced KV; experimental contiguous double-buffer concat KV. The double-buffer variant retains full-prefix copying and did not show a consistent advantage.
+Default inference settings are unchanged. NanoQwenEngine only gains an optional cache factory; its existing default remains SliceKV. New experiments live in projection_workspace.py and test_projection_workspace_npu.py.
+CPU tests: source /usr/local/Ascend/cann/set_env.sh; TORCH_DEVICE_BACKEND_AUTOLOAD=0 python test_projection_workspace_cpu.py
+NPU tests: bash run_projection_workspace_test.sh
+
+Median milliseconds / latency reduction versus same-round baseline:
+Prefix 32
+  baseline            48.126 ms   +0.00%
+  packed              43.821 ms   +8.95%
+  workspace           46.362 ms   +3.66%
+  packed_workspace    43.532 ms   +9.54%
+  mask_only           47.969 ms   +0.33%
+  packed_mask         44.732 ms   +7.05%
+  qkv_only            43.352 ms   +9.92%
+  gate_only           48.404 ms   -0.58%
+  packed_flat         42.772 ms  +11.12%
+  pingpong            49.172 ms   -2.18%
+  packed_pingpong     45.416 ms   +5.63%
+Prefix 64
+  baseline            48.694 ms   +0.00%
+  packed              42.970 ms  +11.76%
+  workspace           46.986 ms   +3.51%
+  packed_workspace    44.968 ms   +7.65%
+  mask_only           48.584 ms   +0.23%
+  packed_mask         43.693 ms  +10.27%
+  qkv_only            45.735 ms   +6.08%
+  gate_only           47.241 ms   +2.98%
+  packed_flat         45.032 ms   +7.52%
+  pingpong            50.377 ms   -3.45%
+  packed_pingpong     44.665 ms   +8.28%
+Prefix 128
+  baseline            50.072 ms   +0.00%
+  packed              48.203 ms   +3.73%
+  workspace           48.604 ms   +2.93%
+  packed_workspace    47.098 ms   +5.94%
+  mask_only           49.430 ms   +1.28%
+  packed_mask         47.705 ms   +4.73%
+  qkv_only            47.384 ms   +5.37%
+  gate_only           48.399 ms   +3.34%
+  packed_flat         48.859 ms   +2.42%
+  pingpong            49.712 ms   +0.72%
+  packed_pingpong     47.397 ms   +5.34%
+
+Selection: retain projection packing as an opt-in candidate. Static KV is optional; contiguous double-buffer KV is experimental. Do not promote any candidate to defaults or infer dataset/whole-ASR gains from these results.
+Artifacts: projection_workspace_test_round1.json, projection_workspace_test_round2.json, projection_workspace_test.json, projection_workspace_cpu_test.json.

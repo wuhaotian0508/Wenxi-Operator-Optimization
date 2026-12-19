@@ -1,0 +1,151 @@
+{
+  "device": "npu:0",
+  "scope": "DAE block pruning",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "items": [
+    {
+      "blocks": 6,
+      "id": 0,
+      "dur": 4.36,
+      "b_ms": 6514.0,
+      "presence_ms": 3979.1,
+      "asr_ms": 10412.6,
+      "probability": 0.9812,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "blocks": 6,
+      "id": 2,
+      "dur": 2.6,
+      "b_ms": 2323.6,
+      "presence_ms": 1566.8,
+      "asr_ms": 3853.2,
+      "probability": 0.9983,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作"
+    },
+    {
+      "blocks": 6,
+      "id": 5,
+      "dur": 1.94,
+      "b_ms": 2222.2,
+      "presence_ms": 1086.4,
+      "asr_ms": 3258.3,
+      "probability": 0.9958,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧"
+    },
+    {
+      "blocks": 6,
+      "id": 270,
+      "dur": 3.24,
+      "b_ms": 6172.1,
+      "presence_ms": 2139.6,
+      "asr_ms": 6156.4,
+      "probability": 0.9637,
+      "accepted": true,
+      "text": "帮我放郭顶的水星记",
+      "ref": "帮我放郭顶的水星记"
+    },
+    {
+      "blocks": 4,
+      "id": 0,
+      "dur": 4.36,
+      "b_ms": 4337.5,
+      "presence_ms": 2714.1,
+      "asr_ms": 8023.8,
+      "probability": 0.9906,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "blocks": 4,
+      "id": 2,
+      "dur": 2.6,
+      "b_ms": 1606.8,
+      "presence_ms": 1517.4,
+      "asr_ms": 3827.4,
+      "probability": 0.9957,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作"
+    },
+    {
+      "blocks": 4,
+      "id": 5,
+      "dur": 1.94,
+      "b_ms": 1546.0,
+      "presence_ms": 978.2,
+      "asr_ms": 2780.9,
+      "probability": 0.9927,
+      "accepted": true,
+      "text": "打开回家模式",
+      "ref": "打开回家模式吧"
+    },
+    {
+      "blocks": 4,
+      "id": 270,
+      "dur": 3.24,
+      "b_ms": 4179.9,
+      "presence_ms": 2071.8,
+      "asr_ms": 4766.4,
+      "probability": 0.8949,
+      "accepted": true,
+      "text": "帮我放郭顶的水星记",
+      "ref": "帮我放郭顶的水星记"
+    },
+    {
+      "blocks": 3,
+      "id": 0,
+      "dur": 4.36,
+      "b_ms": 3299.3,
+      "presence_ms": 2707.3,
+      "asr_ms": 8043.1,
+      "probability": 0.984,
+      "accepted": true,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "blocks": 3,
+      "id": 2,
+      "dur": 2.6,
+      "b_ms": 1266.7,
+      "presence_ms": 1526.9,
+      "asr_ms": 3839.2,
+      "probability": 0.9966,
+      "accepted": true,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作"
+    },
+    {
+      "blocks": 3,
+      "id": 5,
+      "dur": 1.94,
+      "b_ms": 1224.7,
+      "presence_ms": 944.3,
+      "asr_ms": 3226.1,
+      "probability": 0.9954,
+      "accepted": true,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧"
+    },
+    {
+      "blocks": 3,
+      "id": 270,
+      "dur": 3.24,
+      "b_ms": 3182.3,
+      "presence_ms": 2069.3,
+      "asr_ms": 4755.6,
+      "probability": 0.9017,
+      "accepted": true,
+      "text": "帮我放郭顶的水星记",
+      "ref": "帮我放郭顶的水星记"
+    }
+  ]
+}

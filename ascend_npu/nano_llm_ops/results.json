@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "note": "CPU uses FP32 torch versus F16 GGUF; not an NPU speed result. Shared embeddings exclude repeated frontend work.",
+  "pocket_load_seconds": 8.782265481015202,
+  "records": [
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "iteration": 0,
+      "warmup": true,
+      "prepare_seconds": 3.0595172159955837,
+      "embedding_transfer_seconds": 6.002202280797064e-05,
+      "torch_seconds": 26.980167089001043,
+      "torch_ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "torch_text": "打开客厅的空调。",
+      "pocketllm_seconds": 37.06791141600115,
+      "pocketllm_ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "pocketllm_text": "打开客厅的空调。",
+      "ids_equal": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "op": "w8a8",
+    "success": false,
+    "error": "npu_trans_quant_param:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:43 NPU function error: call aclnnTransQuantParamV3 failed, error code is 161001\n[ERROR] 2026-11-15-12:29:30 (PID:79208, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n[PID: 79208] 2026-11-15-12:29:30.712.436 AclNN_Parameter_Error(EZ1001): Get regInfo failed, The binary_info_config.json of socVersion [ascend310b] does not support opType [TransQuantParamV2].\n        TraceBack (most recent call last):\n        Check nnopExecutor != nullptr failed\n"
+  },
+  {
+    "op": "w8a8_packed_scale",
+    "success": false,
+    "error": "The Inner error is reported as above. The process exits for this inner error, and the current working operator name is aclnnQuantMatmulV4.\nSince the operator is called asynchronously, the stacktrace may be inaccurate. If you want to get the accurate stacktrace, please set the environment variable ASCEND_LAUNCH_BLOCKING=1.\nNote: ASCEND_LAUNCH_BLOCKING=1 will force ops to run in synchronous mode, resulting in performance degradation. Please unset ASCEND_LAUNCH_BLOCKING in time after debugging.\n[ERROR] 2026-11-15-12:29:30 (PID:79208, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n"
+  },
+  {
+    "op": "w8a16",
+    "success": false,
+    "error": "npu_weight_quant_batchmatmul:build/CMakeFiles/torch_npu.dir/compiler_depend.ts:99 NPU function error: call aclnnWeightQuantBatchMatmulV2 failed, error code is 361001\n[ERROR] 2026-11-15-12:29:30 (PID:79208, Device:0, RankID:-1) ERR00100 PTA call acl api failed.\n[PID: 79208] 2026-11-15-12:29:30.714.810 AclNN_Runtime_Error(EZ9903): QuantBatchMatmul support for Ascend310B is not implemented in a8w8 senario.\n        Solution: In this scenario, collect the plog when the fault occurs and locate the fault based on the plog.\n        TraceBack (most recent call last):\n        Parse dynamic kernel config fail.\n        Failed to ParseDynamicKernels.\n        AclOpKernelInit failed opType. Maybe caused by the following reasons:\n\t 1. Please check whether the CANN enviroment variables are sourced.\n\t 2. Please check if the kernel package is installed.\n\t 3. Please confirm whether the current chip or version already supports the faulty operator.\n        QuantBatchMatmulV3 ADD_TO_LAUNCHER_LIST_AICORE failed.\n        support for Ascend310B is not implemented\n"
+  }
+]

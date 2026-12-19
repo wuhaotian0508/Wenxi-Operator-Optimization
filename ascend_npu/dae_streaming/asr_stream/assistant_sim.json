@@ -1,0 +1,26 @@
+{
+  "scope": "assistant state machine + streamed DAE",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "text": null,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "result_ms": null,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "空调开的"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1006 @@
+{
+  "device": "npu:0",
+  "scope": "DatasetA decode variants after DAE prefetch",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 30,
+    "accepted": 26,
+    "beam4": {
+      "cer": 0.1489,
+      "exact": 14,
+      "trunc": 0,
+      "scored": 26,
+      "ms": 4510.3
+    },
+    "beam4_lp0": {
+      "cer": 0.1489,
+      "exact": 14,
+      "trunc": 1,
+      "scored": 26,
+      "ms": 4418.7
+    },
+    "beam4_lp06": {
+      "cer": 0.1489,
+      "exact": 14,
+      "trunc": 1,
+      "scored": 26,
+      "ms": 4460.9
+    },
+    "beam1": {
+      "cer": 0.1489,
+      "exact": 14,
+      "trunc": 1,
+      "scored": 26,
+      "ms": 3828.7
+    },
+    "ctc": {
+      "cer": 0.25,
+      "exact": 12,
+      "trunc": 1,
+      "scored": 26,
+      "ms": 636.3
+    }
+  },
+  "items": [
+    {
+      "id": 0,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "dur_cmd": 4.36,
+      "prefetch_ms": 2723.2,
+      "b_ms": 6387.7,
+      "presence_ms": 2728.0,
+      "probability": 0.9834,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 10181.8,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam4_lp0": {
+          "ms": 10213.9,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam4_lp06": {
+          "ms": 10182.4,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "beam1": {
+          "ms": 8051.9,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        },
+        "ctc": {
+          "ms": 635.7,
+          "text": "空调开到制热调到二十五度风量调到百分之三十"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "ref": "关闭纱帘",
+      "dur_cmd": 1.53,
+      "prefetch_ms": 3823.8,
+      "b_ms": 2160.0,
+      "presence_ms": 1070.4,
+      "probability": 0.9717,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3642.0,
+          "text": "关闭窗帘。"
+        },
+        "beam4_lp0": {
+          "ms": 3122.7,
+          "text": "关闭窗帘。"
+        },
+        "beam4_lp06": {
+          "ms": 3120.2,
+          "text": "关闭窗帘。"
+        },
+        "beam1": {
+          "ms": 2429.0,
+          "text": "关闭窗帘。"
+        },
+        "ctc": {
+          "ms": 550.2,
+          "text": "关备上人"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "ref": "我有点热",
+      "dur_cmd": 1.74,
+      "prefetch_ms": 2687.9,
+      "b_ms": 2200.8,
+      "presence_ms": 955.2,
+      "probability": 0.9954,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3625.4,
+          "text": "我有点热。"
+        },
+        "beam4_lp0": {
+          "ms": 3128.9,
+          "text": "我有点热。"
+        },
+        "beam4_lp06": {
+          "ms": 3612.9,
+          "text": "我有点热。"
+        },
+        "beam1": {
+          "ms": 2877.1,
+          "text": "我有点热。"
+        },
+        "ctc": {
+          "ms": 552.8,
+          "text": "我有点热"
+        }
+      }
+    },
+    {
+      "id": 135,
+      "ref": "灯的色温调到最暖",
+      "dur_cmd": 2.28,
+      "prefetch_ms": 2712.1,
+      "b_ms": 2303.7,
+      "presence_ms": 1557.2,
+      "probability": 0.9993,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 5334.4,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam4_lp0": {
+          "ms": 5319.5,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam4_lp06": {
+          "ms": 5313.3,
+          "text": "灯的色温调到最暖。"
+        },
+        "beam1": {
+          "ms": 5203.7,
+          "text": "灯的色温调到最暖。"
+        },
+        "ctc": {
+          "ms": 573.4,
+          "text": "灯的色温调到最暖"
+        }
+      }
+    },
+    {
+      "id": 180,
+      "ref": "关闭空调打开窗帘",
+      "dur_cmd": 2.93,
+      "prefetch_ms": 2706.9,
+      "b_ms": 2343.9,
+      "presence_ms": 1566.6,
+      "probability": 0.9984,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4696.8,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam4_lp0": {
+          "ms": 4672.8,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam4_lp06": {
+          "ms": 4675.5,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "beam1": {
+          "ms": 3854.3,
+          "text": "关闭空调，打开窗帘。"
+        },
+        "ctc": {
+          "ms": 602.0,
+          "text": "关闭空调打开窗帘"
+        }
+      }
+    },
+    {
+      "id": 225,
+      "ref": "开灯客厅灯的色温调到一千八百K",
+      "dur_cmd": 4.16,
+      "prefetch_ms": 2705.0,
+      "b_ms": 6345.3,
+      "presence_ms": 2728.5,
+      "probability": 0.9973,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 8914.3,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam4_lp0": {
+          "ms": 8851.5,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam4_lp06": {
+          "ms": 8848.2,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "beam1": {
+          "ms": 7794.4,
+          "text": "开灯，客厅灯的色温调到一千八百K。"
+        },
+        "ctc": {
+          "ms": 637.4,
+          "text": "开灯客厅灯的色温调到一千八百k"
+        }
+      }
+    },
+    {
+      "id": 270,
+      "ref": "帮我放郭顶的水星记",
+      "dur_cmd": 3.24,
+      "prefetch_ms": 2685.6,
+      "b_ms": 6149.5,
+      "presence_ms": 2150.9,
+      "probability": 0.9586,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 6665.9,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam4_lp0": {
+          "ms": 6642.3,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam4_lp06": {
+          "ms": 6668.7,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "beam1": {
+          "ms": 6161.0,
+          "text": "帮我放郭顶的《水星记》。"
+        },
+        "ctc": {
+          "ms": 605.3,
+          "text": "帮我放郭鼎的水星记"
+        }
+      }
+    },
+    {
+      "id": 315,
+      "ref": "灯的色温调亮",
+      "dur_cmd": 2.3,
+      "prefetch_ms": 2703.3,
+      "b_ms": 2279.8,
+      "presence_ms": 1463.8,
+      "probability": 0.9995,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4328.0,
+          "text": "灯的色温调亮。"
+        },
+        "beam4_lp0": {
+          "ms": 4327.0,
+          "text": "灯的色温调亮。"
+        },
+        "beam4_lp06": {
+          "ms": 4327.0,
+          "text": "灯的色温调亮。"
+        },
+        "beam1": {
+          "ms": 4283.9,
+          "text": "灯的色温调亮。"
+        },
+        "ctc": {
+          "ms": 567.9,
+          "text": "灯的色温调亮"
+        }
+      }
+    },
+    {
+      "id": 360,
+      "ref": "我出门了",
+      "dur_cmd": 1.45,
+      "prefetch_ms": 2670.0,
+      "b_ms": 2159.4,
+      "presence_ms": 946.1,
+      "probability": 0.9998,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3143.2,
+          "text": "我出门了。"
+        },
+        "beam4_lp0": {
+          "ms": 3117.4,
+          "text": "我出门了。"
+        },
+        "beam4_lp06": {
+          "ms": 3110.7,
+          "text": "我出门了。"
+        },
+        "beam1": {
+          "ms": 2881.3,
+          "text": "我出门了。"
+        },
+        "ctc": {
+          "ms": 551.5,
+          "text": "我出门了"
+        }
+      }
+    },
+    {
+      "id": 2041,
+      "ref": "开启防直吹模式",
+      "dur_cmd": 2.35,
+      "prefetch_ms": 2785.5,
+      "b_ms": 2292.3,
+      "presence_ms": 1493.3,
+      "probability": 0.9981,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3353.9,
+          "text": "开启防直贴模式"
+        },
+        "beam4_lp0": {
+          "ms": 3344.6,
+          "text": "开启防直贴模式"
+        },
+        "beam4_lp06": {
+          "ms": 3343.0,
+          "text": "开启防直贴模式"
+        },
+        "beam1": {
+          "ms": 3357.0,
+          "text": "开启防直贴模式"
+        },
+        "ctc": {
+          "ms": 573.7,
+          "text": "开启防植天模式"
+        }
+      }
+    },
+    {
+      "id": 2086,
+      "ref": "关机空调",
+      "dur_cmd": 1.33,
+      "prefetch_ms": 2727.6,
+      "b_ms": 2175.4,
+      "presence_ms": 932.5,
+      "probability": 0.2178,
+      "accepted": false,
+      "variants": {
+        "beam4": {
+          "ms": 3625.0,
+          "text": "关机空调。"
+        },
+        "beam4_lp0": {
+          "ms": 3596.9,
+          "text": "关机空调。"
+        },
+        "beam4_lp06": {
+          "ms": 3599.3,
+          "text": "关机空调。"
+        },
+        "beam1": {
+          "ms": 2867.4,
+          "text": "关机空调。"
+        },
+        "ctc": {
+          "ms": 543.4,
+          "text": "关机空掉了"
+        }
+      }
+    },
+    {
+      "id": 2131,
+      "ref": "开到二十三度",
+      "dur_cmd": 2.92,
+      "prefetch_ms": 2742.4,
+      "b_ms": 2378.5,
+      "presence_ms": 1501.5,
+      "probability": 0.9976,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4182.5,
+          "text": "开到二十三度"
+        },
+        "beam4_lp0": {
+          "ms": 4193.7,
+          "text": "开到二十三度"
+        },
+        "beam4_lp06": {
+          "ms": 4184.5,
+          "text": "开到二十三度"
+        },
+        "beam1": {
+          "ms": 3388.7,
+          "text": "开到二十三度"
+        },
+        "ctc": {
+          "ms": 598.5,
+          "text": "开到二十三度"
+        }
+      }
+    },
+    {
+      "id": 2176,
+      "ref": "开到十六度",
+      "dur_cmd": 1.74,
+      "prefetch_ms": 2785.9,
+      "b_ms": 2199.6,
+      "presence_ms": 972.6,
+      "probability": 0.5959,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3628.6,
+          "text": "向俊波主唱"
+        },
+        "beam4_lp0": {
+          "ms": 3628.5,
+          "text": "向俊波"
+        },
+        "beam4_lp06": {
+          "ms": 3617.1,
+          "text": "向俊波"
+        },
+        "beam1": {
+          "ms": 2416.6,
+          "text": "向俊波"
+        },
+        "ctc": {
+          "ms": 552.2,
+          "text": "相俊波着"
+        }
+      }
+    },
+    {
+      "id": 2221,
+      "ref": "打开ECO模式",
+      "dur_cmd": 2.69,
+      "prefetch_ms": 2778.7,
+      "b_ms": 2346.9,
+      "presence_ms": 1525.5,
+      "probability": 0.9986,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4176.5,
+          "text": "打开E Z O模式。"
+        },
+        "beam4_lp0": {
+          "ms": 4157.7,
+          "text": "打开E Z O模式。"
+        },
+        "beam4_lp06": {
+          "ms": 4167.5,
+          "text": "打开E Z O模式。"
+        },
+        "beam1": {
+          "ms": 3836.9,
+          "text": "打开E Z O模式。"
+        },
+        "ctc": {
+          "ms": 586.7,
+          "text": "打开ez模式"
+        }
+      }
+    },
+    {
+      "id": 2266,
+      "ref": "更年期建议吃什么",
+      "dur_cmd": 2.33,
+      "prefetch_ms": 2779.6,
+      "b_ms": 2311.0,
+      "presence_ms": 1515.9,
+      "probability": 0.4536,
+      "accepted": false,
+      "variants": {
+        "beam4": {
+          "ms": 4337.4,
+          "text": "更年期建议吃什么？"
+        },
+        "beam4_lp0": {
+          "ms": 4326.8,
+          "text": "更年期建议吃什么？"
+        },
+        "beam4_lp06": {
+          "ms": 4335.8,
+          "text": "更年期建议吃什么？"
+        },
+        "beam1": {
+          "ms": 3825.4,
+          "text": "更年期建议吃什么？"
+        },
+        "ctc": {
+          "ms": 570.3,
+          "text": "中年期建意吃什么"
+        }
+      }
+    },
+    {
+      "id": 2311,
+      "ref": "备孕不推荐吃什么",
+      "dur_cmd": 2.39,
+      "prefetch_ms": 2748.8,
+      "b_ms": 2331.1,
+      "presence_ms": 1456.4,
+      "probability": 0.9483,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4346.6,
+          "text": "胃病不推荐吃什么？"
+        },
+        "beam4_lp0": {
+          "ms": 4331.3,
+          "text": "胃病不推荐吃什么？"
+        },
+        "beam4_lp06": {
+          "ms": 4335.5,
+          "text": "胃病不推荐吃什么？"
+        },
+        "beam1": {
+          "ms": 4302.8,
+          "text": "胃病不推荐吃什么？"
+        },
+        "ctc": {
+          "ms": 579.4,
+          "text": "肺病不推荐吃"
+        }
+      }
+    },
+    {
+      "id": 2356,
+      "ref": "关掉节能模式",
+      "dur_cmd": 2.17,
+      "prefetch_ms": 2816.5,
+      "b_ms": 2266.0,
+      "presence_ms": 1478.8,
+      "probability": 0.9347,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4081.2,
+          "text": "关掉节能模式。"
+        },
+        "beam4_lp0": {
+          "ms": 3560.8,
+          "text": "关掉节能模式。"
+        },
+        "beam4_lp06": {
+          "ms": 3549.1,
+          "text": "关掉节能模式。"
+        },
+        "beam1": {
+          "ms": 3518.5,
+          "text": "关掉节能模式。"
+        },
+        "ctc": {
+          "ms": 789.0,
+          "text": "关掉节能模式"
+        }
+      }
+    },
+    {
+      "id": 2401,
+      "ref": "打开显示屏",
+      "dur_cmd": 1.98,
+      "prefetch_ms": 2853.5,
+      "b_ms": 2313.3,
+      "presence_ms": 984.3,
+      "probability": 0.9237,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3125.9,
+          "text": "打开显示亮度"
+        },
+        "beam4_lp0": {
+          "ms": 3112.0,
+          "text": "打开显示亮度"
+        },
+        "beam4_lp06": {
+          "ms": 3548.6,
+          "text": "打开显示亮度"
+        },
+        "beam1": {
+          "ms": 2712.5,
+          "text": "打开显示亮度"
+        },
+        "ctc": {
+          "ms": 772.1,
+          "text": "打开显示样"
+        }
+      }
+    },
+    {
+      "id": 2446,
+      "ref": "开启自动模式",
+      "dur_cmd": 1.98,
+      "prefetch_ms": 2996.7,
+      "b_ms": 2364.7,
+      "presence_ms": 966.3,
+      "probability": 0.9547,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3063.9,
+          "text": "开启自动模式。"
+        },
+        "beam4_lp0": {
+          "ms": 3145.6,
+          "text": "开启自动模式。"
+        },
+        "beam4_lp06": {
+          "ms": 3136.3,
+          "text": "开启自动模式。"
+        },
+        "beam1": {
+          "ms": 3188.3,
+          "text": "开启自动模式。"
+        },
+        "ctc": {
+          "ms": 831.6,
+          "text": "开启自动模式"
+        }
+      }
+    },
+    {
+      "id": 2491,
+      "ref": "把空调关闭",
+      "dur_cmd": 1.64,
+      "prefetch_ms": 3017.8,
+      "b_ms": 2364.3,
+      "presence_ms": 942.5,
+      "probability": 0.8065,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 5770.2,
+          "text": "把空调关闭，小风。"
+        },
+        "beam4_lp0": {
+          "ms": 5407.2,
+          "text": "把空调关闭，小风。"
+        },
+        "beam4_lp06": {
+          "ms": 5285.6,
+          "text": "把空调关闭，小风。"
+        },
+        "beam1": {
+          "ms": 4576.2,
+          "text": "把空调关闭，小风。"
+        },
+        "ctc": {
+          "ms": 737.7,
+          "text": "看空球工具小自以来"
+        }
+      }
+    },
+    {
+      "id": 2536,
+      "ref": "播放鹅妈妈童谣黄本",
+      "dur_cmd": 3.45,
+      "prefetch_ms": 3017.5,
+      "b_ms": 6393.5,
+      "presence_ms": 2087.3,
+      "probability": 0.9956,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 5010.4,
+          "text": "播放鹅妈妈童谣黄的"
+        },
+        "beam4_lp0": {
+          "ms": 5427.2,
+          "text": "播放鹅妈妈童谣黄的"
+        },
+        "beam4_lp06": {
+          "ms": 5410.2,
+          "text": "播放鹅妈妈童谣黄的"
+        },
+        "beam1": {
+          "ms": 4640.4,
+          "text": "播放鹅妈妈童谣黄的"
+        },
+        "ctc": {
+          "ms": 850.3,
+          "text": "播放和妈妈同谣皇本"
+        }
+      }
+    },
+    {
+      "id": 2581,
+      "ref": "温度二十五度",
+      "dur_cmd": 1.84,
+      "prefetch_ms": 3081.8,
+      "b_ms": 2352.5,
+      "presence_ms": 943.4,
+      "probability": 0.4744,
+      "accepted": false,
+      "variants": {
+        "beam4": {
+          "ms": 3414.7,
+          "text": "温度二十五度"
+        },
+        "beam4_lp0": {
+          "ms": 3309.5,
+          "text": "温度二十五度"
+        },
+        "beam4_lp06": {
+          "ms": 3301.2,
+          "text": "温度二十五度"
+        },
+        "beam1": {
+          "ms": 2591.4,
+          "text": "温度二十五度"
+        },
+        "ctc": {
+          "ms": 761.1,
+          "text": "温度二十五度"
+        }
+      }
+    },
+    {
+      "id": 2626,
+      "ref": "关闭新风模式",
+      "dur_cmd": 2.75,
+      "prefetch_ms": 3012.6,
+      "b_ms": 2500.1,
+      "presence_ms": 1525.8,
+      "probability": 0.8712,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3791.0,
+          "text": "关闭新风模式。"
+        },
+        "beam4_lp0": {
+          "ms": 3813.0,
+          "text": "关闭新风模式。"
+        },
+        "beam4_lp06": {
+          "ms": 3794.5,
+          "text": "关闭新风模式。"
+        },
+        "beam1": {
+          "ms": 3468.3,
+          "text": "关闭新风模式。"
+        },
+        "ctc": {
+          "ms": 670.6,
+          "text": "关闭新风模式"
+        }
+      }
+    },
+    {
+      "id": 2671,
+      "ref": "播放苦命人",
+      "dur_cmd": 2.39,
+      "prefetch_ms": 2894.2,
+      "b_ms": 2295.5,
+      "presence_ms": 1477.8,
+      "probability": 0.9972,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3835.2,
+          "text": "播放无名之。"
+        },
+        "beam4_lp0": {
+          "ms": 3836.1,
+          "text": "播放无名指"
+        },
+        "beam4_lp06": {
+          "ms": 3837.3,
+          "text": "播放无名之。"
+        },
+        "beam1": {
+          "ms": 2895.9,
+          "text": "播放无名指"
+        },
+        "ctc": {
+          "ms": 571.8,
+          "text": "我唱朱军之"
+        }
+      }
+    },
+    {
+      "id": 2716,
+      "ref": "关闭ECO模式",
+      "dur_cmd": 1.92,
+      "prefetch_ms": 3069.3,
+      "b_ms": 2437.5,
+      "presence_ms": 943.8,
+      "probability": 0.9815,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4262.7,
+          "text": "关闭吸油烟机。"
+        },
+        "beam4_lp0": {
+          "ms": 4230.3,
+          "text": "关闭吸油烟机。"
+        },
+        "beam4_lp06": {
+          "ms": 4299.2,
+          "text": "关闭吸油烟机。"
+        },
+        "beam1": {
+          "ms": 3577.5,
+          "text": "关闭一休电视。"
+        },
+        "ctc": {
+          "ms": 660.2,
+          "text": "我比一希你是"
+        }
+      }
+    },
+    {
+      "id": 2761,
+      "ref": "打开上下风",
+      "dur_cmd": 1.72,
+      "prefetch_ms": 6904.5,
+      "b_ms": 2389.1,
+      "presence_ms": 1001.3,
+      "probability": 0.9957,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3623.6,
+          "text": "大约上下风。"
+        },
+        "beam4_lp0": {
+          "ms": 3137.8,
+          "text": "大约上下风"
+        },
+        "beam4_lp06": {
+          "ms": 3136.1,
+          "text": "大约上下风。"
+        },
+        "beam1": {
+          "ms": 2417.2,
+          "text": "大约上下风"
+        },
+        "ctc": {
+          "ms": 551.1,
+          "text": "大约上下风"
+        }
+      }
+    },
+    {
+      "id": 2806,
+      "ref": "把温度调到十六度",
+      "dur_cmd": 2.33,
+      "prefetch_ms": 2789.1,
+      "b_ms": 2293.6,
+      "presence_ms": 1509.9,
+      "probability": 0.9953,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 4836.3,
+          "text": "把温度调到十六度。"
+        },
+        "beam4_lp0": {
+          "ms": 4349.3,
+          "text": "把温度调到十六度。"
+        },
+        "beam4_lp06": {
+          "ms": 4823.0,
+          "text": "把温度调到十六度。"
+        },
+        "beam1": {
+          "ms": 4278.4,
+          "text": "把温度调到十六度。"
+        },
+        "ctc": {
+          "ms": 568.0,
+          "text": "把温度调到十六度"
+        }
+      }
+    },
+    {
+      "id": 2851,
+      "ref": "播放一千零一夜故事",
+      "dur_cmd": 2.88,
+      "prefetch_ms": 2872.9,
+      "b_ms": 2525.2,
+      "presence_ms": 1568.6,
+      "probability": 0.8376,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 5299.3,
+          "text": "播放一千零一夜故事"
+        },
+        "beam4_lp0": {
+          "ms": 5207.9,
+          "text": "播放一千零一夜故事"
+        },
+        "beam4_lp06": {
+          "ms": 5289.3,
+          "text": "播放一千零一夜故事"
+        },
+        "beam1": {
+          "ms": 3431.1,
+          "text": "播放一千零一夜故事"
+        },
+        "ctc": {
+          "ms": 668.7,
+          "text": "播放一千零一页故事"
+        }
+      }
+    },
+    {
+      "id": 2896,
+      "ref": "开启ECO",
+      "dur_cmd": 1.69,
+      "prefetch_ms": 2853.6,
+      "b_ms": 2349.4,
+      "presence_ms": 978.3,
+      "probability": 0.777,
+      "accepted": true,
+      "variants": {
+        "beam4": {
+          "ms": 3410.3,
+          "text": "开启一搜"
+        },
+        "beam4_lp0": {
+          "ms": 3426.9,
+          "text": "开启一搜"
+        },
+        "beam4_lp06": {
+          "ms": 3367.9,
+          "text": "开启一搜"
+        },
+        "beam1": {
+          "ms": 2704.8,
+          "text": "开启一搜"
+        },
+        "ctc": {
+          "ms": 822.1,
+          "text": "开启一搜哦"
+        }
+      }
+    },
+    {
+      "id": 2941,
+      "ref": "风摆向左边",
+      "dur_cmd": 1.74,
+      "prefetch_ms": 2789.1,
+      "b_ms": 2181.9,
+      "presence_ms": 924.0,
+      "probability": 0.5254,
+      "accepted": false,
+      "variants": {
+        "beam4": {
+          "ms": 3602.6,
+          "text": "风摆在床边。"
+        },
+        "beam4_lp0": {
+          "ms": 3621.2,
+          "text": "风摆在床边。"
+        },
+        "beam4_lp06": {
+          "ms": 3608.6,
+          "text": "风摆在床边。"
+        },
+        "beam1": {
+          "ms": 3330.2,
+          "text": "风摆在床边。"
+        },
+        "ctc": {
+          "ms": 554.6,
+          "text": "风白在转边"
+        }
+      }
+    }
+  ]
+}

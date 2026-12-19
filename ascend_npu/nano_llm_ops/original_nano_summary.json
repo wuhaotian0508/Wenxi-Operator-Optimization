@@ -1,0 +1,68 @@
+{
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+    "nano_with_timestamps": {
+      "seconds": 3.564057037998282,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_qwen": {
+      "seconds": 3.5207106469970313,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_nz_layout": {
+      "seconds": 1.73839683499682,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "optimized": {
+      "seconds": 1.1509835700053372,
+      "successful_runs": 3,
+      "text_matches": true
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+    "nano_with_timestamps": {
+      "seconds": 3.0841381490026833,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_qwen": {
+      "seconds": 3.013483411996276,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_nz_layout": {
+      "seconds": 1.4798081740009366,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "optimized": {
+      "seconds": 0.9673092349985382,
+      "successful_runs": 3,
+      "text_matches": true
+    }
+  },
+  "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+    "nano_with_timestamps": {
+      "seconds": 6.599886607000371,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_qwen": {
+      "seconds": 6.501585327998328,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "nano_nz_layout": {
+      "seconds": 2.984933635998459,
+      "successful_runs": 3,
+      "text_matches": true
+    },
+    "optimized": {
+      "seconds": 2.521143038997252,
+      "successful_runs": 3,
+      "text_matches": true
+    }
+  }
+}

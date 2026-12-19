@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "hf_beam4": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.4815172390008229,
+        "median_decode_seconds": 1.3022955769993132
+      },
+      "cpu_state": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.5844239779980853,
+        "median_decode_seconds": 1.4045463919974281
+      },
+      "shared_prefix": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.4340374240055098,
+        "median_decode_seconds": 1.2529218660056358
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+      "hf_beam4": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.508341336993908,
+        "median_decode_seconds": 1.3202052029955667
+      },
+      "cpu_state": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.4426642410035129,
+        "median_decode_seconds": 1.2635837859997991
+      },
+      "shared_prefix": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 1.2336729960006778,
+        "median_decode_seconds": 1.062141212001734
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+      "hf_beam4": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 3.296921626002586,
+        "median_decode_seconds": 2.707894295002916
+      },
+      "cpu_state": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 3.15019266300078,
+        "median_decode_seconds": 2.568558655002562
+      },
+      "shared_prefix": {
+        "successful_runs": 3,
+        "all_ids_match": true,
+        "median_seconds": 2.9794480669952463,
+        "median_decode_seconds": 2.3950684310038923
+      }
+    }
+  },
+  "cold_reference_differences": [
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "cold_ids": [
+        104089,
+        106234,
+        9370,
+        100183,
+        3837,
+        112660,
+        1773,
+        151645
+      ],
+      "hot_ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ]
+    }
+  ]
+}

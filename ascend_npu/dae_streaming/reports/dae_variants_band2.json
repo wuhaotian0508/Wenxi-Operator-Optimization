@@ -1,0 +1,86 @@
+{
+  "device": "npu:0",
+  "scope": "aggressive DAE variants",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "variants": {
+        "base": {
+          "b_ms": 6399.6,
+          "p": 0.9866,
+          "accepted": true,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "cer": 0.0
+        },
+        "bandpool2": {
+          "b_ms": 5439.5,
+          "p": 0.9941,
+          "accepted": true,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "dur": 2.6,
+      "variants": {
+        "base": {
+          "b_ms": 2348.6,
+          "p": 0.9983,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "cer": 0.0
+        },
+        "bandpool2": {
+          "b_ms": 2325.9,
+          "p": 0.9982,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "variants": {
+        "base": {
+          "b_ms": 2252.2,
+          "p": 0.9958,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "cer": 0.0
+        },
+        "bandpool2": {
+          "b_ms": 2236.5,
+          "p": 0.9942,
+          "accepted": true,
+          "text": "打开回家模式",
+          "cer": 0.1429
+        }
+      }
+    },
+    {
+      "id": 270,
+      "dur": 3.24,
+      "variants": {
+        "base": {
+          "b_ms": 6183.1,
+          "p": 0.9586,
+          "accepted": true,
+          "text": "帮我放郭顶的水星记",
+          "cer": 0.0
+        },
+        "bandpool2": {
+          "b_ms": 5253.3,
+          "p": 0.9391,
+          "accepted": true,
+          "text": "帮我放郭顶的水星记",
+          "cer": 0.0
+        }
+      }
+    }
+  ]
+}

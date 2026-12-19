@@ -1,0 +1,51 @@
+{
+  "scope": "assistant state machine + streamed DAE",
+  "items": [
+    {
+      "id": 5,
+      "dur": 1.94,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "result_ms": 9520.9,
+      "events": [
+        {
+          "event": "ready",
+          "wake_word": "你好科慕"
+        },
+        {
+          "event": "wake_candidate",
+          "text": "hey come on"
+        },
+        {
+          "event": "wake",
+          "text": "hey come on"
+        },
+        {
+          "event": "result",
+          "text": "打开回家模式吧",
+          "display_text": "打开回家模式吧",
+          "accepted": true,
+          "presence_probability": 0.9931561350822449,
+          "enrollment_prefetch": {
+            "state": "ready",
+            "submitted_at": 100906.492275145,
+            "started_at": 100906.49286092,
+            "finished_at": 100909.347982821,
+            "wait_seconds": 3.785401349887252e-05
+          },
+          "seconds": 9.52038302400615
+        },
+        {
+          "event": "response_displayed",
+          "text": "打开回家模式吧",
+          "display_text": "打开回家模式吧",
+          "inference_seconds": 9.52038302400615,
+          "status_display_seconds": 4.260400601197034e-05,
+          "result_display_seconds": 5.718800821341574e-05,
+          "endpoint_seconds": 0.7054437129991129,
+          "end_to_end_seconds": 10.226257136004278
+        }
+      ]
+    }
+  ]
+}

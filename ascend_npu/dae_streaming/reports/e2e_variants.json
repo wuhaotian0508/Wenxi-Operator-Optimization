@@ -1,0 +1,748 @@
+{
+  "device": "npu:0",
+  "scope": "F210 e2e variants after DAE prefetch",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 7,
+    "presence_serial_ms": 2214.3,
+    "presence_npu_streams_ms": 2432.6,
+    "presence_cpu_npu_ms": 2180.5,
+    "asr_beam4_ms": 5627.9,
+    "asr_beam1_ms": 5264.9,
+    "asr_ctc_ms": 612.8,
+    "post_serial+beam4": {
+      "mean": 12617.3,
+      "p50": 8269.8
+    },
+    "post_serial+beam1": {
+      "mean": 12254.3,
+      "p50": 7919.7
+    },
+    "post_serial+ctc": {
+      "mean": 7602.2,
+      "p50": 5018.6
+    },
+    "post_npu_streams+beam4": {
+      "mean": 12835.6,
+      "p50": 8432.8
+    },
+    "post_npu_streams+beam1": {
+      "mean": 12472.6,
+      "p50": 8082.7
+    },
+    "post_npu_streams+ctc": {
+      "mean": 7820.5,
+      "p50": 5252.6
+    },
+    "post_cpu_npu+beam4": {
+      "mean": 12583.5,
+      "p50": 8241.4
+    },
+    "post_cpu_npu+beam1": {
+      "mean": 12220.5,
+      "p50": 7891.3
+    },
+    "post_cpu_npu+ctc": {
+      "mean": 7568.4,
+      "p50": 4973.8
+    },
+    "cer": {
+      "beam4": 0.1899,
+      "beam1": 0.0,
+      "ctc": 0.0253
+    },
+    "same_text_rate": {
+      "beam4": 1.0,
+      "beam1": 0.857,
+      "ctc": 0.857
+    }
+  },
+  "items": [
+    {
+      "kind": "pos",
+      "id": 0,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "dur_wake": 1.5,
+      "dur_cmd": 4.36,
+      "prefetch_ms": 2695.5,
+      "b_ms": 6369.2,
+      "extract_after_ms": 6374.9,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 2714.8,
+          "probability": 0.9862,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.20706953700027952,
+              "started_offset": 6.938000296941027e-06
+            },
+            "campplus": {
+              "seconds": 0.5328450559991325,
+              "started_offset": 0.20708272500087332
+            },
+            "redimnet": {
+              "seconds": 1.9746462830007658,
+              "started_offset": 0.7399341769996681
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 2827.1,
+          "probability": 0.9865,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 1.4734365980002622,
+              "started_offset": 0.0007966329994815169
+            },
+            "campplus": {
+              "seconds": 2.3307335920017067,
+              "started_offset": 0.0019432369990681764
+            },
+            "redimnet": {
+              "seconds": 2.822708954998234,
+              "started_offset": 0.0034479580008337507
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 2694.6,
+          "probability": 0.9865,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 1.3778183159993205,
+              "started_offset": 0.0009530970000923844
+            },
+            "redimnet": {
+              "seconds": 2.3972456960000272,
+              "started_offset": 0.003646715000286349
+            },
+            "campplus": {
+              "seconds": 2.68982433400015,
+              "started_offset": 0.001987759000257938
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 9194.8,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 8065.9,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 636.6,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 18278.8,
+        "serial+beam1": 17149.9,
+        "serial+ctc": 9720.6,
+        "npu_streams+beam4": 18391.1,
+        "npu_streams+beam1": 17262.2,
+        "npu_streams+ctc": 9832.9,
+        "cpu_npu+beam4": 18258.6,
+        "cpu_npu+beam1": 17129.7,
+        "cpu_npu+ctc": 9700.4
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 1,
+      "ref": "灯光亮度调到百分之三十",
+      "dur_wake": 1.5,
+      "dur_cmd": 3.63,
+      "prefetch_ms": 3836.4,
+      "b_ms": 6248.7,
+      "extract_after_ms": 6253.9,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 2149.3,
+          "probability": 0.9696,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.18077780999919923,
+              "started_offset": 4.542000169749372e-06
+            },
+            "campplus": {
+              "seconds": 0.47493647199917177,
+              "started_offset": 0.18078981100006786
+            },
+            "redimnet": {
+              "seconds": 1.4932879110001522,
+              "started_offset": 0.6557331789990712
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 2324.7,
+          "probability": 0.9681,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.9058840500001679,
+              "started_offset": 0.0007809859998815227
+            },
+            "redimnet": {
+              "seconds": 2.153936179000084,
+              "started_offset": 0.0027173229991603876
+            },
+            "campplus": {
+              "seconds": 2.320919642001172,
+              "started_offset": 0.0016932669986999827
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 2120.0,
+          "probability": 0.9681,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 1.8066964019999432,
+              "started_offset": 0.0007128580000426155
+            },
+            "redimnet": {
+              "seconds": 1.803700820000813,
+              "started_offset": 0.003967906999605475
+            },
+            "campplus": {
+              "seconds": 2.116256149000037,
+              "started_offset": 0.0026484869995329063
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 5220.4,
+          "text": "灯光亮度调到百分之三十",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 4344.0,
+          "text": "灯光亮度调到百分之三十",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 626.4,
+          "text": "灯光亮度调到百分之三十",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 13822.8,
+        "serial+beam1": 12946.4,
+        "serial+ctc": 9228.8,
+        "npu_streams+beam4": 13998.2,
+        "npu_streams+beam1": 13121.8,
+        "npu_streams+ctc": 9404.2,
+        "cpu_npu+beam4": 13793.5,
+        "cpu_npu+beam1": 12917.1,
+        "cpu_npu+ctc": 9199.5
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 2,
+      "ref": "洗碗机暂停工作",
+      "dur_wake": 1.5,
+      "dur_cmd": 2.6,
+      "prefetch_ms": 2718.7,
+      "b_ms": 2328.0,
+      "extract_after_ms": 2332.8,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 1617.3,
+          "probability": 0.9983,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.14033990300049481,
+              "started_offset": 3.99999953515362e-06
+            },
+            "campplus": {
+              "seconds": 0.47573435500089545,
+              "started_offset": 0.14035027799945965
+            },
+            "redimnet": {
+              "seconds": 1.0009059309995791,
+              "started_offset": 0.6160921539994888
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 1780.3,
+          "probability": 0.9983,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 1.1210128860002442,
+              "started_offset": 0.0008406120014115004
+            },
+            "redimnet": {
+              "seconds": 1.7762680180003372,
+              "started_offset": 0.0027910110002267174
+            },
+            "campplus": {
+              "seconds": 1.7776352929995483,
+              "started_offset": 0.0017214750005223323
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 1588.9,
+          "probability": 0.9983,
+          "accepted": true,
+          "schedule": {
+            "redimnet": {
+              "seconds": 1.2496521369994298,
+              "started_offset": 0.01305208400117408
+            },
+            "persona": {
+              "seconds": 1.2781540939995466,
+              "started_offset": 0.0007280240006366512
+            },
+            "campplus": {
+              "seconds": 1.5739287429987598,
+              "started_offset": 0.012220764001540374
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 4201.8,
+          "text": "洗碗机暂停工作",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 3851.7,
+          "text": "洗碗机暂停工作",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 584.7,
+          "text": "洗碗机暂停工作",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 8269.8,
+        "serial+beam1": 7919.7,
+        "serial+ctc": 4652.7,
+        "npu_streams+beam4": 8432.8,
+        "npu_streams+beam1": 8082.7,
+        "npu_streams+ctc": 4815.7,
+        "cpu_npu+beam4": 8241.4,
+        "cpu_npu+beam1": 7891.3,
+        "cpu_npu+ctc": 4624.3
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 4,
+      "ref": "音乐的声音小一点",
+      "dur_wake": 1.5,
+      "dur_cmd": 2.1,
+      "prefetch_ms": 2686.5,
+      "b_ms": 2269.1,
+      "extract_after_ms": 2273.3,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 1587.2,
+          "probability": 0.9889,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.12026269399939338,
+              "started_offset": 4.270999852451496e-06
+            },
+            "campplus": {
+              "seconds": 0.46475311500034877,
+              "started_offset": 0.1202728609987389
+            },
+            "redimnet": {
+              "seconds": 1.0019156870002917,
+              "started_offset": 0.5850315589996171
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 1821.2,
+          "probability": 0.9888,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.9933598650004569,
+              "started_offset": 0.0008101729999907548
+            },
+            "redimnet": {
+              "seconds": 1.6645031890002429,
+              "started_offset": 0.0031715630011603935
+            },
+            "campplus": {
+              "seconds": 1.8173133350010175,
+              "started_offset": 0.00181753899960313
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 1542.4,
+          "probability": 0.9888,
+          "accepted": true,
+          "schedule": {
+            "redimnet": {
+              "seconds": 1.205184973001451,
+              "started_offset": 0.004372456000055536
+            },
+            "persona": {
+              "seconds": 1.2086413360011647,
+              "started_offset": 0.0010801190001075156
+            },
+            "campplus": {
+              "seconds": 1.5378214190004655,
+              "started_offset": 0.003661975000795792
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 3360.7,
+          "text": "音乐的声音小一点",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 3377.3,
+          "text": "音乐的声音小一点",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 575.8,
+          "text": "音乐的声音小一点",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 7803.5,
+        "serial+beam1": 7820.1,
+        "serial+ctc": 5018.6,
+        "npu_streams+beam4": 8037.5,
+        "npu_streams+beam1": 8054.1,
+        "npu_streams+ctc": 5252.6,
+        "cpu_npu+beam4": 7758.7,
+        "cpu_npu+beam1": 7775.3,
+        "cpu_npu+ctc": 4973.8
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 5,
+      "ref": "打开回家模式吧",
+      "dur_wake": 1.5,
+      "dur_cmd": 1.94,
+      "prefetch_ms": 2720.5,
+      "b_ms": 2235.0,
+      "extract_after_ms": 2239.2,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 1100.6,
+          "probability": 0.9958,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.11074766099955013,
+              "started_offset": 3.791999915847555e-06
+            },
+            "campplus": {
+              "seconds": 0.4781089400003111,
+              "started_offset": 0.11075813999923412
+            },
+            "redimnet": {
+              "seconds": 0.5114413539995439,
+              "started_offset": 0.5888743100003921
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 1248.9,
+          "probability": 0.9958,
+          "accepted": true,
+          "schedule": {
+            "redimnet": {
+              "seconds": 1.0721734809994814,
+              "started_offset": 0.002791631999571109
+            },
+            "persona": {
+              "seconds": 1.0741848159996152,
+              "started_offset": 0.0009007169992401032
+            },
+            "campplus": {
+              "seconds": 1.2459742489991186,
+              "started_offset": 0.0017954949998966185
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 1093.3,
+          "probability": 0.9958,
+          "accepted": true,
+          "schedule": {
+            "redimnet": {
+              "seconds": 0.7319724179997138,
+              "started_offset": 0.004022359000373399
+            },
+            "persona": {
+              "seconds": 0.7619550290000916,
+              "started_offset": 0.0009421560007467633
+            },
+            "campplus": {
+              "seconds": 1.0900722140013386,
+              "started_offset": 0.002226009999503731
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 4079.4,
+          "text": "打开回家模式吧",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 3250.2,
+          "text": "打开回家模式吧",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 457.1,
+          "text": "打开回家模式吧",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 8191.4,
+        "serial+beam1": 7362.2,
+        "serial+ctc": 4569.1,
+        "npu_streams+beam4": 8339.7,
+        "npu_streams+beam1": 7510.5,
+        "npu_streams+ctc": 4717.4,
+        "cpu_npu+beam4": 8184.1,
+        "cpu_npu+beam1": 7354.9,
+        "cpu_npu+ctc": 4561.8
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 20,
+      "ref": "客厅灯的色温调到最暖关闭窗关闭客厅窗帘关闭客厅空调",
+      "dur_wake": 1.5,
+      "dur_cmd": 7.93,
+      "prefetch_ms": 2711.6,
+      "b_ms": 9725.2,
+      "extract_after_ms": 9733.3,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 4844.3,
+          "probability": 0.9817,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 0.37366393899901595,
+              "started_offset": 4.083000021637417e-06
+            },
+            "campplus": {
+              "seconds": 0.9870428819995141,
+              "started_offset": 0.3736753339999268
+            },
+            "redimnet": {
+              "seconds": 3.483377205000579,
+              "started_offset": 1.360725590999209
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 5232.2,
+          "probability": 0.9808,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 2.2259194319995004,
+              "started_offset": 0.0007756070008326788
+            },
+            "campplus": {
+              "seconds": 3.285724332999962,
+              "started_offset": 0.0016972200010059169
+            },
+            "redimnet": {
+              "seconds": 5.227560291001282,
+              "started_offset": 0.003096159000051557
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 4677.5,
+          "probability": 0.9818,
+          "accepted": true,
+          "schedule": {
+            "persona": {
+              "seconds": 1.6517569839998032,
+              "started_offset": 0.000653811999654863
+            },
+            "redimnet": {
+              "seconds": 4.372260133999589,
+              "started_offset": 0.0028939860003447393
+            },
+            "campplus": {
+              "seconds": 4.6730905279982835,
+              "started_offset": 0.0019688530010171235
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 9668.3,
+          "text": "客厅灯的色温调到最暖",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 11049.2,
+          "text": "客厅灯的色温调到最暖关闭窗关闭客厅窗帘关闭客厅空调",
+          "same_as_beam4": false
+        },
+        "ctc": {
+          "ms": 824.8,
+          "text": "客厅灯的摄温调到最暖关闭窗关闭客厅窗帘关闭客厅空调速",
+          "same_as_beam4": false
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 24237.8,
+        "serial+beam1": 25618.7,
+        "serial+ctc": 15394.3,
+        "npu_streams+beam4": 24625.7,
+        "npu_streams+beam1": 26006.6,
+        "npu_streams+ctc": 15782.2,
+        "cpu_npu+beam4": 24071.0,
+        "cpu_npu+beam1": 25451.9,
+        "cpu_npu+ctc": 15227.5
+      }
+    },
+    {
+      "kind": "neg",
+      "id": 364,
+      "ref": null,
+      "dur_wake": 1.5,
+      "dur_cmd": 2.45,
+      "prefetch_ms": 2694.5,
+      "b_ms": 2314.0,
+      "extract_after_ms": 2318.9,
+      "refs_cached": true,
+      "presence": {
+        "serial": {
+          "ms": 1486.7,
+          "probability": 0.0939,
+          "accepted": false,
+          "schedule": {
+            "persona": {
+              "seconds": 0.13485101600053895,
+              "started_offset": 3.958999513997696e-06
+            },
+            "campplus": {
+              "seconds": 0.3623020949999045,
+              "started_offset": 0.134863557999779
+            },
+            "redimnet": {
+              "seconds": 0.9892196609998791,
+              "started_offset": 0.4971713830000226
+            }
+          }
+        },
+        "npu_streams": {
+          "ms": 1793.8,
+          "probability": 0.0901,
+          "accepted": false,
+          "schedule": {
+            "persona": {
+              "seconds": 1.110022212000331,
+              "started_offset": 0.000797941000200808
+            },
+            "redimnet": {
+              "seconds": 1.7280140860002575,
+              "started_offset": 0.0028212930010340642
+            },
+            "campplus": {
+              "seconds": 1.7913091620011983,
+              "started_offset": 0.0016250070002570283
+            }
+          }
+        },
+        "cpu_npu": {
+          "ms": 1546.9,
+          "probability": 0.0906,
+          "accepted": false,
+          "schedule": {
+            "redimnet": {
+              "seconds": 1.2384067849998246,
+              "started_offset": 0.004011703000287525
+            },
+            "persona": {
+              "seconds": 1.2409486309989006,
+              "started_offset": 0.0016887590008991538
+            },
+            "campplus": {
+              "seconds": 1.5436089310005627,
+              "started_offset": 0.00239642599990475
+            }
+          }
+        }
+      },
+      "asr": {
+        "beam4": {
+          "ms": 3669.6,
+          "text": "三二一走",
+          "same_as_beam4": true
+        },
+        "beam1": {
+          "ms": 2916.0,
+          "text": "三二一走",
+          "same_as_beam4": true
+        },
+        "ctc": {
+          "ms": 584.0,
+          "text": "三二一走",
+          "same_as_beam4": true
+        }
+      },
+      "post_ms": {
+        "serial+beam4": 7716.8,
+        "serial+beam1": 6963.2,
+        "serial+ctc": 4631.2,
+        "npu_streams+beam4": 8023.9,
+        "npu_streams+beam1": 7270.3,
+        "npu_streams+ctc": 4938.3,
+        "cpu_npu+beam4": 7777.0,
+        "cpu_npu+beam1": 7023.4,
+        "cpu_npu+ctc": 4691.4
+      }
+    }
+  ]
+}

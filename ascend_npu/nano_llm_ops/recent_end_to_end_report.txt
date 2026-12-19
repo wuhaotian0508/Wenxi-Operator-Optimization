@@ -1,0 +1,19 @@
+2026-11-17 Full-model short audio-to-text test
+Same process, resident full base-Nano, FP16, beam=1, batch=1, max_tokens=64; same optional OM encoder and fused RMSNorm in every mode. Full audio-to-text latency, model loading excluded. One warmup then three measured repeats per audio/mode; rotated mode order. Co-resident services left running.
+Candidate: merged QKV/gate-up NZ projections, cached prefill masks, joint Q/K RoPE, grouped attention without repeated K/V; dynamic KV retained.
+Baseline: existing optimized path, including NZ weight layouts, fused RMSNorm, dedicated greedy decode and optional OM for short inputs.
+Both paths use the identical strictly loaded checkpoint. Test-local startup avoids unnecessary config deepcopy; checkpoint is mmap-loaded with equivalent FP16 casts and restored tied embeddings. Shared code and model files were not modified.
+Total calls 24: 6 warmups and 18 measured calls. Three warm runs per sample/mode, rotated order, median latency; loading excluded.
+All measured token sequences match the same-sample baseline; zero truncated samples. This is three demo clips, not a dataset accuracy or latency assessment.
+
+Audio | Baseline seconds | Candidate seconds | Latency reduction
+Short command | 1.167147 | 1.137532 | 2.54%
+  打开客厅的空调。
+Wake word | 1.017107 | 0.943136 | 7.27%
+  你好，科目。
+5.616-second Chinese | 2.720598 | 2.460309 | 9.57%
+  开饭时间早上九点至下午五点。
+
+Model load: 52.06 seconds. Prior failed loading attempts are not inference timing results.
+Inference defaults remain unchanged. Reproduce: bash /home/caibinghao/nano-pocketllm/run_recent_end_to_end.sh
+Raw result: recent_end_to_end_results.json; log: recent_end_to_end.log

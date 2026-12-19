@@ -1,0 +1,54 @@
+{
+  "device": "npu:0",
+  "scope": "separator temporal downsampling",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "variants": {
+        "1": {
+          "b_ms": 5596.3,
+          "presence_ms": 3909.0,
+          "asr_ms": 11620.9,
+          "p": 0.9915,
+          "accepted": true,
+          "text": "空调开到制热调到二十五度风量调到百分之三十",
+          "ref": "空调开到制热调到二十五度风量调到百分之三十",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "dur": 2.6,
+      "variants": {
+        "1": {
+          "b_ms": 2154.7,
+          "presence_ms": 1577.5,
+          "asr_ms": 3866.7,
+          "p": 0.9983,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "variants": {
+        "1": {
+          "b_ms": 2054.0,
+          "presence_ms": 1054.7,
+          "asr_ms": 3272.8,
+          "p": 0.9958,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        }
+      }
+    }
+  ]
+}

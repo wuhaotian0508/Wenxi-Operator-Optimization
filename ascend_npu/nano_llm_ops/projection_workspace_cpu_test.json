@@ -1,0 +1,873 @@
+{
+  "status": "passed",
+  "scope": "Functional checks on tiny Qwen: CPU correctness, never NPU speed evidence.",
+  "cases": 144,
+  "token_checks": [
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 1,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 2,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 17,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 3,
+      "mode": "packed_pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_workspace",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "qkv_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "gate_only",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_flat",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "pingpong",
+      "token_match": true
+    },
+    {
+      "max_tokens": 8,
+      "length": 8,
+      "mode": "packed_pingpong",
+      "token_match": true
+    }
+  ],
+  "max_logit_abs_error": 0.0,
+  "tested": "Projection packing, truncation limits 1/2/8, long-short-long KV reuse, mask-cache bound and storage reuse."
+}

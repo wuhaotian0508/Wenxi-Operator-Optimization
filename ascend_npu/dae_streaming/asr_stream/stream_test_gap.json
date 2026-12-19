@@ -1,0 +1,40 @@
+{
+  "device": "npu:0",
+  "scope": "streamed DAE assistant path",
+  "realtime": true,
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "streamed_b": "/tmp/voice_assistant_wrk_f7n_/stream/stream_command_B.wav",
+      "finish_ms": 3610.3,
+      "transcribe_ms": 10967.2,
+      "post_ms": 14577.6,
+      "text": "空调开到制热调到二十五度风量调到百分之三十",
+      "ref": "空调开到制热调到二十五度风量调到百分之三十",
+      "cer": 0.0
+    },
+    {
+      "id": 2,
+      "dur": 2.6,
+      "streamed_b": "/tmp/voice_assistant_wrk_f7n_/stream/stream_command_B.wav",
+      "finish_ms": 3089.3,
+      "transcribe_ms": 5445.1,
+      "post_ms": 8534.4,
+      "text": "洗碗机暂停工作",
+      "ref": "洗碗机暂停工作",
+      "cer": 0.0
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "streamed_b": "/tmp/voice_assistant_wrk_f7n_/stream/stream_command_B.wav",
+      "finish_ms": 2600.9,
+      "transcribe_ms": 4395.3,
+      "post_ms": 6996.3,
+      "text": "打开回家模式吧",
+      "ref": "打开回家模式吧",
+      "cer": 0.0
+    }
+  ]
+}

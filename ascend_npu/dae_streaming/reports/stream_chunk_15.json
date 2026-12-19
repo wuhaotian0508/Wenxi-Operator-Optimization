@@ -1,0 +1,94 @@
+{
+  "device": "npu:0",
+  "scope": "chunked DAE streaming approximation",
+  "chunk": 1.5,
+  "overlap": 0.15,
+  "beams": 1,
+  "lstm_manifest": "/dev/shm/liu_manifest_192.json",
+  "summary": {
+    "n": 5,
+    "same": 5,
+    "cer_full": 0.0,
+    "cer_chunk": 0.0,
+    "mean_hidden_ms": 3779.7,
+    "mean_last_chunk_ms": 1644.0
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "chunks": 4,
+      "chunk_b_ms": [
+        1728.1,
+        1721.4,
+        1736.6,
+        1634.2
+      ],
+      "full_b_ms": 5861.8,
+      "full_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "chunk_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "same": true,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "id": 225,
+      "dur": 4.16,
+      "chunks": 3,
+      "chunk_b_ms": [
+        1708.1,
+        1728.8,
+        1706.3
+      ],
+      "full_b_ms": 5663.1,
+      "full_text": "开灯客厅灯的色温调到一千八百k",
+      "chunk_text": "开灯客厅灯的色温调到一千八百k",
+      "same": true,
+      "ref": "开灯客厅灯的色温调到一千八百K"
+    },
+    {
+      "id": 270,
+      "dur": 3.24,
+      "chunks": 3,
+      "chunk_b_ms": [
+        1722.5,
+        1710.5,
+        1622.3
+      ],
+      "full_b_ms": 5523.5,
+      "full_text": "帮我放郭顶的水星记",
+      "chunk_text": "帮我放郭顶的水星记",
+      "same": true,
+      "ref": "帮我放郭顶的水星记"
+    },
+    {
+      "id": 180,
+      "dur": 2.93,
+      "chunks": 3,
+      "chunk_b_ms": [
+        1713.3,
+        1709.0,
+        1630.6
+      ],
+      "full_b_ms": 3517.2,
+      "full_text": "关闭空调打开窗帘",
+      "chunk_text": "关闭空调打开窗帘",
+      "same": true,
+      "ref": "关闭空调打开窗帘"
+    },
+    {
+      "id": 2851,
+      "dur": 2.88,
+      "chunks": 3,
+      "chunk_b_ms": [
+        1714.6,
+        1705.8,
+        1626.8
+      ],
+      "full_b_ms": 3491.3,
+      "full_text": "播放一千零一夜故事",
+      "chunk_text": "播放一千零一夜故事",
+      "same": true,
+      "ref": "播放一千零一夜故事"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+2026-11-15 Nano / Ascend 310B1 加速实验（第二轮）
+
+已依次尝试声学布局、profiling、融合算子、OM 静态图及 INT8 量化。所有神经网络计算均在 NPU；音频特征处理及文本解码包含 CPU 辅助工作。
+共享项目和共享模型未修改，所有源码、生成文件及实验结果保存在本目录。
+
+1. 声学权重布局：编码器矩阵预转换 FRACTAL_NZ，使三段样本的特征准备中位数分别从 0.5780/0.5497/0.6687 秒降至 0.5093/0.4822/0.5873 秒（约 12%）。适配器单独转换收益小，未作为额外优化采用。
+2. Profiling：已导出 NPU kernel/operator CSV 和 trace_view.json。主要开销为矩阵乘法、格式转换，以及每 token 的多算子调度。逐 token 约 0.16 秒（探测时配置）。Profiler 对象不提供 key_averages，但导出的 NPU 数据完整可读。
+3. 融合 RMSNorm：已编译安装到 fused_opp/vendors/nano_perf，PyTorch 接口在 torch-fused-build/nano_fused_ops.so。128/1024 维小样本与原计算输出完全一致；整段中位数收益约 2%~9%，所有测试 token 一致。SiLU 额外收益不足 1%，且存在 FP16 舍入差异，未启用。
+4. OM：encoder_64.om 已编译成功（约 446 MiB），首次 8 分钟编译超时；第二次启用缓存、两个编译任务后成功。声学部分固定输入 [1,64,560]，需要填充后裁剪。有效帧与 PyTorch 特征最大绝对误差约 0.1094、平均约 0.00680；两段短音频 token 一致。配对测试短指令整段 1.6024->1.2951 秒，唤醒词 1.3747->1.0394 秒。由于中间特征有误差，保留为可选路径，不能据此宣称数据集准确率无损。
+5. INT8：官方 W8A8/W8A16 接口对当前 310B/CANN 不可用；进一步编译了独立 Ascend C INT8 内核，三个矩阵形状的整数结果完全一致。完整 Qwen 动态量化实测没有加速：
+   短指令：FP16 1.4738s，INT8 主体 2.3144s，全线性层 2.2549s。
+   唤醒词：FP16 1.2793s，INT8 主体 2.0061s，全线性层 1.8320s。
+   较长中文：FP16 2.5544s，INT8 主体 4.1587s，全线性层 3.7978s。
+   INT8 全线性层还将长句的“开饭时间”变为“开放时间”。这里仅记录输出变化，无标注数据，不断言准确率降低或提高。当前量化实现不启用。量化/反量化、多次 kernel 调用和 INT8 内核的布局开销抵消了压缩权重的收益；尚未进一步归因到各项的精确占比。
+
+最终入口验证（encoder layout + RMSNorm + 可选 OM；每段预热1次、测3次）：
+  command.wav: 中位数 1.1446s，RTF 0.479，编码器 om64，token 与最初 HF 基准一致。
+  wake.wav: 中位数 0.9843s，RTF 0.569，编码器 om64，token 与最初 HF 基准一致。
+  validation_zh_6s.wav: 中位数 2.5673s，RTF 0.457，编码器 torch_npu，token 与最初 HF 基准一致。
+
+使用默认的纯 PyTorch NPU 路线（编码器布局 + Qwen 布局 + 融合 RMSNorm）：
+  bash /home/caibinghao/nano-pocketllm/run_infer_npu.sh --audio /path/to/audio.wav --runs 3
+启用已编译的可选短音频 OM：
+  bash /home/caibinghao/nano-pocketllm/run_infer_npu.sh --encoder-backend auto --audio /path/to/audio.wav --runs 3
+auto 表示 <=64 帧用 OM，较长输入使用原 PyTorch NPU 编码器；结果记录实际 encoder_backend，不使用 CPU 神经网络回退。
+默认不启用 SiLU 融合或 INT8。--no-fused-rms、--no-prepack-encoder 可用于显式对比。
+Python API：NanoNpuRecognizer(prepack_encoder=True, fused_rms=True, encoder_backend="auto")，重复 transcribe(audio)，结束 close()；需预先 source CANN 和 fused_opp 的 set_env.bash。实例串行使用。
+
+复用与重编译：
+  正常运行只加载现有 .om/.so，不重新执行构建脚本；首次遇到形状仍可能有 CANN 初始化/预热开销。
+  OM 内嵌权重：权重、输入规格或配套运行环境变化时，需重新导出/编译并验证。
+  RMSNorm 是通用算子：更换模型权重通常不需要重编译，但 dtype/宽度等必须满足已实现约束；CANN/torch-npu/ABI 更新后应重建验证。
+  权重 NZ 排列在每次模型加载时准备一次，它不是训练，也不是每次识别重新编译。
+  build_encoder_om.sh 检测现有 OM 并复用，--force 可重建。请勿在共享模型目录输出生成文件。
+
+详细结果：round2_results.json、stage1_summary.json、stage3_fused_summary.json、stage4_om_results.json、stage5_quant_model_summary.json、final_npu_results.json。
+基础 Nano 已支持 beam=1/4；前述主加速表为 beam1，beam4 结果见后文。尚未集成完整 F210 LoRA，也未进行大规模 CER 评估。
+
+原 Nano 同机、同进程复测（2026-11-15，排除加载/预热，三次热态中位数）：
+同 Nano 权重、FP16、batch=1、beam=1、max_new_tokens=64。原路径使用 FunASR AutoModel.generate/Transformers.generate，保留 310B 必要算子适配。纯文本比较关闭 CTC 时间戳辅助计算；另测原默认含时间戳路径作为控制。
+command.wav: 原默认含时间戳 3.5641s；原纯文本 3.5207s；只优化Qwen布局 1.7384s；当前 1.1510s；纯文本加速 3.059 倍，耗时减少 67.3%。
+wake.wav: 原默认含时间戳 3.0841s；原纯文本 3.0135s；只优化Qwen布局 1.4798s；当前 0.9673s；纯文本加速 3.115 倍，耗时减少 67.9%。
+validation_zh_6s.wav: 原默认含时间戳 6.5999s；原纯文本 6.5016s；只优化Qwen布局 2.9849s；当前 2.5211s；纯文本加速 2.579 倍，耗时减少 61.2%。
+当前短音频包含 OM64，长音频使用 PyTorch NPU 编码器；均非 INT8。所有测试文本一致。结果：original_nano_comparison.json、original_nano_summary.json。
+
+当前优化方案 beam=1 / beam=4 同轮复测：
+同权重、FP16、三次热态中位数，包含音频处理与声学编码。beam4 复用 NZ 布局、融合 RMSNorm 与可选声学 OM，使用带 310B 兼容处理的 Transformers beam search；beam1 使用专用单路循环。
+command.wav: beam1 1.1988s，beam4 1.6894s，多 0.4905s（40.9%），输出一致=True。
+wake.wav: beam1 1.0124s，beam4 1.4799s，多 0.4675s（46.2%），输出一致=True。
+validation_zh_6s.wav: beam1 2.6063s，beam4 3.2860s，多 0.6797s（26.1%），输出一致=True。
+beam4 首次调用有单独初始化/算子编译开销，需要单独预热。三段输出一致不代表所有语音准确率相同。默认仍为 beam1。
+运行 beam4：bash /home/caibinghao/nano-pocketllm/run_infer_npu.sh --encoder-backend auto --num-beams 4 --audio /path/to/audio.wav --runs 3
+结果：optimized_beam_results.json、optimized_beam_summary.json。
+
+beam=4 进一步优化（2026-11-15）：
+采用可选的 shared 后端：对完全相同的声学前缀只计算一次，再展开 logits 和 KV；后续仍执行完整的 Transformers beam search，保留束宽4、长度惩罚1.0和 early_stopping=True。未量化。
+保留原 HF 搜索，未采用实验性的 CPU 束状态重写循环；后者在 max_new_tokens=4/8 的两个边界用例出现 token 差异。
+固定声学 embeddings 对照：三段原有音频 + 11.632/17.448 秒拼接压力音频，覆盖最大输出长度1/2/4/8；shared_hf 40条记录全部 token 一致。拼接音频不是准确率评测数据。
+实际入口轮换测量：每段每路径预热2次、热态3次取中位数。
+command.wav: 原优化beam4 1.6414s -> shared 1.5078s，减少 8.1%（0.1336s）。
+wake.wav: 原优化beam4 1.4520s -> shared 1.3376s，减少 7.9%（0.1143s）。
+validation_zh_6s.wav: 原优化beam4 3.3929s -> shared 3.1475s，减少 7.2%（0.2453s）。
+稳定性记录：初轮原 HF 首个冷启动短指令与后续文本不同；最终端到端测试原 HF 唤醒词热态3次中有一次变为“好科目。”，其余为“你好，科目。”。shared 路径本轮三次均为“你好，科目。”。未定位原路径波动原因，不能宣称全面数值等价或生产稳定性已验证。
+默认仍为 beam1；beam4 默认 hf 未改。显式启用试验优化：
+bash /home/caibinghao/nano-pocketllm/run_infer_npu.sh --encoder-backend auto --num-beams 4 --beam-backend shared --audio /path/to/audio.wav
+恢复原 beam4：--beam-backend hf。Python API: NanoNpuRecognizer(...,num_beams=4,beam_backend="shared")。
+结果：beam_shared_end_to_end_summary.json；固定特征对照：beam_prefix_validation.json；源码：beam_prefix.py。

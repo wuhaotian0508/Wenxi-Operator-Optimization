@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": 0,
+      "full_seconds": 4.36,
+      "cuts": [
+        {
+          "cut": 3.0,
+          "b_ms": 2380.8,
+          "extract_ms": 29579.8
+        },
+        {
+          "cut": 3.1,
+          "b_ms": 6383.4,
+          "extract_ms": 8560.0
+        },
+        {
+          "cut": 3.2,
+          "b_ms": 6159.8,
+          "extract_ms": 8329.9
+        },
+        {
+          "cut": 3.6,
+          "b_ms": 6213.5,
+          "extract_ms": 8381.2
+        }
+      ],
+      "trim_seconds": 3.75,
+      "trim_check": {
+        "full_infer_ms": 32203.5,
+        "trim_infer_ms": 21830.0,
+        "full_text": "空调开到制热调到二十五度风量调到百分之三十",
+        "trim_text": "空调开到制热调到二十五度风量调到百分之三十",
+        "same_text": true,
+        "full_p": 0.9887,
+        "trim_p": 0.9942
+      }
+    },
+    {
+      "id": 3,
+      "full_seconds": 3.576,
+      "cuts": [
+        {
+          "cut": 3.0,
+          "b_ms": 2376.5,
+          "extract_ms": 5648.5
+        },
+        {
+          "cut": 3.1,
+          "b_ms": 6136.9,
+          "extract_ms": 8309.9
+        },
+        {
+          "cut": 3.2,
+          "b_ms": 6153.0,
+          "extract_ms": 8303.0
+        },
+        {
+          "cut": 3.576,
+          "b_ms": 6222.5,
+          "extract_ms": 8388.4
+        }
+      ],
+      "trim_seconds": 3.042,
+      "trim_check": {
+        "full_infer_ms": 15721.4,
+        "trim_infer_ms": 12367.8,
+        "full_text": "所有灯光调到百分之五十",
+        "trim_text": "所有灯光调到百分之五十",
+        "same_text": true,
+        "full_p": 0.9905,
+        "trim_p": 0.9926
+      }
+    }
+  ]
+}

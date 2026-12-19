@@ -1,0 +1,38 @@
+{
+  "device": "npu:0",
+  "scope": "separator temporal downsampling",
+  "items": [
+    {
+      "id": 2,
+      "dur": 2.6,
+      "variants": {
+        "2": {
+          "b_ms": 1715.4,
+          "presence_ms": 2719.7,
+          "asr_ms": 6343.7,
+          "p": 0.9977,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "variants": {
+        "2": {
+          "b_ms": 1691.9,
+          "presence_ms": 1009.5,
+          "asr_ms": 3280.7,
+          "p": 0.997,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        }
+      }
+    }
+  ]
+}

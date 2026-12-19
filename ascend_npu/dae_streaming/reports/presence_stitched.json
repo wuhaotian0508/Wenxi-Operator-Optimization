@@ -1,0 +1,75 @@
+{
+  "device": "npu:0",
+  "scope": "presence on stitched vs full B",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 7,
+    "flips": 0,
+    "max_abs_diff": 0.00882
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "p_full": 0.98625,
+      "p_stitched": 0.99507,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 225,
+      "dur": 4.16,
+      "p_full": 0.99758,
+      "p_stitched": 0.99798,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 270,
+      "dur": 3.24,
+      "p_full": 0.96179,
+      "p_stitched": 0.95864,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 180,
+      "dur": 2.93,
+      "p_full": 0.99823,
+      "p_stitched": 0.99843,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 2131,
+      "dur": 2.92,
+      "p_full": 0.99762,
+      "p_stitched": 0.99759,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 2536,
+      "dur": 3.45,
+      "p_full": 0.99341,
+      "p_stitched": 0.99365,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    },
+    {
+      "id": 2851,
+      "dur": 2.88,
+      "p_full": 0.83759,
+      "p_stitched": 0.83759,
+      "accept_full": true,
+      "accept_stitched": true,
+      "flip": false
+    }
+  ]
+}

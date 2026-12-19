@@ -1,0 +1,7 @@
+{
+  "source": "Windows System.Speech local synthesis",
+  "voice": "Microsoft Huihui Desktop",
+  "wake_text": "你好科慕",
+  "command_text": "打开客厅的空调",
+  "purpose": "Synthetic smoke test only; not a dataset accuracy evaluation"
+}

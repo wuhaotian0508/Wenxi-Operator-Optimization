@@ -1,0 +1,54 @@
+2026-11-16 Additional decode optimizations
+Incremental one-layer NPU optimizations over packed projections + mask reuse.
+
+Real layer-0 weights, synthetic activations, FP16 batch=1. Not an ASR benchmark.
+
+Baseline: Packed QKV + gate/up NZ projections, fused RMSNorm, cached prefill mask, dynamic KV.
+Median wall time for engine.prepare + one-layer prefill + 8 teacher-forced decode steps. Excludes variant switching and CPU output copies. Co-resident services left running.
+Correctness: 300/300 NPU output comparisons exactly match baseline. 96 tiny-model CPU cases pass token, logits and input-immutability checks. These are not full-model accuracy claims.
+No dataset benchmark was run. The existing inference defaults and shared project were not changed.
+Installed CANN 8.5.0 / Ascend 310B: native RotaryPositionEmbedding, AddRmsNorm and FusedInferAttentionScore calls all returned unsupported opType errors. Full errors are in additional_ops_probe.json.
+Official 8.5 product support: https://www.hiascend.com/document/detail/en/canncommercial/850/API/aolapi/context/ops-transformer/aclnnFusedInferAttentionScoreV3.md
+Candidate implementations: combined Q/K RoPE; GQA grouped matrix multiplication without materialized repeated K/V; residual additions into freshly allocated projection outputs; cached per-step RoPE/position views.
+Grouped attention still materializes attention scores and runs softmax separately; it is not FlashAttention.
+Timing: two warmups, ten rotated measured repeats per shape/mode, one layer with real checkpoint weights, synthetic fixed FP16 activations, one prefill and eight teacher-forced decode steps. Co-resident services were left running; observed gains are provisional. Percentages are incremental over this same-round packed-projection baseline, not additive to earlier percentage gains.
+
+Median milliseconds / latency reduction:
+Prefix 32 tokens
+  baseline              41.853 ms   +0.00%
+  joint_rope            42.950 ms   -2.62%
+  grouped_attention     41.379 ms   +1.13%
+  joint_grouped         40.191 ms   +3.97%
+  inplace_residual      42.114 ms   -0.62%
+  joint_inplace         41.052 ms   +1.91%
+  grouped_inplace       40.676 ms   +2.81%
+  all                   41.949 ms   -0.23%
+  cached_views          42.400 ms   -1.31%
+  all_cached            40.292 ms   +3.73%
+Prefix 64 tokens
+  baseline              45.287 ms   +0.00%
+  joint_rope            41.393 ms   +8.60%
+  grouped_attention     42.991 ms   +5.07%
+  joint_grouped         42.384 ms   +6.41%
+  inplace_residual      42.898 ms   +5.28%
+  joint_inplace         42.423 ms   +6.32%
+  grouped_inplace       43.098 ms   +4.83%
+  all                   40.947 ms   +9.58%
+  cached_views          44.123 ms   +2.57%
+  all_cached            41.158 ms   +9.12%
+Prefix 128 tokens
+  baseline              47.896 ms   +0.00%
+  joint_rope            47.443 ms   +0.95%
+  grouped_attention     44.584 ms   +6.92%
+  joint_grouped         44.447 ms   +7.20%
+  inplace_residual      48.573 ms   -1.41%
+  joint_inplace         47.563 ms   +0.70%
+  grouped_inplace       44.391 ms   +7.32%
+  all                   44.468 ms   +7.16%
+  cached_views          47.670 ms   +0.47%
+  all_cached            44.166 ms   +7.79%
+
+Best simple candidate: combined Q/K RoPE + grouped attention (joint_grouped), observed 4.0% / 6.4% / 7.2% lower latency for 32 / 64 / 128 prefix tokens.
+In-place residual and cached step views do not independently show consistent improvement across shapes. Keep experimental until full-model validation is authorized.
+Reproduce CPU: source /usr/local/Ascend/cann/set_env.sh; TORCH_DEVICE_BACKEND_AUTOLOAD=0 python test_additional_decode_cpu.py
+Reproduce NPU: bash run_additional_decode_test.sh

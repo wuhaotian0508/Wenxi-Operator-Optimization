@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "hf": {
+        "median_decode_seconds": 1.4695941709942417,
+        "all_ids_match": true
+      },
+      "shared_hf": {
+        "median_decode_seconds": 1.3491725050043897,
+        "all_ids_match": true
+      },
+      "shared_manual": {
+        "median_decode_seconds": 1.2712950700006331,
+        "all_ids_match": true
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/wake.wav": {
+      "hf": {
+        "median_decode_seconds": 1.2801883720021578,
+        "all_ids_match": true
+      },
+      "shared_hf": {
+        "median_decode_seconds": 1.164707591997285,
+        "all_ids_match": true
+      },
+      "shared_manual": {
+        "median_decode_seconds": 1.1193216589963413,
+        "all_ids_match": true
+      }
+    },
+    "/home/HwHiAiUser/work/htw_hjh/asr/output/assistant/validation_zh_6s.wav": {
+      "hf": {
+        "median_decode_seconds": 2.7149794540018775,
+        "all_ids_match": true
+      },
+      "shared_hf": {
+        "median_decode_seconds": 2.5548858340043807,
+        "all_ids_match": true
+      },
+      "shared_manual": {
+        "median_decode_seconds": 2.4145857030016487,
+        "all_ids_match": true
+      }
+    },
+    "/home/caibinghao/nano-pocketllm/beam_stress_2.wav": {
+      "hf": {
+        "median_decode_seconds": 4.464168979000533,
+        "all_ids_match": true
+      },
+      "shared_hf": {
+        "median_decode_seconds": 4.243066835995705,
+        "all_ids_match": true
+      },
+      "shared_manual": {
+        "median_decode_seconds": 4.001246608000656,
+        "all_ids_match": true
+      }
+    },
+    "/home/caibinghao/nano-pocketllm/beam_stress_3.wav": {
+      "hf": {
+        "median_decode_seconds": 7.415583608999441,
+        "all_ids_match": true
+      },
+      "shared_hf": {
+        "median_decode_seconds": 7.15112763599609,
+        "all_ids_match": true
+      },
+      "shared_manual": {
+        "median_decode_seconds": 6.6975522549983,
+        "all_ids_match": true
+      }
+    }
+  },
+  "all_ids_match": false
+}

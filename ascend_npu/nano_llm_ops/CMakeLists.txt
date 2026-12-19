@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(nano_bridge LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_subdirectory(pocketllm/src)
+target_sources(pocketllm PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/bridge.cpp)
+add_custom_target(nano_bridge DEPENDS pocketllm)

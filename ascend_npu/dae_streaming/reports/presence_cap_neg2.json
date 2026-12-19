@@ -1,0 +1,440 @@
+{
+  "device": "npu:0",
+  "scope": "presence window cap on negatives",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 30,
+    "full_accepts": 0,
+    "2.0": {
+      "mean_ms": 962.7,
+      "flips": 1,
+      "flip_ids": [
+        5100
+      ],
+      "false_accepts": 1,
+      "max_prob_diff": 0.28305
+    }
+  },
+  "items": [
+    {
+      "id": 1000,
+      "dur_cmd": 2.45,
+      "full_ms": 1477.9,
+      "full_prob": 0.09059,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 1073.3,
+          "prob": 0.10221,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 1015,
+      "dur_cmd": 2.13,
+      "full_ms": 1497.6,
+      "full_prob": 0.15938,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 956.1,
+          "prob": 0.16729,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 1030,
+      "dur_cmd": 4.0,
+      "full_ms": 2194.7,
+      "full_prob": 0.068,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 950.5,
+          "prob": 0.02326,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 1045,
+      "dur_cmd": 6.76,
+      "full_ms": 4197.0,
+      "full_prob": 0.01041,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 990.1,
+          "prob": 0.0083,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 1060,
+      "dur_cmd": 6.78,
+      "full_ms": 4128.8,
+      "full_prob": 0.014,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 921.9,
+          "prob": 0.01359,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 1075,
+      "dur_cmd": 1.77,
+      "full_ms": 955.3,
+      "full_prob": 0.20415,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 971.2,
+          "prob": 0.20415,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5005,
+      "dur_cmd": 4.0,
+      "full_ms": 2145.8,
+      "full_prob": 0.0101,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 923.1,
+          "prob": 0.00803,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5022,
+      "dur_cmd": 6.84,
+      "full_ms": 4144.9,
+      "full_prob": 0.00219,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 978.6,
+          "prob": 0.00069,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5037,
+      "dur_cmd": 3.78,
+      "full_ms": 2144.2,
+      "full_prob": 0.00809,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 921.3,
+          "prob": 0.00762,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5053,
+      "dur_cmd": 4.97,
+      "full_ms": 2808.9,
+      "full_prob": 0.17488,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 993.3,
+          "prob": 0.20431,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5070,
+      "dur_cmd": 4.49,
+      "full_ms": 2729.6,
+      "full_prob": 0.04786,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 949.1,
+          "prob": 0.03685,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5085,
+      "dur_cmd": 3.66,
+      "full_ms": 2148.2,
+      "full_prob": 0.29702,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 988.7,
+          "prob": 0.24898,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5100,
+      "dur_cmd": 3.43,
+      "full_ms": 2089.4,
+      "full_prob": 0.32356,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 969.7,
+          "prob": 0.60661,
+          "accept": true
+        }
+      }
+    },
+    {
+      "id": 5115,
+      "dur_cmd": 3.21,
+      "full_ms": 2069.6,
+      "full_prob": 0.00238,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 988.9,
+          "prob": 0.00255,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5131,
+      "dur_cmd": 5.73,
+      "full_ms": 3441.8,
+      "full_prob": 0.24673,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 926.7,
+          "prob": 0.07218,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5146,
+      "dur_cmd": 3.34,
+      "full_ms": 2086.3,
+      "full_prob": 0.00314,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 947.6,
+          "prob": 0.00272,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5161,
+      "dur_cmd": 3.09,
+      "full_ms": 2073.6,
+      "full_prob": 0.0029,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 956.4,
+          "prob": 0.00206,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5177,
+      "dur_cmd": 3.16,
+      "full_ms": 2076.0,
+      "full_prob": 0.02277,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 923.7,
+          "prob": 0.01401,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5192,
+      "dur_cmd": 5.15,
+      "full_ms": 3344.0,
+      "full_prob": 0.09969,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 988.9,
+          "prob": 0.24553,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5207,
+      "dur_cmd": 3.87,
+      "full_ms": 2156.2,
+      "full_prob": 0.00244,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 965.1,
+          "prob": 0.00597,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5222,
+      "dur_cmd": 3.68,
+      "full_ms": 2116.9,
+      "full_prob": 0.03165,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 947.4,
+          "prob": 0.04762,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5238,
+      "dur_cmd": 5.21,
+      "full_ms": 3382.5,
+      "full_prob": 0.35141,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 947.8,
+          "prob": 0.28819,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5253,
+      "dur_cmd": 5.47,
+      "full_ms": 3422.9,
+      "full_prob": 0.04681,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 941.7,
+          "prob": 0.07658,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5268,
+      "dur_cmd": 4.95,
+      "full_ms": 2790.0,
+      "full_prob": 0.01803,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 958.3,
+          "prob": 0.0393,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5285,
+      "dur_cmd": 3.24,
+      "full_ms": 2069.3,
+      "full_prob": 0.50835,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 1001.4,
+          "prob": 0.39882,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5300,
+      "dur_cmd": 3.31,
+      "full_ms": 2078.2,
+      "full_prob": 0.02399,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 994.5,
+          "prob": 0.01947,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5315,
+      "dur_cmd": 6.29,
+      "full_ms": 4194.1,
+      "full_prob": 0.10198,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 961.7,
+          "prob": 0.12034,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5330,
+      "dur_cmd": 7.98,
+      "full_ms": 4840.9,
+      "full_prob": 0.02731,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 932.4,
+          "prob": 0.00804,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5346,
+      "dur_cmd": 2.09,
+      "full_ms": 1521.1,
+      "full_prob": 0.00522,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 937.6,
+          "prob": 0.00577,
+          "accept": false
+        }
+      }
+    },
+    {
+      "id": 5361,
+      "dur_cmd": 2.19,
+      "full_ms": 1447.9,
+      "full_prob": 0.06003,
+      "full_accept": false,
+      "caps": {
+        "2.0": {
+          "ms": 972.7,
+          "prob": 0.0656,
+          "accept": false
+        }
+      }
+    }
+  ]
+}

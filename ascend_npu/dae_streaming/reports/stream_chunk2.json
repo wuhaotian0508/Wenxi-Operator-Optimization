@@ -1,0 +1,113 @@
+{
+  "device": "npu:0",
+  "scope": "chunked DAE streaming approximation",
+  "chunk": 3.0,
+  "overlap": 0.15,
+  "beams": 1,
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 7,
+    "same": 6,
+    "cer_full": 0.013,
+    "cer_chunk": 0.013,
+    "mean_hidden_ms": 1360.9,
+    "mean_last_chunk_ms": 2226.5
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "chunks": 2,
+      "chunk_b_ms": [
+        2391.7,
+        2165.2
+      ],
+      "full_b_ms": 6543.2,
+      "full_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "chunk_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "same": true,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "id": 225,
+      "dur": 4.16,
+      "chunks": 2,
+      "chunk_b_ms": [
+        2372.0,
+        2176.9
+      ],
+      "full_b_ms": 6340.3,
+      "full_text": "开灯客厅灯的色温调到一千八百k",
+      "chunk_text": "开灯客厅灯的色温调到一千八百k",
+      "same": true,
+      "ref": "开灯客厅灯的色温调到一千八百K"
+    },
+    {
+      "id": 270,
+      "dur": 3.24,
+      "chunks": 2,
+      "chunk_b_ms": [
+        2379.4,
+        2087.8
+      ],
+      "full_b_ms": 6181.3,
+      "full_text": "帮我放郭顶的水星记",
+      "chunk_text": "帮我放郭顶的水星记",
+      "same": true,
+      "ref": "帮我放郭顶的水星记"
+    },
+    {
+      "id": 180,
+      "dur": 2.93,
+      "chunks": 1,
+      "chunk_b_ms": [
+        2364.6
+      ],
+      "full_b_ms": 2357.1,
+      "full_text": "关闭空调打开窗帘",
+      "chunk_text": "关闭空调打开窗帘",
+      "same": true,
+      "ref": "关闭空调打开窗帘"
+    },
+    {
+      "id": 2131,
+      "dur": 2.92,
+      "chunks": 1,
+      "chunk_b_ms": [
+        2360.5
+      ],
+      "full_b_ms": 2359.4,
+      "full_text": "开到二十三度",
+      "chunk_text": "开到二十三度",
+      "same": true,
+      "ref": "开到二十三度"
+    },
+    {
+      "id": 2536,
+      "dur": 3.45,
+      "chunks": 2,
+      "chunk_b_ms": [
+        2383.2,
+        2072.9
+      ],
+      "full_b_ms": 6213.9,
+      "full_text": "播放鹅妈妈童谣版本",
+      "chunk_text": "播放鹅妈妈童谣黄的",
+      "same": false,
+      "ref": "播放鹅妈妈童谣黄本"
+    },
+    {
+      "id": 2851,
+      "dur": 2.88,
+      "chunks": 1,
+      "chunk_b_ms": [
+        2357.8
+      ],
+      "full_b_ms": 2363.5,
+      "full_text": "播放一千零一夜故事",
+      "chunk_text": "播放一千零一夜故事",
+      "same": true,
+      "ref": "播放一千零一夜故事"
+    }
+  ]
+}

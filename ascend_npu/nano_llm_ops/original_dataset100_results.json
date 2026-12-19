@@ -1,0 +1,1021 @@
+{
+  "dataset": {
+    "source": "/home/HwHiAiUser/work/datasetA.zip",
+    "split": "pos",
+    "population_count": 1364,
+    "sample_count": 100,
+    "seed": 20261115,
+    "sampling": "Sort by command duration, split into five equal-count strata, select 20 uniformly per stratum; shuffled fixed order.",
+    "audio_seconds": 251.89000000000007,
+    "mean_audio_seconds": 2.5189,
+    "min_audio_seconds": 1.448,
+    "max_audio_seconds": 5.0,
+    "samples": [
+      {
+        "id": 32,
+        "audio": "pos/cmd_32.wav",
+        "seconds": 3.952,
+        "rate": 16000,
+        "channels": 1,
+        "text": "LADY GAGA最新的专辑叫什么",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_32.wav"
+      },
+      {
+        "id": 2903,
+        "audio": "pos/cmd_2903.wav",
+        "seconds": 2.73,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放少儿版红楼梦",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2903.wav"
+      },
+      {
+        "id": 2309,
+        "audio": "pos/cmd_2309.wav",
+        "seconds": 2.31,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放恐龙来了",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2309.wav"
+      },
+      {
+        "id": 2124,
+        "audio": "pos/cmd_2124.wav",
+        "seconds": 2.3,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风速一百",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2124.wav"
+      },
+      {
+        "id": 2681,
+        "audio": "pos/cmd_2681.wav",
+        "seconds": 3.57,
+        "rate": 16000,
+        "channels": 1,
+        "text": "富含热量的食物有哪些",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2681.wav"
+      },
+      {
+        "id": 2324,
+        "audio": "pos/cmd_2324.wav",
+        "seconds": 3.15,
+        "rate": 16000,
+        "channels": 1,
+        "text": "给我讲古风音乐频道",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2324.wav"
+      },
+      {
+        "id": 2827,
+        "audio": "pos/cmd_2827.wav",
+        "seconds": 2.19,
+        "rate": 16000,
+        "channels": 1,
+        "text": "脚气适合吃什么",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2827.wav"
+      },
+      {
+        "id": 2972,
+        "audio": "pos/cmd_2972.wav",
+        "seconds": 3.18,
+        "rate": 16000,
+        "channels": 1,
+        "text": "高血压不适宜吃什么",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2972.wav"
+      },
+      {
+        "id": 2495,
+        "audio": "pos/cmd_2495.wav",
+        "seconds": 3.19,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放温妮女巫魔法绘本",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2495.wav"
+      },
+      {
+        "id": 115,
+        "audio": "pos/cmd_115.wav",
+        "seconds": 2.664,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打开烟机打开洗游衣",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_115.wav"
+      },
+      {
+        "id": 37,
+        "audio": "pos/cmd_37.wav",
+        "seconds": 3.02,
+        "rate": 16000,
+        "channels": 1,
+        "text": "嗯打开油烟机",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_37.wav"
+      },
+      {
+        "id": 308,
+        "audio": "pos/cmd_308.wav",
+        "seconds": 1.876,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关闭音箱",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_308.wav"
+      },
+      {
+        "id": 2455,
+        "audio": "pos/cmd_2455.wav",
+        "seconds": 2.71,
+        "rate": 16000,
+        "channels": 1,
+        "text": "高血糖要吃什么好",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2455.wav"
+      },
+      {
+        "id": 2778,
+        "audio": "pos/cmd_2778.wav",
+        "seconds": 1.6,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风摆向上边",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2778.wav"
+      },
+      {
+        "id": 2255,
+        "audio": "pos/cmd_2255.wav",
+        "seconds": 2.49,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关掉节能模式",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2255.wav"
+      },
+      {
+        "id": 47,
+        "audio": "pos/cmd_47.wav",
+        "seconds": 2.94,
+        "rate": 16000,
+        "channels": 1,
+        "text": "把空调温度调到二十八度",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_47.wav"
+      },
+      {
+        "id": 2713,
+        "audio": "pos/cmd_2713.wav",
+        "seconds": 1.76,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启ECO",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2713.wav"
+      },
+      {
+        "id": 2584,
+        "audio": "pos/cmd_2584.wav",
+        "seconds": 2.38,
+        "rate": 16000,
+        "channels": 1,
+        "text": "取消ECO模式",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2584.wav"
+      },
+      {
+        "id": 2860,
+        "audio": "pos/cmd_2860.wav",
+        "seconds": 2.65,
+        "rate": 16000,
+        "channels": 1,
+        "text": "吃什么适合舒缓压力",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2860.wav"
+      },
+      {
+        "id": 332,
+        "audio": "pos/cmd_332.wav",
+        "seconds": 1.836,
+        "rate": 16000,
+        "channels": 1,
+        "text": "灯光全开",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_332.wav"
+      },
+      {
+        "id": 2127,
+        "audio": "pos/cmd_2127.wav",
+        "seconds": 3.29,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关闭新风模式",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2127.wav"
+      },
+      {
+        "id": 2736,
+        "audio": "pos/cmd_2736.wav",
+        "seconds": 3.03,
+        "rate": 16000,
+        "channels": 1,
+        "text": "电竞编年史我想听",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2736.wav"
+      },
+      {
+        "id": 2845,
+        "audio": "pos/cmd_2845.wav",
+        "seconds": 1.89,
+        "rate": 16000,
+        "channels": 1,
+        "text": "往右扫风",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2845.wav"
+      },
+      {
+        "id": 17,
+        "audio": "pos/cmd_17.wav",
+        "seconds": 3.356,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打开卷帘门呃不卷帘",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_17.wav"
+      },
+      {
+        "id": 2220,
+        "audio": "pos/cmd_2220.wav",
+        "seconds": 1.66,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风向向下",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2220.wav"
+      },
+      {
+        "id": 142,
+        "audio": "pos/cmd_142.wav",
+        "seconds": 1.86,
+        "rate": 16000,
+        "channels": 1,
+        "text": "窗帘下架",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_142.wav"
+      },
+      {
+        "id": 2749,
+        "audio": "pos/cmd_2749.wav",
+        "seconds": 1.68,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开到二十五度",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2749.wav"
+      },
+      {
+        "id": 2188,
+        "audio": "pos/cmd_2188.wav",
+        "seconds": 3.51,
+        "rate": 16000,
+        "channels": 1,
+        "text": "吃什么有利于脂肪肝",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2188.wav"
+      },
+      {
+        "id": 241,
+        "audio": "pos/cmd_241.wav",
+        "seconds": 2.12,
+        "rate": 16000,
+        "channels": 1,
+        "text": "灯的色温五千K",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_241.wav"
+      },
+      {
+        "id": 184,
+        "audio": "pos/cmd_184.wav",
+        "seconds": 2.176,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关空调关灯",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_184.wav"
+      },
+      {
+        "id": 2625,
+        "audio": "pos/cmd_2625.wav",
+        "seconds": 2.68,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放一千零一夜故事",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2625.wav"
+      },
+      {
+        "id": 188,
+        "audio": "pos/cmd_188.wav",
+        "seconds": 2.368,
+        "rate": 16000,
+        "channels": 1,
+        "text": "灯的亮度百分百",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_188.wav"
+      },
+      {
+        "id": 2789,
+        "audio": "pos/cmd_2789.wav",
+        "seconds": 2.59,
+        "rate": 16000,
+        "channels": 1,
+        "text": "腹泻适合吃什么",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2789.wav"
+      },
+      {
+        "id": 2450,
+        "audio": "pos/cmd_2450.wav",
+        "seconds": 3.31,
+        "rate": 16000,
+        "channels": 1,
+        "text": "科技不怕问我想听",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2450.wav"
+      },
+      {
+        "id": 218,
+        "audio": "pos/cmd_218.wav",
+        "seconds": 1.584,
+        "rate": 16000,
+        "channels": 1,
+        "text": "放一首歌",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_218.wav"
+      },
+      {
+        "id": 2717,
+        "audio": "pos/cmd_2717.wav",
+        "seconds": 2.78,
+        "rate": 16000,
+        "channels": 1,
+        "text": "高血压不推荐吃什么",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2717.wav"
+      },
+      {
+        "id": 2804,
+        "audio": "pos/cmd_2804.wav",
+        "seconds": 4.18,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放播播龙的故事口袋",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2804.wav"
+      },
+      {
+        "id": 2306,
+        "audio": "pos/cmd_2306.wav",
+        "seconds": 3.64,
+        "rate": 16000,
+        "channels": 1,
+        "text": "吃什么有利于脂肪肝",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2306.wav"
+      },
+      {
+        "id": 2772,
+        "audio": "pos/cmd_2772.wav",
+        "seconds": 2.41,
+        "rate": 16000,
+        "channels": 1,
+        "text": "脚气适合吃什么",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2772.wav"
+      },
+      {
+        "id": 2430,
+        "audio": "pos/cmd_2430.wav",
+        "seconds": 1.89,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风摆向右",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2430.wav"
+      },
+      {
+        "id": 3,
+        "audio": "pos/cmd_3.wav",
+        "seconds": 3.576,
+        "rate": 16000,
+        "channels": 1,
+        "text": "所有灯光调到百分之五十",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_3.wav"
+      },
+      {
+        "id": 2797,
+        "audio": "pos/cmd_2797.wav",
+        "seconds": 2.07,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开下空调",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2797.wav"
+      },
+      {
+        "id": 2465,
+        "audio": "pos/cmd_2465.wav",
+        "seconds": 2.93,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放一千零一夜故事",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2465.wav"
+      },
+      {
+        "id": 2766,
+        "audio": "pos/cmd_2766.wav",
+        "seconds": 2.4,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放苦命人",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2766.wav"
+      },
+      {
+        "id": 2819,
+        "audio": "pos/cmd_2819.wav",
+        "seconds": 2.28,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关一下空调",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2819.wav"
+      },
+      {
+        "id": 2953,
+        "audio": "pos/cmd_2953.wav",
+        "seconds": 1.52,
+        "rate": 16000,
+        "channels": 1,
+        "text": "调到二十度",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2953.wav"
+      },
+      {
+        "id": 166,
+        "audio": "pos/cmd_166.wav",
+        "seconds": 2.096,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打开洗烘套装",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_166.wav"
+      },
+      {
+        "id": 2939,
+        "audio": "pos/cmd_2939.wav",
+        "seconds": 2.41,
+        "rate": 16000,
+        "channels": 1,
+        "text": "告诉我怎么拆滤网",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2939.wav"
+      },
+      {
+        "id": 2692,
+        "audio": "pos/cmd_2692.wav",
+        "seconds": 2.29,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放费烟的民谣",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2692.wav"
+      },
+      {
+        "id": 350,
+        "audio": "pos/cmd_350.wav",
+        "seconds": 2.104,
+        "rate": 16000,
+        "channels": 1,
+        "text": "恢复正常模式",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_350.wav"
+      },
+      {
+        "id": 2414,
+        "audio": "pos/cmd_2414.wav",
+        "seconds": 2.04,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放磨剑少年",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2414.wav"
+      },
+      {
+        "id": 2540,
+        "audio": "pos/cmd_2540.wav",
+        "seconds": 2.66,
+        "rate": 16000,
+        "channels": 1,
+        "text": "感冒不可以吃什么",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2540.wav"
+      },
+      {
+        "id": 2944,
+        "audio": "pos/cmd_2944.wav",
+        "seconds": 3.39,
+        "rate": 16000,
+        "channels": 1,
+        "text": "便秘适合吃哪些食物",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2944.wav"
+      },
+      {
+        "id": 2274,
+        "audio": "pos/cmd_2274.wav",
+        "seconds": 2.35,
+        "rate": 16000,
+        "channels": 1,
+        "text": "哺乳期不能吃什么",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2274.wav"
+      },
+      {
+        "id": 2530,
+        "audio": "pos/cmd_2530.wav",
+        "seconds": 2.61,
+        "rate": 16000,
+        "channels": 1,
+        "text": "哺乳期不能吃什么",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2530.wav"
+      },
+      {
+        "id": 2349,
+        "audio": "pos/cmd_2349.wav",
+        "seconds": 1.65,
+        "rate": 16000,
+        "channels": 1,
+        "text": "温度二十三",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2349.wav"
+      },
+      {
+        "id": 2216,
+        "audio": "pos/cmd_2216.wav",
+        "seconds": 2.07,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风速调大一点",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2216.wav"
+      },
+      {
+        "id": 152,
+        "audio": "pos/cmd_152.wav",
+        "seconds": 1.768,
+        "rate": 16000,
+        "channels": 1,
+        "text": "客厅的灯调到五千K",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_152.wav"
+      },
+      {
+        "id": 27,
+        "audio": "pos/cmd_27.wav",
+        "seconds": 1.76,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打开闹钟",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_27.wav"
+      },
+      {
+        "id": 2649,
+        "audio": "pos/cmd_2649.wav",
+        "seconds": 1.71,
+        "rate": 16000,
+        "channels": 1,
+        "text": "防直吹",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2649.wav"
+      },
+      {
+        "id": 269,
+        "audio": "pos/cmd_269.wav",
+        "seconds": 2.136,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打打开油烟机",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_269.wav"
+      },
+      {
+        "id": 282,
+        "audio": "pos/cmd_282.wav",
+        "seconds": 2.396,
+        "rate": 16000,
+        "channels": 1,
+        "text": "灯光调到百分之三十",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_282.wav"
+      },
+      {
+        "id": 2549,
+        "audio": "pos/cmd_2549.wav",
+        "seconds": 1.67,
+        "rate": 16000,
+        "channels": 1,
+        "text": "降低一度",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2549.wav"
+      },
+      {
+        "id": 2915,
+        "audio": "pos/cmd_2915.wav",
+        "seconds": 2.07,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启抽湿模式",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2915.wav"
+      },
+      {
+        "id": 83,
+        "audio": "pos/cmd_83.wav",
+        "seconds": 1.944,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关掉客厅的灯",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_83.wav"
+      },
+      {
+        "id": 165,
+        "audio": "pos/cmd_165.wav",
+        "seconds": 1.928,
+        "rate": 16000,
+        "channels": 1,
+        "text": "我准备做饭啦",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_165.wav"
+      },
+      {
+        "id": 2642,
+        "audio": "pos/cmd_2642.wav",
+        "seconds": 2.39,
+        "rate": 16000,
+        "channels": 1,
+        "text": "吃什么有利于祛斑",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2642.wav"
+      },
+      {
+        "id": 2010,
+        "audio": "pos/cmd_2010.wav",
+        "seconds": 1.93,
+        "rate": 16000,
+        "channels": 1,
+        "text": "把空调关闭",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2010.wav"
+      },
+      {
+        "id": 2662,
+        "audio": "pos/cmd_2662.wav",
+        "seconds": 1.86,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关掉智清洁",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2662.wav"
+      },
+      {
+        "id": 2873,
+        "audio": "pos/cmd_2873.wav",
+        "seconds": 1.99,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开到二十度",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2873.wav"
+      },
+      {
+        "id": 283,
+        "audio": "pos/cmd_283.wav",
+        "seconds": 2.988,
+        "rate": 16000,
+        "channels": 1,
+        "text": "空调开到二十摄氏度",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_283.wav"
+      },
+      {
+        "id": 2552,
+        "audio": "pos/cmd_2552.wav",
+        "seconds": 3.38,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启无风感",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2552.wav"
+      },
+      {
+        "id": 2035,
+        "audio": "pos/cmd_2035.wav",
+        "seconds": 1.83,
+        "rate": 16000,
+        "channels": 1,
+        "text": "请把风摆向右边",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2035.wav"
+      },
+      {
+        "id": 2703,
+        "audio": "pos/cmd_2703.wav",
+        "seconds": 1.97,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启智清洁",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2703.wav"
+      },
+      {
+        "id": 2848,
+        "audio": "pos/cmd_2848.wav",
+        "seconds": 1.92,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启睡眠模式",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2848.wav"
+      },
+      {
+        "id": 315,
+        "audio": "pos/cmd_315.wav",
+        "seconds": 2.3,
+        "rate": 16000,
+        "channels": 1,
+        "text": "灯的色温调亮",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_315.wav"
+      },
+      {
+        "id": 286,
+        "audio": "pos/cmd_286.wav",
+        "seconds": 1.68,
+        "rate": 16000,
+        "channels": 1,
+        "text": "预约下午四点",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_286.wav"
+      },
+      {
+        "id": 2004,
+        "audio": "pos/cmd_2004.wav",
+        "seconds": 2.28,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关掉智控温",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2004.wav"
+      },
+      {
+        "id": 2668,
+        "audio": "pos/cmd_2668.wav",
+        "seconds": 3.32,
+        "rate": 16000,
+        "channels": 1,
+        "text": "防脱发推荐吃哪些食物",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2668.wav"
+      },
+      {
+        "id": 360,
+        "audio": "pos/cmd_360.wav",
+        "seconds": 1.448,
+        "rate": 16000,
+        "channels": 1,
+        "text": "我出门了",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_360.wav"
+      },
+      {
+        "id": 2922,
+        "audio": "pos/cmd_2922.wav",
+        "seconds": 2.08,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开启除湿模式",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2922.wav"
+      },
+      {
+        "id": 2671,
+        "audio": "pos/cmd_2671.wav",
+        "seconds": 2.39,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放苦命人",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2671.wav"
+      },
+      {
+        "id": 133,
+        "audio": "pos/cmd_133.wav",
+        "seconds": 3.836,
+        "rate": 16000,
+        "channels": 1,
+        "text": "窗帘调整角度到七十度",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_133.wav"
+      },
+      {
+        "id": 2756,
+        "audio": "pos/cmd_2756.wav",
+        "seconds": 2.71,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开到二十二度",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2756.wav"
+      },
+      {
+        "id": 205,
+        "audio": "pos/cmd_205.wav",
+        "seconds": 1.74,
+        "rate": 16000,
+        "channels": 1,
+        "text": "关窗帘",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_205.wav"
+      },
+      {
+        "id": 157,
+        "audio": "pos/cmd_157.wav",
+        "seconds": 4.444,
+        "rate": 16000,
+        "channels": 1,
+        "text": "打开油烟机打开洗衣机桶打开新风",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_157.wav"
+      },
+      {
+        "id": 2908,
+        "audio": "pos/cmd_2908.wav",
+        "seconds": 2.27,
+        "rate": 16000,
+        "channels": 1,
+        "text": "儿童不能吃什么",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2908.wav"
+      },
+      {
+        "id": 2798,
+        "audio": "pos/cmd_2798.wav",
+        "seconds": 2.99,
+        "rate": 16000,
+        "channels": 1,
+        "text": "吃什么可以防辐射",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2798.wav"
+      },
+      {
+        "id": 2357,
+        "audio": "pos/cmd_2357.wav",
+        "seconds": 4.12,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放女神的贴身高手",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2357.wav"
+      },
+      {
+        "id": 2809,
+        "audio": "pos/cmd_2809.wav",
+        "seconds": 2.95,
+        "rate": 16000,
+        "channels": 1,
+        "text": "播放架子鼓示范四十首",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2809.wav"
+      },
+      {
+        "id": 2566,
+        "audio": "pos/cmd_2566.wav",
+        "seconds": 2.07,
+        "rate": 16000,
+        "channels": 1,
+        "text": "把风速调小一点",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2566.wav"
+      },
+      {
+        "id": 2614,
+        "audio": "pos/cmd_2614.wav",
+        "seconds": 3.47,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开到二十九度",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2614.wav"
+      },
+      {
+        "id": 2466,
+        "audio": "pos/cmd_2466.wav",
+        "seconds": 2.36,
+        "rate": 16000,
+        "channels": 1,
+        "text": "更年期不适宜吃什么",
+        "duration_stratum": 3,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2466.wav"
+      },
+      {
+        "id": 250,
+        "audio": "pos/cmd_250.wav",
+        "seconds": 3.084,
+        "rate": 16000,
+        "channels": 1,
+        "text": "帮我打开冰箱门打开",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_250.wav"
+      },
+      {
+        "id": 201,
+        "audio": "pos/cmd_201.wav",
+        "seconds": 5.0,
+        "rate": 16000,
+        "channels": 1,
+        "text": "数字专家射灯亮度调到二",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_201.wav"
+      },
+      {
+        "id": 322,
+        "audio": "pos/cmd_322.wav",
+        "seconds": 2.84,
+        "rate": 16000,
+        "channels": 1,
+        "text": "十四点五十五",
+        "duration_stratum": 4,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_322.wav"
+      },
+      {
+        "id": 2520,
+        "audio": "pos/cmd_2520.wav",
+        "seconds": 1.66,
+        "rate": 16000,
+        "channels": 1,
+        "text": "开到二十八度",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2520.wav"
+      },
+      {
+        "id": 2800,
+        "audio": "pos/cmd_2800.wav",
+        "seconds": 4.36,
+        "rate": 16000,
+        "channels": 1,
+        "text": "古哥古点烧脑集我想听",
+        "duration_stratum": 5,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2800.wav"
+      },
+      {
+        "id": 2858,
+        "audio": "pos/cmd_2858.wav",
+        "seconds": 1.84,
+        "rate": 16000,
+        "channels": 1,
+        "text": "风速四十",
+        "duration_stratum": 1,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_2858.wav"
+      },
+      {
+        "id": 175,
+        "audio": "pos/cmd_175.wav",
+        "seconds": 2.06,
+        "rate": 16000,
+        "channels": 1,
+        "text": "浪漫就餐",
+        "duration_stratum": 2,
+        "path": "/home/caibinghao/nano-pocketllm/datasetA_sample100/pos/cmd_175.wav"
+      }
+    ]
+  },
+  "records": [],
+  "warmups": [],
+  "status": "failed",
+  "method": "Original FunASR AutoModel.generate, text only, FP16, beam=1, batch=1, resident model; 310B compatibility retained. Raw format=2 weights; no fused RMSNorm, OM encoder or shared beam prefix. Loading and explicit warmups excluded.",
+  "fatal_error": "npu is unavailable; check driver and runtime environment"
+}

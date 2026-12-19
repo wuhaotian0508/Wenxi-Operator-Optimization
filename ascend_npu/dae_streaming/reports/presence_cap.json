@@ -1,0 +1,175 @@
+{
+  "device": "npu:0",
+  "scope": "presence window cap",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 5,
+    "2.0": {
+      "mean_ms": 963.6,
+      "flips": 0,
+      "max_prob_diff": 0.05717
+    },
+    "3.0": {
+      "mean_ms": 1520.2,
+      "flips": 0,
+      "max_prob_diff": 0.06358
+    },
+    "4.0": {
+      "mean_ms": 2131.8,
+      "flips": 0,
+      "max_prob_diff": 0.05832
+    },
+    "6.0": {
+      "mean_ms": 2790.1,
+      "flips": 0,
+      "max_prob_diff": 0.02713
+    }
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur_cmd": 4.36,
+      "full_ms": 2713.1,
+      "full_prob": 0.99088,
+      "full_accept": true,
+      "caps": {
+        "2.0": {
+          "ms": 1062.9,
+          "prob": 0.99349,
+          "accept": true
+        },
+        "3.0": {
+          "ms": 1596.0,
+          "prob": 0.99197,
+          "accept": true
+        },
+        "4.0": {
+          "ms": 2158.1,
+          "prob": 0.99306,
+          "accept": true
+        },
+        "6.0": {
+          "ms": 2709.8,
+          "prob": 0.99127,
+          "accept": true
+        }
+      }
+    },
+    {
+      "id": 1,
+      "dur_cmd": 3.63,
+      "full_ms": 2142.6,
+      "full_prob": 0.97198,
+      "full_accept": true,
+      "caps": {
+        "2.0": {
+          "ms": 910.3,
+          "prob": 0.98738,
+          "accept": true
+        },
+        "3.0": {
+          "ms": 1505.2,
+          "prob": 0.97728,
+          "accept": true
+        },
+        "4.0": {
+          "ms": 2107.3,
+          "prob": 0.97229,
+          "accept": true
+        },
+        "6.0": {
+          "ms": 2115.4,
+          "prob": 0.97003,
+          "accept": true
+        }
+      }
+    },
+    {
+      "id": 3,
+      "dur_cmd": 3.58,
+      "full_ms": 2122.8,
+      "full_prob": 0.99206,
+      "full_accept": true,
+      "caps": {
+        "2.0": {
+          "ms": 929.7,
+          "prob": 0.99728,
+          "accept": true
+        },
+        "3.0": {
+          "ms": 1488.1,
+          "prob": 0.9952,
+          "accept": true
+        },
+        "4.0": {
+          "ms": 2120.1,
+          "prob": 0.99206,
+          "accept": true
+        },
+        "6.0": {
+          "ms": 2104.3,
+          "prob": 0.99264,
+          "accept": true
+        }
+      }
+    },
+    {
+      "id": 20,
+      "dur_cmd": 7.93,
+      "full_ms": 4801.3,
+      "full_prob": 0.99124,
+      "full_accept": true,
+      "caps": {
+        "2.0": {
+          "ms": 927.3,
+          "prob": 0.99513,
+          "accept": true
+        },
+        "3.0": {
+          "ms": 1488.3,
+          "prob": 0.99585,
+          "accept": true
+        },
+        "4.0": {
+          "ms": 2137.7,
+          "prob": 0.99513,
+          "accept": true
+        },
+        "6.0": {
+          "ms": 3559.3,
+          "prob": 0.99296,
+          "accept": true
+        }
+      }
+    },
+    {
+      "id": 110,
+      "dur_cmd": 7.1,
+      "full_ms": 4718.1,
+      "full_prob": 0.92726,
+      "full_accept": true,
+      "caps": {
+        "2.0": {
+          "ms": 987.8,
+          "prob": 0.98443,
+          "accept": true
+        },
+        "3.0": {
+          "ms": 1523.5,
+          "prob": 0.99084,
+          "accept": true
+        },
+        "4.0": {
+          "ms": 2135.7,
+          "prob": 0.98558,
+          "accept": true
+        },
+        "6.0": {
+          "ms": 3461.5,
+          "prob": 0.95439,
+          "accept": true
+        }
+      }
+    }
+  ]
+}

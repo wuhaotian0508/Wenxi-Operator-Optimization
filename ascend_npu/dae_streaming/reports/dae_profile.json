@@ -1,0 +1,160 @@
+{
+  "device": "npu:0",
+  "scope": "F210 command DAE internal profile",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "items": [
+    {
+      "id": 5,
+      "dur_cmd": 1.94,
+      "cue_off": {
+        "prefetch_ms": 2188.3,
+        "b_total_ms": 2219.9,
+        "b_dae_ms": 2215.9,
+        "parts": {
+          "stft": 3.0,
+          "band_split": 3.8,
+          "bn": 26.4,
+          "kce_cue": 95.9,
+          "separator": 2012.6,
+          "mask": 66.5,
+          "istft": 5.3
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_on": {
+        "prefetch_ms": 2196.5,
+        "b_total_ms": 2145.2,
+        "b_dae_ms": 2140.4,
+        "parts": {
+          "stft": 2.8,
+          "band_split": 3.6,
+          "bn": 31.9,
+          "kce_cue": 0.1,
+          "separator": 2020.4,
+          "mask": 74.1,
+          "istft": 5.3
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_saving_ms": 75.5
+    },
+    {
+      "id": 2,
+      "dur_cmd": 2.6,
+      "cue_off": {
+        "prefetch_ms": 2174.9,
+        "b_total_ms": 2346.2,
+        "b_dae_ms": 2341.5,
+        "parts": {
+          "stft": 3.7,
+          "band_split": 4.3,
+          "bn": 41.3,
+          "kce_cue": 97.4,
+          "separator": 2112.9,
+          "mask": 72.8,
+          "istft": 5.7
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_on": {
+        "prefetch_ms": 2173.3,
+        "b_total_ms": 2239.4,
+        "b_dae_ms": 2235.0,
+        "parts": {
+          "stft": 3.4,
+          "band_split": 4.2,
+          "bn": 28.5,
+          "kce_cue": 0.1,
+          "separator": 2111.7,
+          "mask": 78.2,
+          "istft": 6.2
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_saving_ms": 106.5
+    },
+    {
+      "id": 0,
+      "dur_cmd": 4.36,
+      "cue_off": {
+        "prefetch_ms": 5730.9,
+        "b_total_ms": 6571.2,
+        "b_dae_ms": 6565.7,
+        "parts": {
+          "stft": 5.0,
+          "band_split": 5.7,
+          "bn": 35.4,
+          "kce_cue": 96.7,
+          "separator": 6335.5,
+          "mask": 75.1,
+          "istft": 9.1
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_on": {
+        "prefetch_ms": 2188.2,
+        "b_total_ms": 6293.6,
+        "b_dae_ms": 6288.0,
+        "parts": {
+          "stft": 4.8,
+          "band_split": 7.1,
+          "bn": 29.8,
+          "kce_cue": 0.1,
+          "separator": 6152.5,
+          "mask": 82.2,
+          "istft": 9.0
+        },
+        "calls": {
+          "stft": 1,
+          "band_split": 1,
+          "bn": 1,
+          "kce_cue": 1,
+          "separator": 1,
+          "mask": 1,
+          "istft": 1
+        }
+      },
+      "cue_saving_ms": 277.7
+    }
+  ]
+}

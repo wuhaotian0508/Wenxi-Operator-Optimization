@@ -1,0 +1,421 @@
+{
+  "device": "npu:0",
+  "scope": "F210 DAE enrollment/command split + prefetch",
+  "prefetch_presence": "1",
+  "reuse_dae_cue": null,
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "gaps": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "summary": {
+    "n": 10,
+    "load_seconds": 138.1,
+    "speedup_extract": 1.47,
+    "same_a_all": true,
+    "same_b_all": false,
+    "serial_extract": {
+      "mean": 7214.8,
+      "p50": 6459.8,
+      "min": 4364.2,
+      "max": 11827.3
+    },
+    "a_ms": {
+      "mean": 2277.3,
+      "p50": 2167.7,
+      "min": 2145.8,
+      "max": 3285.4
+    },
+    "b_ms": {
+      "mean": 4930.7,
+      "p50": 4287.1,
+      "min": 2212.9,
+      "max": 9652.9
+    },
+    "prefetch_total": {
+      "mean": 2691.7,
+      "p50": 2692.2,
+      "min": 2665.3,
+      "max": 2718.3
+    },
+    "prefetch_refs": {
+      "mean": 529.5,
+      "p50": 529.4,
+      "min": 516.9,
+      "max": 545.1
+    },
+    "after_extract": {
+      "mean": 4918.1,
+      "p50": 4273.6,
+      "min": 2209.1,
+      "max": 9598.7
+    },
+    "post_gap0.0s": {
+      "mean": 7609.8,
+      "p50": 6947.8,
+      "min": 4878.8,
+      "max": 12303.6
+    },
+    "post_gap0.5s": {
+      "mean": 7109.8,
+      "p50": 6447.8,
+      "min": 4378.8,
+      "max": 11803.6
+    },
+    "post_gap1.0s": {
+      "mean": 6609.8,
+      "p50": 5947.8,
+      "min": 3878.8,
+      "max": 11303.6
+    },
+    "post_gap2.0s": {
+      "mean": 5609.8,
+      "p50": 4947.8,
+      "min": 2878.8,
+      "max": 10303.6
+    },
+    "post_gap3.0s": {
+      "mean": 4918.1,
+      "p50": 4273.6,
+      "min": 2209.1,
+      "max": 9598.7
+    }
+  },
+  "items": [
+    {
+      "kind": "pos",
+      "id": 0,
+      "dur_wake": 1.5,
+      "dur_cmd": 4.36,
+      "serial": {
+        "extract_ms": 8464.2,
+        "a_ms": 2159.2,
+        "b_ms": 6298.2
+      },
+      "prefetch": {
+        "total_ms": 2718.3,
+        "a_ms": 2194.2,
+        "refs_ms": 524.2
+      },
+      "after": {
+        "extract_ms": 6329.6,
+        "b_ms": 6323.7,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": false,
+      "post_ms": {
+        "0.0": 9047.9,
+        "0.5": 8547.9,
+        "1.0": 8047.9,
+        "2.0": 7047.9,
+        "3.0": 6329.6
+      },
+      "e2e": {
+        "serial_ms": 29665.9,
+        "text": "空调开到制热调到二十五度风量调到百分之三十",
+        "accepted": true,
+        "presence": 0.9919,
+        "after_ms": 19265.8,
+        "text2": "空调开到制热调到二十五度风量调到百分之三十",
+        "same_text": true,
+        "post": {
+          "0.0": 21984.2,
+          "0.5": 21484.2,
+          "1.0": 20984.2,
+          "2.0": 19984.2,
+          "3.0": 19265.8
+        }
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 1,
+      "dur_wake": 1.5,
+      "dur_cmd": 3.63,
+      "serial": {
+        "extract_ms": 9490.8,
+        "a_ms": 3285.4,
+        "b_ms": 6198.9
+      },
+      "prefetch": {
+        "total_ms": 2690.3,
+        "a_ms": 2160.4,
+        "refs_ms": 529.9
+      },
+      "after": {
+        "extract_ms": 6175.3,
+        "b_ms": 6170.2,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": false,
+      "post_ms": {
+        "0.0": 8865.6,
+        "0.5": 8365.6,
+        "1.0": 7865.6,
+        "2.0": 6865.6,
+        "3.0": 6175.3
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 2,
+      "dur_wake": 1.5,
+      "dur_cmd": 2.6,
+      "serial": {
+        "extract_ms": 4529.5,
+        "a_ms": 2177.5,
+        "b_ms": 2346.1
+      },
+      "prefetch": {
+        "total_ms": 2702.7,
+        "a_ms": 2157.6,
+        "refs_ms": 545.1
+      },
+      "after": {
+        "extract_ms": 2321.5,
+        "b_ms": 2316.9,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": true,
+      "post_ms": {
+        "0.0": 5024.2,
+        "0.5": 4524.2,
+        "1.0": 4024.2,
+        "2.0": 3024.2,
+        "3.0": 2321.5
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 3,
+      "dur_wake": 1.5,
+      "dur_cmd": 3.58,
+      "serial": {
+        "extract_ms": 8349.2,
+        "a_ms": 2166.7,
+        "b_ms": 6176.2
+      },
+      "prefetch": {
+        "total_ms": 2665.3,
+        "a_ms": 2140.0,
+        "refs_ms": 525.3
+      },
+      "after": {
+        "extract_ms": 6171.0,
+        "b_ms": 6165.7,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": false,
+      "post_ms": {
+        "0.0": 8836.3,
+        "0.5": 8336.3,
+        "1.0": 7836.3,
+        "2.0": 6836.3,
+        "3.0": 6171.0
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 4,
+      "dur_wake": 1.5,
+      "dur_cmd": 2.1,
+      "serial": {
+        "extract_ms": 4438.5,
+        "a_ms": 2170.0,
+        "b_ms": 2262.9
+      },
+      "prefetch": {
+        "total_ms": 2706.3,
+        "a_ms": 2165.5,
+        "refs_ms": 540.8
+      },
+      "after": {
+        "extract_ms": 2221.7,
+        "b_ms": 2217.6,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": true,
+      "post_ms": {
+        "0.0": 4928.0,
+        "0.5": 4428.0,
+        "1.0": 3928.0,
+        "2.0": 2928.0,
+        "3.0": 2221.7
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 5,
+      "dur_wake": 1.5,
+      "dur_cmd": 1.94,
+      "serial": {
+        "extract_ms": 4364.2,
+        "a_ms": 2145.8,
+        "b_ms": 2212.9
+      },
+      "prefetch": {
+        "total_ms": 2669.7,
+        "a_ms": 2148.4,
+        "refs_ms": 521.3
+      },
+      "after": {
+        "extract_ms": 2209.1,
+        "b_ms": 2204.8,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": true,
+      "post_ms": {
+        "0.0": 4878.8,
+        "0.5": 4378.8,
+        "1.0": 3878.8,
+        "2.0": 2878.8,
+        "3.0": 2209.1
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 20,
+      "dur_wake": 1.5,
+      "dur_cmd": 7.93,
+      "serial": {
+        "extract_ms": 11827.3,
+        "a_ms": 2165.1,
+        "b_ms": 9652.9
+      },
+      "prefetch": {
+        "total_ms": 2705.0,
+        "a_ms": 2175.4,
+        "refs_ms": 529.5
+      },
+      "after": {
+        "extract_ms": 9598.7,
+        "b_ms": 9590.2,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": false,
+      "post_ms": {
+        "0.0": 12303.6,
+        "0.5": 11803.6,
+        "1.0": 11303.6,
+        "2.0": 10303.6,
+        "3.0": 9598.7
+      },
+      "e2e": {
+        "serial_ms": 25222.4,
+        "text": "客厅灯的色温调到最暖",
+        "accepted": true,
+        "presence": 0.9899,
+        "after_ms": 24022.6,
+        "text2": "客厅灯的色温调到最暖",
+        "same_text": true,
+        "post": {
+          "0.0": 26727.6,
+          "0.5": 26227.6,
+          "1.0": 25727.6,
+          "2.0": 24727.6,
+          "3.0": 24022.6
+        }
+      }
+    },
+    {
+      "kind": "pos",
+      "id": 110,
+      "dur_wake": 1.5,
+      "dur_cmd": 7.1,
+      "serial": {
+        "extract_ms": 11633.1,
+        "a_ms": 2169.5,
+        "b_ms": 9454.4
+      },
+      "prefetch": {
+        "total_ms": 2682.2,
+        "a_ms": 2165.3,
+        "refs_ms": 516.9
+      },
+      "after": {
+        "extract_ms": 9454.6,
+        "b_ms": 9447.1,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": false,
+      "post_ms": {
+        "0.0": 12136.9,
+        "0.5": 11636.9,
+        "1.0": 11136.9,
+        "2.0": 10136.9,
+        "3.0": 9454.6
+      }
+    },
+    {
+      "kind": "neg",
+      "id": 1000,
+      "dur_wake": 1.5,
+      "dur_cmd": 2.45,
+      "serial": {
+        "extract_ms": 4481.0,
+        "a_ms": 2168.7,
+        "b_ms": 2306.4
+      },
+      "prefetch": {
+        "total_ms": 2694.0,
+        "a_ms": 2164.8,
+        "refs_ms": 529.3
+      },
+      "after": {
+        "extract_ms": 2323.5,
+        "b_ms": 2319.0,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": true,
+      "post_ms": {
+        "0.0": 5017.5,
+        "0.5": 4517.5,
+        "1.0": 4017.5,
+        "2.0": 3017.5,
+        "3.0": 2323.5
+      }
+    },
+    {
+      "kind": "neg",
+      "id": 1001,
+      "dur_wake": 1.5,
+      "dur_cmd": 3.01,
+      "serial": {
+        "extract_ms": 4570.4,
+        "a_ms": 2165.2,
+        "b_ms": 2398.1
+      },
+      "prefetch": {
+        "total_ms": 2683.1,
+        "a_ms": 2149.9,
+        "refs_ms": 533.2
+      },
+      "after": {
+        "extract_ms": 2376.1,
+        "b_ms": 2371.3,
+        "prefetched": true
+      },
+      "same_a": true,
+      "same_b": true,
+      "post_ms": {
+        "0.0": 5059.2,
+        "0.5": 4559.2,
+        "1.0": 4059.2,
+        "2.0": 3059.2,
+        "3.0": 2376.1
+      }
+    }
+  ]
+}

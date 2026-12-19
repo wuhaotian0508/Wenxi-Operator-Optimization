@@ -1,0 +1,61 @@
+{
+  "device": "npu:0",
+  "scope": "chunked DAE streaming approximation",
+  "chunk": 3.072,
+  "overlap": 0.15,
+  "beams": 1,
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "summary": {
+    "n": 3,
+    "same": 2,
+    "cer_full": 0.0,
+    "cer_chunk": 0.2459,
+    "mean_hidden_ms": 8175.5,
+    "mean_last_chunk_ms": 2200.0
+  },
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "chunks": 2,
+      "chunk_b_ms": [
+        6141.1,
+        2168.0
+      ],
+      "full_b_ms": 6573.5,
+      "full_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "chunk_text": "空调开到制热调到二十五度风量调到百分之三十",
+      "same": true,
+      "ref": "空调开到制热调到二十五度风量调到百分之三十"
+    },
+    {
+      "id": 225,
+      "dur": 4.16,
+      "chunks": 2,
+      "chunk_b_ms": [
+        6132.4,
+        2167.9
+      ],
+      "full_b_ms": 6314.4,
+      "full_text": "开灯客厅灯的色温调到一千八百k",
+      "chunk_text": "开灯客厅灯的色温调到一千八百k",
+      "same": true,
+      "ref": "开灯客厅灯的色温调到一千八百K"
+    },
+    {
+      "id": 20,
+      "dur": 7.93,
+      "chunks": 3,
+      "chunk_b_ms": [
+        6112.1,
+        6140.9,
+        2264.1
+      ],
+      "full_b_ms": 9696.2,
+      "full_text": "客厅灯的色温调到最暖关闭窗关闭客厅窗帘关闭客厅空调",
+      "chunk_text": "客厅灯的色温调到最暖",
+      "same": false,
+      "ref": "客厅灯的色温调到最暖关闭窗关闭客厅窗帘关闭客厅空调"
+    }
+  ]
+}

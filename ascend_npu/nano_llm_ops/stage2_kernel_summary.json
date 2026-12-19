@@ -1,0 +1,107 @@
+{
+  "kernels": 20995,
+  "sum_kernel_ms": 1394.756633999988,
+  "timeline_ms": 2862.3805,
+  "top": [
+    {
+      "name": "MatMul11/v2",
+      "count": 1182,
+      "ms": 778.3290489999995
+    },
+    {
+      "name": "trans_TransData_2",
+      "count": 70,
+      "ms": 270.34074799999996
+    },
+    {
+      "name": "aclnnMatmul_TransData_TransData",
+      "count": 2322,
+      "ms": 168.34006200000033
+    },
+    {
+      "name": "ViewCopy8",
+      "count": 70,
+      "ms": 31.449079999999984
+    },
+    {
+      "name": "trans_TransData_10",
+      "count": 1182,
+      "ms": 25.388123000000004
+    },
+    {
+      "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+      "count": 294,
+      "ms": 13.837556999999997
+    },
+    {
+      "name": "trans_TransData_7",
+      "count": 1182,
+      "ms": 13.539913999999996
+    },
+    {
+      "name": "aclnnMul_MulAiCore_Mul",
+      "count": 2268,
+      "ms": 9.359408999999987
+    },
+    {
+      "name": "aclnnAdd_AddAiCore_Add",
+      "count": 1208,
+      "ms": 7.77733200000001
+    },
+    {
+      "name": "aclnnMatmul_BatchMatMulNzFp162Fp16_BatchMatMulV2",
+      "count": 480,
+      "ms": 7.562009000000007
+    },
+    {
+      "name": "aclnnConstantPadNd_TransposeAiCore_Transpose",
+      "count": 70,
+      "ms": 6.9210189999999985
+    },
+    {
+      "name": "aclnnCast_CastAiCore_Cast",
+      "count": 2131,
+      "ms": 5.56171900000003
+    },
+    {
+      "name": "aclnnCat_ConcatD_ConcatD",
+      "count": 617,
+      "ms": 4.391848000000002
+    },
+    {
+      "name": "Conv2D2",
+      "count": 70,
+      "ms": 3.421146
+    },
+    {
+      "name": "trans_TransData_5",
+      "count": 210,
+      "ms": 3.379626000000004
+    },
+    {
+      "name": "Transpose4",
+      "count": 140,
+      "ms": 3.248252999999999
+    },
+    {
+      "name": "aclnnMatmul_TransposeAiCore_Transpose",
+      "count": 76,
+      "ms": 3.13844
+    },
+    {
+      "name": "trans_TransData_2/TransData",
+      "count": 70,
+      "ms": 3.099482
+    },
+    {
+      "name": "aclnnInplaceCopy_BroadcastToAiCore_BroadcastTo",
+      "count": 336,
+      "ms": 2.307401999999999
+    },
+    {
+      "name": "aclnnMean_ReduceMeanAiCore_MemSet",
+      "count": 678,
+      "ms": 2.271592000000002
+    }
+  ]
+}

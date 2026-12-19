@@ -1,0 +1,264 @@
+{
+  "device": "npu:0",
+  "torch": "2.6.0+cpu",
+  "load_seconds": 60.5167774319998,
+  "records": [
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 0,
+      "warmup": true,
+      "engine": "hf_generate",
+      "seconds": 4.081599412995274,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 0,
+      "warmup": true,
+      "engine": "dedicated_dynamic",
+      "seconds": 2.790828032993886,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 0,
+      "warmup": true,
+      "engine": "dedicated_reuse",
+      "seconds": 2.8340516419993946,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 1,
+      "warmup": false,
+      "engine": "dedicated_dynamic",
+      "seconds": 2.788420616001531,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 1,
+      "warmup": false,
+      "engine": "dedicated_reuse",
+      "seconds": 2.788498221001646,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 1,
+      "warmup": false,
+      "engine": "hf_generate",
+      "seconds": 2.8180196559987962,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 2,
+      "warmup": false,
+      "engine": "dedicated_reuse",
+      "seconds": 2.7873181289978675,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 2,
+      "warmup": false,
+      "engine": "hf_generate",
+      "seconds": 2.813307716001873,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 2,
+      "warmup": false,
+      "engine": "dedicated_dynamic",
+      "seconds": 2.787378089997219,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 3,
+      "warmup": false,
+      "engine": "hf_generate",
+      "seconds": 2.8127730670021265,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 3,
+      "warmup": false,
+      "engine": "dedicated_dynamic",
+      "seconds": 2.7949321229971247,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    },
+    {
+      "audio": "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav",
+      "audio_seconds": 2.388707482993197,
+      "iteration": 3,
+      "warmup": false,
+      "engine": "dedicated_reuse",
+      "seconds": 2.7890265460009687,
+      "ids": [
+        104089,
+        106234,
+        9370,
+        102317,
+        1773,
+        151645
+      ],
+      "text": "打开客厅的空调。",
+      "matches_reference": true,
+      "prepare_seconds": 0.582848947000457,
+      "engine_prepare_seconds": 0.004161520002526231
+    }
+  ],
+  "summary": {
+    "/home/HwHiAiUser/work/htw_hjh/asr/examples/command.wav": {
+      "hf_generate": {
+        "median_decode_seconds": 2.813307716001873,
+        "all_ids_match": true
+      },
+      "dedicated_dynamic": {
+        "median_decode_seconds": 2.788420616001531,
+        "all_ids_match": true
+      },
+      "dedicated_reuse": {
+        "median_decode_seconds": 2.788498221001646,
+        "all_ids_match": true
+      }
+    }
+  },
+  "scope": "Base Nano greedy beam=1, original weights, no LoRA, no CTC substitution. Decoder timings reuse identical acoustic embeddings. Preparation is timed separately; not microphone/VAD latency."
+}

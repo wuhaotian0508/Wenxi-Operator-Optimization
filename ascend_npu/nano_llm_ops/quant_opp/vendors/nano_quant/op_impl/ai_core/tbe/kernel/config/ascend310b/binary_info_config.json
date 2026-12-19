@@ -1,0 +1,45 @@
+{
+  "MatmulW8a8I32Custom": {
+    "dynamicRankSupport": true,
+    "simplifiedKeyMode": 0,
+    "optionalInputMode": "gen_placeholder",
+    "optionalOutputMode": "gen_placeholder",
+    "params": {
+      "inputs": [
+        {
+          "name": "x",
+          "index": 0,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        },
+        {
+          "name": "w",
+          "index": 1,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "out",
+          "index": 0,
+          "paramType": "required",
+          "formatMode": "static_nd_agnostic"
+        }
+      ]
+    },
+    "binaryList": [
+      {
+        "coreType": 2,
+        "simplifiedKey": [
+          "MatmulW8a8I32Custom/d=0,p=1/2,2/2,2/3,2",
+          "MatmulW8a8I32Custom/d=0,p=0/2,2/2,2/3,2",
+          "MatmulW8a8I32Custom/d=1,p=1/2,2/2,2/3,2",
+          "MatmulW8a8I32Custom/d=1,p=0/2,2/2,2/3,2"
+        ],
+        "binPath": "ascend310b/matmul_w8a8_i32_custom/MatmulW8a8I32Custom_0eba77ac1e8999161840aeb633679d61.o",
+        "jsonPath": "ascend310b/matmul_w8a8_i32_custom/MatmulW8a8I32Custom_0eba77ac1e8999161840aeb633679d61.json"
+      }
+    ]
+  }
+}

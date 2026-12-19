@@ -1,0 +1,6 @@
+{
+  "MatmulW8a8I32Custom": {
+    "isGray": false,
+    "isHeavy": false
+  }
+}

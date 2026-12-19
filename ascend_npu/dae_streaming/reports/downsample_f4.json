@@ -1,0 +1,84 @@
+{
+  "device": "npu:0",
+  "scope": "separator temporal downsampling",
+  "items": [
+    {
+      "id": 0,
+      "dur": 4.36,
+      "variants": {
+        "3": {
+          "b_ms": 1761.6,
+          "presence_ms": 3919.5,
+          "asr_ms": 11901.9,
+          "p": 0.9363,
+          "accepted": true,
+          "text": "空调开到制热调到十五度风量调到百分之三十",
+          "ref": "空调开到制热调到二十五度风量调到百分之三十",
+          "cer": 0.0476
+        },
+        "4": {
+          "b_ms": 1706.2,
+          "presence_ms": 2711.8,
+          "asr_ms": 9441.0,
+          "p": 0.9256,
+          "accepted": true,
+          "text": "空调开到制热调到十五度风量调到百分之三十",
+          "ref": "空调开到制热调到二十五度风量调到百分之三十",
+          "cer": 0.0476
+        }
+      }
+    },
+    {
+      "id": 2,
+      "dur": 2.6,
+      "variants": {
+        "3": {
+          "b_ms": 1685.3,
+          "presence_ms": 1605.9,
+          "asr_ms": 3850.9,
+          "p": 0.997,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        },
+        "4": {
+          "b_ms": 1642.0,
+          "presence_ms": 1501.0,
+          "asr_ms": 3825.5,
+          "p": 0.9815,
+          "accepted": true,
+          "text": "洗碗机暂停工作",
+          "ref": "洗碗机暂停工作",
+          "cer": 0.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "dur": 1.94,
+      "variants": {
+        "3": {
+          "b_ms": 1650.0,
+          "presence_ms": 1018.9,
+          "asr_ms": 3260.3,
+          "p": 0.9962,
+          "accepted": true,
+          "text": "打开回家模式吧",
+          "ref": "打开回家模式吧",
+          "cer": 0.0
+        },
+        "4": {
+          "b_ms": 1626.8,
+          "presence_ms": 951.5,
+          "asr_ms": 2766.2,
+          "p": 0.9914,
+          "accepted": true,
+          "text": "打开回家模式",
+          "ref": "打开回家模式吧",
+          "cer": 0.1429
+        }
+      }
+    }
+  ]
+}
