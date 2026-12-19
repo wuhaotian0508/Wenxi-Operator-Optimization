@@ -1,0 +1,114 @@
+{
+  "title": "v1 DAE timing and Liu Zhengxiang optimization summary",
+  "sample_rate": 16000,
+  "current_v1_profile": {
+    "first_window_seconds": 2.0,
+    "next_window_seconds": 3.0,
+    "overlap_seconds": 0.15,
+    "short_silence_prefetch_ms": 300,
+    "endpoint_silence_ms": 700
+  },
+  "audio_cases": [
+    {
+      "case": "short",
+      "target_seconds": 1.54,
+      "b_seconds": 1.76,
+      "b_samples": 28160,
+      "windows": [
+        {
+          "start_sample": 0,
+          "samples": 28160,
+          "seconds": 1.76
+        }
+      ],
+      "serial_endpoint_to_result_seconds": 4.325235225,
+      "fastest_profile_endpoint_to_result_seconds": 3.708141723
+    },
+    {
+      "case": "middle",
+      "target_seconds": 3.28,
+      "b_seconds": 3.5,
+      "b_samples": 56000,
+      "windows": [
+        {
+          "start_sample": 0,
+          "samples": 32000,
+          "seconds": 2.0
+        },
+        {
+          "start_sample": 29600,
+          "samples": 26400,
+          "seconds": 1.65
+        }
+      ],
+      "serial_endpoint_to_result_seconds": 7.275573852,
+      "fastest_profile_endpoint_to_result_seconds": 4.533849002
+    },
+    {
+      "case": "long",
+      "target_seconds": 6.76,
+      "b_seconds": 6.98,
+      "b_samples": 111680,
+      "windows": [
+        {
+          "start_sample": 0,
+          "samples": 32000,
+          "seconds": 2.0
+        },
+        {
+          "start_sample": 29600,
+          "samples": 48000,
+          "seconds": 3.0
+        },
+        {
+          "start_sample": 75200,
+          "samples": 36480,
+          "seconds": 2.28
+        }
+      ],
+      "serial_endpoint_to_result_seconds": 11.209085788,
+      "fastest_profile_endpoint_to_result_seconds": 6.09542935
+    },
+    {
+      "case": "negative",
+      "target_seconds": 2.412,
+      "b_seconds": 2.7,
+      "b_samples": 43520,
+      "windows": [
+        {
+          "start_sample": 0,
+          "samples": 32000,
+          "seconds": 2.0
+        },
+        {
+          "start_sample": 29600,
+          "samples": 13600,
+          "seconds": 0.85
+        }
+      ],
+      "serial_endpoint_to_result_seconds": 3.453616765,
+      "fastest_profile_endpoint_to_result_seconds": 1.958230737
+    }
+  ],
+  "enrollment": {
+    "a_samples": 17600,
+    "a_seconds": 1.1,
+    "hot_v1_enrollment_dae_seconds_range": "0.84-1.30",
+    "historical_liuzhengxiang_seconds": 2.17
+  },
+  "historical_liuzhengxiang_results": {
+    "command_dae_short_seconds": 2.22,
+    "command_dae_3p1_to_4p1_seconds": 6.2,
+    "multi_bucket_seconds": 3.75,
+    "downsample_x2_seconds": 2.3,
+    "x2_mix_192_seconds": "1.42-1.43",
+    "stream_tail_seconds": 2.2
+  },
+  "source_files": {
+    "liu_report": "/home/HwHiAiUser/work/htw_hjh/asr/asr_system_v1/dae_analysis_20261119/LIUZHENGXIANG_DAE_REPORT.md",
+    "current_v1_manifest": "/home/HwHiAiUser/work/htw_hjh/asr/asr_system_v1/benchmarks/component_baseline_v1/manifest.json",
+    "serial_results": "/home/HwHiAiUser/work/htw_hjh/asr/asr_system_v1/output/timeline_serial_20261118_143336/results.json",
+    "fastest_results": "/home/HwHiAiUser/work/htw_hjh/asr/asr_system_v1/output/fastest_preset_20261119_111019/results.json",
+    "fastest_trace": "/home/HwHiAiUser/work/htw_hjh/asr/asr_system_v1/output/fastest_preset_20261119_111019/service.trace.json"
+  }
+}

@@ -1,5 +1,7 @@
 # Infra优化总结
 
+[image](https://udtkdfu8mk.feishu.cn/space/api/box/stream/download/asynccode/?code=ZDU3Y2I5ZGU2Zjc4NTI0YjAzYjczYjAzMDQ4YTM0MTNfYlNQblREd0xFVVB0VUFxRnI0aG9VNkZHQTRaV1ZDMXNfVG9rZW46VHYwdmJ2SjJMb2lCUjF4VkNPdGN2QUVsbnRnXzE3OTUwMTg4MDE6MTc5NTAyMjQwMV9WNA&add_watermark=true&scene_type=CCM)
+
 > 本文只总结 Former-Version-4。所有“优化前”优先指对应模块关闭该优化时的原始实现，不使用 Former-Version-1 作为零优化基准。不同模块的 benchmark 条件不同，不能把各个加速倍数相乘。
 
 ## F4 中真正的专用算子和实现方式

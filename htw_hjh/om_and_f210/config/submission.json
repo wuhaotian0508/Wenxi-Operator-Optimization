@@ -1,0 +1,15 @@
+{
+  "release": "TSASR_F210_20260904",
+  "submission_profile": "competition_f210_threshold0p59",
+  "device": "cuda:0",
+  "seed": 20260904,
+  "input_fields": ["唤醒音频", "唤醒文本", "识别音频"],
+  "output": "official result JSON with id/content/label/cer/final_cer/duration",
+  "datasetA_policy": {
+    "submission_uses_complete_dataset": true,
+    "split_filtering_in_inference": false,
+    "online_parameter_adjustment": false,
+    "online_threshold_selection": false,
+    "frozen_presence_threshold": 0.59
+  }
+}

@@ -1,7 +1,7 @@
 # 香橙派 AI Pro 完整 F210 推理加速报告
 
 日期：2026-11-08  
-项目：`hejunhao/asr`  目标：Orange Pi AI Pro 20T / Ascend 310B1
+项目：`htw_hjh/asr`  目标：Orange Pi AI Pro 20T / Ascend 310B1
 
 ## 1. 结论
 
@@ -44,7 +44,7 @@
 
 ### 3.1 运行 profile 和资源预检
 
-新增 [orangepi_f210.json](</home/HwHiAiUser/work/hejunhao/asr/config/orangepi_f210.json:1>)，集中固定：
+新增 [orangepi_f210.json](</home/HwHiAiUser/work/htw_hjh/asr/config/orangepi_f210.json:1>)，集中固定：
 
 - LSTM 和 ReDimNet OM manifest；
 - presence enrollment 预取；
@@ -53,7 +53,7 @@
 - 可用内存和磁盘门限；
 - NPU 健康检查要求。
 
-[run_test.py](</home/HwHiAiUser/work/hejunhao/asr/run_test.py:173>) 新增：
+[run_test.py](</home/HwHiAiUser/work/htw_hjh/asr/run_test.py:173>) 新增：
 
 - 模型资产和 OM manifest 预检；
 - `npu-smi` 健康状态读取；
@@ -100,7 +100,7 @@ mmap 目前保留为实验开关，尚未直接改成默认值，因为还需要
 
 ## 4. 完整 F210 基准对比
 
-历史基线记录在原有 [npu_full_chain.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/npu_full_chain.json:1>)，本次记录在 [npu_full_chain_current.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/npu_full_chain_current.json:1>)。
+历史基线记录在原有 [npu_full_chain.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/npu_full_chain.json:1>)，本次记录在 [npu_full_chain_current.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/npu_full_chain_current.json:1>)。
 
 ### 4.1 端到端耗时
 
@@ -135,7 +135,7 @@ mmap 目前保留为实验开关，尚未直接改成默认值，因为还需要
 
 ## 5. 常驻助手测试
 
-常驻预取结果保存在 [resident_latency_current_v2.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/resident_latency_current_v2.json:1>)。
+常驻预取结果保存在 [resident_latency_current_v2.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/resident_latency_current_v2.json:1>)。
 
 | 指标 | 历史结果 | 本次结果 |
 |---|---:|---:|
@@ -147,14 +147,14 @@ mmap 目前保留为实验开关，尚未直接改成默认值，因为还需要
 
 ## 6. 电脑扬声器实测
 
-测试脚本为 [test_assistant_audio.py](</home/HwHiAiUser/work/hejunhao/asr/scripts/test_assistant_audio.py:1>)，使用：
+测试脚本为 [test_assistant_audio.py](</home/HwHiAiUser/work/htw_hjh/asr/scripts/test_assistant_audio.py:1>)，使用：
 
 - 播放设备：`plughw:CARD=Device,DEV=0`；
 - 采集设备：板端 USB PnP Sound Device；
 - 播放音量：20%；
 - `wait-before-command=0`，唤醒后立即播放指令，避免扬声器尾音触发误录。
 
-通过结果保存在 [audio_case_result_pc_speaker_20pct.json](</home/HwHiAiUser/work/hejunhao/asr/output/assistant/audio_case_result_pc_speaker_20pct.json:1>)。
+通过结果保存在 [audio_case_result_pc_speaker_20pct.json](</home/HwHiAiUser/work/htw_hjh/asr/output/assistant/audio_case_result_pc_speaker_20pct.json:1>)。
 
 本次还观察到：
 
@@ -193,7 +193,7 @@ mmap 目前保留为实验开关，尚未直接改成默认值，因为还需要
 ### 严格预检
 
 ```bash
-cd /home/HwHiAiUser/work/hejunhao/asr
+cd /home/HwHiAiUser/work/htw_hjh/asr
 PYTHONPATH="$PWD/src" TORCH_DEVICE_BACKEND_AUTOLOAD=0 \
   .venv/bin/python run_test.py \
   --data-root examples \
@@ -208,7 +208,7 @@ PYTHONPATH="$PWD/src" TORCH_DEVICE_BACKEND_AUTOLOAD=0 \
 ### 完整 F210 基准
 
 ```bash
-cd /home/HwHiAiUser/work/hejunhao/asr
+cd /home/HwHiAiUser/work/htw_hjh/asr
 source /usr/local/Ascend/cann/set_env.sh
 export PYTHONPATH="$PWD/src:$PYTHONPATH"
 export NLTK_DATA="$PWD/model/nltk_data"
@@ -233,7 +233,7 @@ mkdir -p "$TSASR_OP_CACHE" "$TSASR_SCRATCH_DIR"
 启动助手时使用 `--display oled`，然后另开终端播放：
 
 ```bash
-cd /home/HwHiAiUser/work/hejunhao/asr
+cd /home/HwHiAiUser/work/htw_hjh/asr
 amixer -c 1 set PCM 20%
 .venv/bin/python scripts/test_assistant_audio.py \
   --play-device plughw:CARD=Device,DEV=0 \
@@ -244,7 +244,7 @@ amixer -c 1 set PCM 20%
 
 ## 10. 候选优化 A/B 实验
 
-为避免只根据历史结果判断，使用同一块板、同一输入、同一 OM manifest 和 2 个 CPU 线程重新比较了当前候选。完整实验汇总保存在 [candidate_summary_current.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/candidate_summary_current.json:1>)。
+为避免只根据历史结果判断，使用同一块板、同一输入、同一 OM manifest 和 2 个 CPU 线程重新比较了当前候选。完整实验汇总保存在 [candidate_summary_current.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/candidate_summary_current.json:1>)。
 
 | 候选 | 对照结果 | 实验结论 |
 |---|---|---|
@@ -267,7 +267,7 @@ NPU profile 发现 DAE `_extract` 中存在大量重复的 FP32→FP16 cast：
 
 新增实验开关为 `TSASR_CACHE_LINEAR_CASTS=1`。完整 F210 稳态只下降约 0.6%，且目前只使用短样例验证，因此该开关默认关闭。profile 结果说明后续更值得优化的是 LSTM OM 的输入格式、TransData 和 cast 的整体融合，而不是单独缓存 Linear 权重。
 
-详细记录见 [linear_cast_cache_experiment.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/linear_cast_cache_experiment.json:1>)。
+详细记录见 [linear_cast_cache_experiment.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/linear_cast_cache_experiment.json:1>)。
 
 ### 10.2 DatasetA 五条真实样本方向性 A/B
 
@@ -281,7 +281,7 @@ NPU profile 发现 DAE `_extract` 中存在大量重复的 FP32→FP16 cast：
 
 五条样本的逐条输出和 CER 完全一致，candidate 总耗时下降约 1.65%。其中 id 20 和 id 110 是长指令，CER 分别为 `0.600000` 和 `0.111111`；该结果属于五条样本的方向性验证，不能替代完整 DatasetA 评测。
 
-详细结果见 [DatasetA 五条样本摘要](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/datasetA_5/summary.json:1>)。
+详细结果见 [DatasetA 五条样本摘要](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/datasetA_5/summary.json:1>)。
 
 ### 10.3 DatasetA 二十条真实样本方向性 A/B
 
@@ -296,7 +296,7 @@ NPU profile 发现 DAE `_extract` 中存在大量重复的 FP32→FP16 cast：
 
 candidate 总耗时下降 **7.65%**，但有 2 条文本发生变化（id 9、110）。candidate 的总 CER 恰好更低，不能据此证明 cast 缓存严格等价；当前仍不应把 `TSASR_CACHE_LINEAR_CASTS=1` 作为默认配置。这个结果比五条样本更有参考价值，但仍属于小样本方向性验证，不能替代完整 DatasetA。
 
-详细结果见 [DatasetA 二十条样本摘要](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/datasetA_20/summary.json:1>)。
+详细结果见 [DatasetA 二十条样本摘要](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/datasetA_20/summary.json:1>)。
 
 ### 10.4 组合配置对比
 
@@ -311,7 +311,7 @@ candidate 总耗时下降 **7.65%**，但有 2 条文本发生变化（id 9、11
 | mmap + presence 预取 + cast 关闭 | 323.438 秒 | 16.172 秒 | 0.106977 | 85% |
 | mmap + presence 预取 + cast 开启 | 324.512 秒 | 16.226 秒 | 0.176744 | 90% |
 
-另外在 10 条 `neg` 样本上，standard + presence 预取 + cast 开启与关闭的误接受样本完全相同，都是 2 条。组合摘要见 [datasetA_combination_summary.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/datasetA_combination_summary.json:1>)。
+另外在 10 条 `neg` 样本上，standard + presence 预取 + cast 开启与关闭的误接受样本完全相同，都是 2 条。组合摘要见 [datasetA_combination_summary.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/datasetA_combination_summary.json:1>)。
 
 当前选择：
 
@@ -330,7 +330,7 @@ cast 缓存虽然在 20 条正样本上最快，但改变了 2 条文本，因�
 | 后续 19 条中位数 | 11.227 秒 | 11.103 秒 |
 | 热请求平均下降 | - | **1.45%** |
 
-因此 20 条总耗时下降 7.65% 主要包含首请求差异；对服务已经启动、模型已经加载并完成预热的部署场景，当前 cast 缓存的可靠增量应按约 1.45% 估计。详细统计见 [hot_metrics_summary.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/datasetA_20/hot_metrics_summary.json:1>)。
+因此 20 条总耗时下降 7.65% 主要包含首请求差异；对服务已经启动、模型已经加载并完成预热的部署场景，当前 cast 缓存的可靠增量应按约 1.45% 估计。详细统计见 [hot_metrics_summary.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/datasetA_20/hot_metrics_summary.json:1>)。
 
 ### 10.5 Resident 热请求组合测试
 
@@ -343,7 +343,7 @@ cast 缓存虽然在 20 条正样本上最快，但改变了 2 条文本，因�
 | standard + presence 预取 + cast 开启 | 12.347 秒 | 9.238 秒 | 25.628 秒 |
 | mmap + presence 预取 + cast 关闭 | **11.807 秒** | 8.931 秒 | 24.540 秒 |
 
-本轮观测最快的是 `mmap + presence 预取 + cast 关闭`，但它只比 standard 组合的两次平均约 12.073 秒快约 2.2%，小于当前重复运行波动。稳定推荐仍为 `standard + presence 预取 + cast 关闭`；mmap 保留为启动和内存实验开关。完整组合记录见 [hot_combination_summary.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/hot/hot_combination_summary.json:1>)。
+本轮观测最快的是 `mmap + presence 预取 + cast 关闭`，但它只比 standard 组合的两次平均约 12.073 秒快约 2.2%，小于当前重复运行波动。稳定推荐仍为 `standard + presence 预取 + cast 关闭`；mmap 保留为启动和内存实验开关。完整组合记录见 [hot_combination_summary.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/hot/hot_combination_summary.json:1>)。
 
 ### 10.6 FP16 LSTM OM 实验
 
@@ -364,7 +364,7 @@ cast 缓存虽然在 20 条正样本上最快，但改变了 2 条文本，因�
 
 这条短样例中 FP32 LSTM 总耗时为 10.376 秒，FP16 LSTM 为 9.419 秒，下降约 **9.2%**。在 20 条 DatasetA resident 热请求上，两次 FP16 运行平均约 11.123 秒，FP32 对照平均约 12.073 秒，下降约 **7.86%**。当前对照运行的 20 条文本和平均 CER一致，但此前不同进程的长句曾出现过轻微文本差异，因此 FP16 图仍属于实验候选，需要更多正负样本和重复进程验证后再改默认 manifest。
 
-详细记录见 [hot_fp16_lstm_summary.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/hot_fp16_lstm_summary.json:1>)。
+详细记录见 [hot_fp16_lstm_summary.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/hot_fp16_lstm_summary.json:1>)。
 
 ### 10.7 KCE cue 复用实验
 
@@ -379,7 +379,7 @@ cast 缓存虽然在 20 条正样本上最快，但改变了 2 条文本，因�
 
 该样例下降约 1.41%，识别文本一致。presence 的 ReDimNet 特征出现约 `4.4e-05` 的小差异，因此还需要 DatasetA 正负样本验证后才能作为默认配置。
 
-记录见 [cue_reuse_summary.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/cue_reuse_summary.json:1>)。
+记录见 [cue_reuse_summary.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/cue_reuse_summary.json:1>)。
 
 ### 10.8 AscendRC Kit 算子试运行
 
@@ -392,7 +392,7 @@ cast 缓存虽然在 20 条正样本上最快，但改变了 2 条文本，因�
 
 因此这次证明了开源 AscendRC 算子在本板可以运行，但还不能证明替换 F210 的 `NpuLinear` 会更快。真正接入需要 C++/ACL Tensor wrapper，或注册成 torch custom op，再做端到端 A/B。
 
-记录见 [ascendrc_kit_matmul_trial.json](</home/HwHiAiUser/work/hejunhao/asr/output/f210/experiments/ascendrc_kit_matmul_trial.json:1>)。
+记录见 [ascendrc_kit_matmul_trial.json](</home/HwHiAiUser/work/htw_hjh/asr/output/f210/experiments/ascendrc_kit_matmul_trial.json:1>)。
 
 ## 11. 后续建议
 

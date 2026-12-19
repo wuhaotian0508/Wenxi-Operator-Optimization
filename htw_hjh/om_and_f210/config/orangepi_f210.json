@@ -1,0 +1,18 @@
+{
+  "profile": "orangepi_f210_strict",
+  "device": "npu:0",
+  "lstm_manifest": "output/f210/lstm_manifest_tensor.json",
+  "redim_manifest": "output/f210/redim/manifest.json",
+  "prefetch_presence": true,
+  "nano_num_beams": 4,
+  "presence_parallel": "serial",
+  "reuse_dae_cue": false,
+  "dae_load_mode": "standard",
+  "scratch_dir": "/dev/shm/tsasr-f210",
+  "threads": 2,
+  "interop_threads": 1,
+  "warmup_runs": 2,
+  "min_available_ram_mb": 4096,
+  "min_free_disk_mb": 2048,
+  "require_healthy_npu": true
+}
